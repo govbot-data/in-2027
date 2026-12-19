@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Indiana State Police (ISP)",
+    "BILLBOARDS AND SIGNS",
+    "CIVIL LAW AND PROCEDURE; Generally",
+    "CIVIL LAW AND PROCEDURE; Liabilities, Damages, and Penalties",
+    "COURTS; Generally",
+    "COURTS; Trial Courts",
+    "FIREFIGHTERS; Generally",
+    "HEALTH; Emergency Medical Services (EMS)",
+    "LAW ENFORCEMENT; County Sheriffs' Departments",
+    "LAW ENFORCEMENT; Generally",
+    "LAW ENFORCEMENT; Municipal",
+    "LAW ENFORCEMENT; Town Marshals",
+    "TRANSPORTATION; Infrastructure; Highways, Roads, and Streets",
+    "TRANSPORTATION; Landcraft",
+    "TRANSPORTATION; Traffic Rules, Regulations, Penalties, and Violations"
+  ],
   "abstracts": [
     {
       "note": "Digest",

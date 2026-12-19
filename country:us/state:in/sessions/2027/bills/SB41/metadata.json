@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "BOARDS, COMMISSIONS, AND COUNCILS; Generally",
+    "DEATH AND DECEASED; Disposition of Remains",
+    "DEATH AND DECEASED; Generally",
+    "PROFESSIONAL AND OCCUPATIONAL LICENSING; Mortuary Services"
+  ],
   "abstracts": [
     {
       "note": "Digest",

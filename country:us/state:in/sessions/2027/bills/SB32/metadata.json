@@ -6,7 +6,10 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "CIVIL LAW AND PROCEDURE; Contracts and Legal Documents",
+    "LABOR AND EMPLOYMENT; Generally"
+  ],
   "abstracts": [
     {
       "note": "Digest",

@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "CHURCHES AND RELIGIONS",
+    "CIVIL LAW AND PROCEDURE; Contracts and Legal Documents",
+    "CIVIL LAW AND PROCEDURE; Generally",
+    "CIVIL LAW AND PROCEDURE; Liabilities, Damages, and Penalties",
+    "CIVIL RIGHTS",
+    "COURTS; Generally",
+    "FEDERAL GOVERNMENT; United States Constitution",
+    "STATE GOVERNMENT; Constitution"
+  ],
   "abstracts": [
     {
       "note": "Digest",

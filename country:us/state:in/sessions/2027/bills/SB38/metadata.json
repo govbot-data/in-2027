@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "CORRECTIONS; Adult Inmates and Facilities",
+    "CORRECTIONS; Generally",
+    "CORRECTIONS; Juvenile Inmates and Facilities",
+    "COUNTY GOVERNMENT",
+    "LAW ENFORCEMENT; County Sheriffs' Departments",
+    "LOCAL ELECTED OFFICIALS; Sheriffs"
+  ],
   "abstracts": [
     {
       "note": "Digest",

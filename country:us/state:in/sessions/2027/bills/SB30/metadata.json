@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Election Division and Election Commission",
+    "ELECTIONS; Conducting Elections (Excluding Recounts)",
+    "ELECTIONS; Generally",
+    "ELECTIONS; Political Parties",
+    "ELECTIONS; Primary Elections",
+    "ELECTIONS; Voter Registration"
+  ],
   "abstracts": [
     {
       "note": "Digest",

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "EDUCATION; Local School Boards",
+    "SCHOOLS; Generally",
+    "SCHOOLS; Health and Safety Issues",
+    "SCHOOLS; Officers and Employees (Other than Teachers)",
+    "TRANSPORTATION; Infrastructure; Highways, Roads, and Streets"
+  ],
   "abstracts": [
     {
       "note": "Digest",

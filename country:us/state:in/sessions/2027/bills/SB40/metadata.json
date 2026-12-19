@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Department of Corrections (DOC)",
+    "CRIMINAL LAW AND PROCEDURE; Capital Punishment",
+    "TECHNOLOGY; Communication (Including Internet, Phone Lines, Print Media, Radio, and Television)"
+  ],
   "abstracts": [
     {
       "note": "Digest",

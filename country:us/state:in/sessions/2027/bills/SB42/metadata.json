@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "PROPERTY; Generally",
+    "PROPERTY; Landlords and Tenants",
+    "PROPERTY; Real Estate",
+    "RESTAURANTS AND LODGING",
+    "TAXES; Credits",
+    "TAXES; Deductions",
+    "TAXES; Property Taxes"
+  ],
   "abstracts": [
     {
       "note": "Digest",

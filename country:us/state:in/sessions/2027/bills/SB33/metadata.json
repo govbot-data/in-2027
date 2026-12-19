@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "CIVIL LAW AND PROCEDURE; Generally",
+    "CIVIL LAW AND PROCEDURE; Liabilities, Damages, and Penalties",
+    "CIVIL LAW AND PROCEDURE; Rules of Trial Procedure",
+    "CIVIL LAW AND PROCEDURE; Wrongful Death",
+    "FEDERAL GOVERNMENT; United States Constitution",
+    "HEALTH CARE FACILITIES; Hospitals",
+    "HEALTH CARE FACILITIES; Pharmacies",
+    "HEALTH CARE PROFESSIONALS; Doctors and Physicians",
+    "HEALTH CARE PROFESSIONALS; Generally",
+    "HEALTH CARE PROFESSIONALS; Pharmacists",
+    "HEALTH CARE PROFESSIONALS; Physician Assistants",
+    "HEALTH; Abortion",
+    "HEALTH; Prescription Drugs and Medications",
+    "STATE ELECTED OFFICIALS; Attorney General",
+    "STATE GOVERNMENT; Constitution"
+  ],
   "abstracts": [
     {
       "note": "Digest",

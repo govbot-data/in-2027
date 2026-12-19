@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "EDUCATION; Generally",
+    "FEDERAL GOVERNMENT; Citizenship and Immigration",
+    "SCHOOLS; Charter Schools",
+    "SCHOOLS; Generally",
+    "SCHOOLS; Private Schools"
+  ],
   "abstracts": [
     {
       "note": "Digest",
