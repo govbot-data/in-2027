@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "BOARDS, COMMISSIONS, AND COUNCILS; Generally",
+    "CITIES AND TOWNS; Generally",
+    "COUNTY GOVERNMENT",
+    "LOCAL GOVERNMENT; Generally",
+    "PROPERTY; Eminent Domain",
+    "PROPERTY; Generally",
+    "PROPERTY; Real Estate"
+  ],
   "abstracts": [
     {
       "note": "Digest",

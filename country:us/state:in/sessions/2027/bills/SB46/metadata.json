@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "HEALTH; Generally",
+    "PROPERTY; Housing",
+    "PROPERTY; Landlords and Tenants",
+    "PROPERTY; Leases",
+    "TRANSPORTATION; Mobile and Manufactured Homes"
+  ],
   "abstracts": [
     {
       "note": "Digest",

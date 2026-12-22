@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "EDUCATION; Generally",
+    "HEALTH; Children and Minors",
+    "HEALTH; Generally",
+    "HEALTH; Physical Disabilities",
+    "SCHOOLS; Charter Schools",
+    "SCHOOLS; Generally",
+    "SCHOOLS; Health and Safety Issues",
+    "SCHOOLS; Officers and Employees (Other than Teachers)",
+    "SCHOOLS; Teachers"
+  ],
   "abstracts": [
     {
       "note": "Digest",

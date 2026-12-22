@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Department of Agriculture (ISDA)",
+    "AGRICULTURE; Generally",
+    "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Charitable Organizations and Nonprofits",
+    "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Generally",
+    "SCHOOLS; Vocational Education (Including Apprenticeships and Workforce Training)"
+  ],
   "abstracts": [
     {
       "note": "Digest",

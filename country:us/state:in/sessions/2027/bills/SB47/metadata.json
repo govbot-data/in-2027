@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "FIREFIGHTERS; Generally",
+    "GENERAL ASSEMBLY; Budget and Appropriations",
+    "LAW ENFORCEMENT; Generally",
+    "PENSIONS AND RETIREMENT BENEFITS; Public Retirement System (INPRS)",
+    "SCHOOLS; Teachers"
+  ],
   "abstracts": [
     {
       "note": "Digest",

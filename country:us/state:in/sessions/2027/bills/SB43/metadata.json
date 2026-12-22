@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Family and Social Services Administration (FSSA)",
+    "HEALTH CARE FACILITIES; Generally",
+    "HEALTH CARE FACILITIES; Hospitals",
+    "HEALTH CARE PROFESSIONALS; Dentistry",
+    "HEALTH CARE PROFESSIONALS; Doctors and Physicians",
+    "HEALTH CARE PROFESSIONALS; Generally",
+    "HEALTH CARE PROFESSIONALS; Licensing (Including Behavioral and Mental Health)",
+    "HEALTH; Generally",
+    "HEALTH; Medicaid",
+    "INSURANCE; Generally",
+    "INSURANCE; Health Insurance",
+    "STATE GOVERNMENT; Employees"
+  ],
   "abstracts": [
     {
       "note": "Digest",

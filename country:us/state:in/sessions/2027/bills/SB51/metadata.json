@@ -6,7 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Prosecuting Attorneys Council (IPAC)",
+    "CIVIL LAW AND PROCEDURE; Contracts and Legal Documents",
+    "CIVIL RIGHTS",
+    "COURTS; Attorneys",
+    "COURTS; Court of Appeals",
+    "COURTS; Generally",
+    "COURTS; Judges",
+    "COURTS; Witnesses",
+    "CRIMINAL LAW AND PROCEDURE; Evidence",
+    "CRIMINAL LAW AND PROCEDURE; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Rules of Trial Procedure",
+    "LOCAL ELECTED OFFICIALS; Prosecutors",
+    "TECHNOLOGY; Communication (Including Internet, Phone Lines, Print Media, Radio, and Television)"
+  ],
   "abstracts": [
     {
       "note": "Digest",

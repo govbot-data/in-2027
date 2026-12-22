@@ -6,7 +6,31 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Department of Child Services (DCS)",
+    "AGENCIES; Family and Social Services Administration (FSSA)",
+    "CHILDREN AND MINORS; Adoption",
+    "CHILDREN AND MINORS; Children in Need of Services (CHINS)",
+    "CHILDREN AND MINORS; Crimes Against Children",
+    "CHILDREN AND MINORS; Foster Care",
+    "CHILDREN AND MINORS; Generally",
+    "CIVIL LAW AND PROCEDURE; Liabilities, Damages, and Penalties",
+    "CORRECTIONS; Community Corrections",
+    "COURTS; Generally",
+    "COURTS; Juvenile Courts",
+    "CRIMINAL LAW AND PROCEDURE; Criminal History and Expungements",
+    "CRIMINAL LAW AND PROCEDURE; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Offenses Against Persons",
+    "CRIMINAL LAW AND PROCEDURE; Sex Offenses",
+    "CRIMINAL LAW AND PROCEDURE; Victims",
+    "FORENSIC SCIENCES",
+    "HEALTH CARE FACILITIES; Generally",
+    "HEALTH CARE FACILITIES; Hospitals",
+    "HEALTH; Children and Minors",
+    "LAW ENFORCEMENT; Generally",
+    "MARRIAGE AND FAMILY LAW; Child Support, Custody, and Visitation",
+    "MARRIAGE AND FAMILY LAW; Generally"
+  ],
   "abstracts": [
     {
       "note": "Digest",

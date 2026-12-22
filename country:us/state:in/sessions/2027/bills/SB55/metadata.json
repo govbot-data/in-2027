@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "CHURCHES AND RELIGIONS",
+    "CIVIL RIGHTS",
+    "CRIMINAL LAW AND PROCEDURE; Creation of New Offenses",
+    "CRIMINAL LAW AND PROCEDURE; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Offenses Against Persons",
+    "CRIMINAL LAW AND PROCEDURE; Offenses Against Public Health, Order, and Decency"
+  ],
   "abstracts": [
     {
       "note": "Digest",

@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "SCHOOLS; Charter Schools",
+    "SCHOOLS; Curricula",
+    "SCHOOLS; Generally",
+    "SCHOOLS; Private Schools"
+  ],
   "abstracts": [
     {
       "note": "Digest",
