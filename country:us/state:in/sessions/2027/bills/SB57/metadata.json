@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "CHILDREN AND MINORS; Crimes Against Children",
+    "CRIMINAL LAW AND PROCEDURE; Offenses Against Persons",
+    "ELECTIONS; Candidates"
+  ],
   "abstracts": [
     {
       "note": "Digest",
