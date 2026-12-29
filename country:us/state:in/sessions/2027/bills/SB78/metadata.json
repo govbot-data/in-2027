@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Generally",
+    "CITIES AND TOWNS; Generally",
+    "COUNTY GOVERNMENT",
+    "EDUCATION; Local School Boards",
+    "GENERAL ASSEMBLY; Members",
+    "LAW ENFORCEMENT; Generally",
+    "PUBLIC RECORDS",
+    "TECHNOLOGY; Cyber Security, Data Privacy, and Identity Theft"
+  ],
   "abstracts": [
     {
       "note": "Digest",

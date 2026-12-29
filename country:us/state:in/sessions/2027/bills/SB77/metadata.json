@@ -6,7 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Department of Corrections (DOC)",
+    "CIVIL LAW AND PROCEDURE; Rules of Trial Procedure",
+    "CORRECTIONS; Adult Inmates and Facilities",
+    "CORRECTIONS; Generally",
+    "COURTS; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Capital Punishment",
+    "CRIMINAL LAW AND PROCEDURE; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Rules of Trial Procedure",
+    "CRIMINAL LAW AND PROCEDURE; Sentencing",
+    "FIREARMS AND WEAPONS",
+    "HEALTH CARE PROFESSIONALS; Behavioral Health"
+  ],
   "abstracts": [
     {
       "note": "Digest",

@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Generally",
+    "CIVIL LAW AND PROCEDURE; Generally",
+    "CIVIL LAW AND PROCEDURE; Liabilities, Damages, and Penalties",
+    "ENERGY; Generally",
+    "UTILITIES; Electric",
+    "UTILITIES; Gas",
+    "UTILITIES; Generally",
+    "UTILITIES; Water"
+  ],
   "abstracts": [
     {
       "note": "Digest",

@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "CITIES; Indianapolis",
+    "COUNTIES; Marion",
+    "COUNTY GOVERNMENT",
+    "COURTS; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Prosecuting Attorneys (Non-Elected)",
+    "LOCAL ELECTED OFFICIALS; Prosecutors",
+    "STATE ELECTED OFFICIALS; Attorney General",
+    "STATE ELECTED OFFICIALS; Governor"
+  ],
   "abstracts": [
     {
       "note": "Digest",

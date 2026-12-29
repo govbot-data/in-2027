@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "ADMINISTRATIVE LAW; Generally",
+    "AGENCIES; Generally",
+    "CIVIL LAW AND PROCEDURE; Contracts and Legal Documents",
+    "CIVIL LAW AND PROCEDURE; Generally",
+    "ECONOMIC DEVELOPMENT",
+    "LABOR AND EMPLOYMENT; Generally",
+    "STATE GOVERNMENT; Administrative Code",
+    "STATE GOVERNMENT; Contracts, Procurements, and Purchases",
+    "STATE GOVERNMENT; Generally",
+    "TAXES; Credits"
+  ],
   "abstracts": [
     {
       "note": "Digest",

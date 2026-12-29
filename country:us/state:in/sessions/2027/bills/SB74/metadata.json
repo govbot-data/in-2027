@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "PROPERTY; Generally",
+    "PROPERTY; Housing",
+    "PROPERTY; Real Estate",
+    "SENIOR CITIZENS",
+    "TAXES; Deductions",
+    "TAXES; Generally",
+    "TAXES; Property Taxes",
+    "TRANSPORTATION; Mobile and Manufactured Homes"
+  ],
   "abstracts": [
     {
       "note": "Digest",

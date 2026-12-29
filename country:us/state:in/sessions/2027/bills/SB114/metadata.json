@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Professional Licensing Agency (PLA)",
+    "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Generally",
+    "ENGINEERS AND LAND SURVEYORS (Non-Elected)",
+    "PROFESSIONAL AND OCCUPATIONAL LICENSING; Building and Construction",
+    "PROFESSIONAL AND OCCUPATIONAL LICENSING; Generally"
+  ],
   "abstracts": [
     {
       "note": "Digest",

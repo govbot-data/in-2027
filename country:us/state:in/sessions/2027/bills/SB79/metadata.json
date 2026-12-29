@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Department of Natural Resources (DNR)",
+    "ANIMALS; Generally",
+    "NATURAL RESOURCES; Fish and Wildlife"
+  ],
   "abstracts": [
     {
       "note": "Digest",

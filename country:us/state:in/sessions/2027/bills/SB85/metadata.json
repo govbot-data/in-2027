@@ -6,7 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Bureau of Motor Vehicles (BMV)",
+    "AGENCIES; Criminal Justice Institute (ICJI)",
+    "COURTS; Generally",
+    "COURTS; Judges",
+    "CRIMINAL LAW AND PROCEDURE; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Rules of Trial Procedure",
+    "CRIMINAL LAW AND PROCEDURE; Sentencing",
+    "TRANSPORTATION; Generally",
+    "TRANSPORTATION; Landcraft",
+    "TRANSPORTATION; Licenses, Plates, Registration, and Titles",
+    "TRANSPORTATION; Traffic Rules, Regulations, Penalties, and Violations"
+  ],
   "abstracts": [
     {
       "note": "Digest",

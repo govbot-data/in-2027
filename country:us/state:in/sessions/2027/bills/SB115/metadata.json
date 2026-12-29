@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Department of Revenue (DOR)",
+    "TAXES; Credits",
+    "TAXES; Generally",
+    "TRANSPORTATION; Generally",
+    "TRANSPORTATION; Railroads, Trains, and Stations"
+  ],
   "abstracts": [
     {
       "note": "Digest",

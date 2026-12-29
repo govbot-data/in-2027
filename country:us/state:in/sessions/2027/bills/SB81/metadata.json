@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Generally",
+    "HEALTH CARE FACILITIES; Pharmacies",
+    "HEALTH CARE PROFESSIONALS; Doctors and Physicians",
+    "HEALTH CARE PROFESSIONALS; Generally",
+    "HEALTH; Billing and Costs",
+    "HEALTH; Prescription Drugs and Medications",
+    "INSURANCE; Generally",
+    "INSURANCE; Health Insurance"
+  ],
   "abstracts": [
     {
       "note": "Digest",

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "INSURANCE; Generally",
+    "LABOR AND EMPLOYMENT; Collective Bargaining, Benefits, and Wages",
+    "LABOR AND EMPLOYMENT; Labor Disputes",
+    "LABOR AND EMPLOYMENT; Unemployment",
+    "LABOR AND EMPLOYMENT; Unions"
+  ],
   "abstracts": [
     {
       "note": "Digest",

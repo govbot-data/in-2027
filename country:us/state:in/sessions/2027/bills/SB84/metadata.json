@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "AGENCIES; Utility Regulatory Commission (IURC)",
+    "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Generally",
+    "ENERGY; Generally",
+    "GENERAL ASSEMBLY; Lobbying and Lobbyists",
+    "UTILITIES; Electric",
+    "UTILITIES; Gas",
+    "UTILITIES; Generally",
+    "UTILITIES; Municipal Utilities"
+  ],
   "abstracts": [
     {
       "note": "Digest",

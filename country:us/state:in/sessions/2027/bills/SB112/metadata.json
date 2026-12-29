@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "HEALTH; Generally",
+    "RETAIL MERCHANTS",
+    "TAXES; Exemptions",
+    "TAXES; Sales and Use Taxes"
+  ],
   "abstracts": [
     {
       "note": "Digest",
