@@ -85,6 +85,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Fiscal Note: HB1031.01.INTR.FN002",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2027/fiscal-notes/HB1031.01.INTR/HB1031.01.INTR.FN002?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],

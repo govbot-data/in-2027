@@ -74,7 +74,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1058.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2027/fiscal-notes/HB1058.01.INTR/HB1058.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
