@@ -1,0 +1,194 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1083
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 15-15; IC 15-16-5-64.7.
+Synopsis: State chemist. Repeals a seed law provision concerning
+fees, permits, and reporting that also appears in the statute concerning
+agricultural hemp seed. Requires that a pesticide notice provided by a
+school include: (1) the applicator responsible for the application
+(current law provides that the notice include the licensed commercial
+applicator); and (2) an applicator's license number if applicable.
+Effective: July 1, 2027.
+Aylesworth
+January 11, 2027, read first time and referred to Committee on Agriculture and Rural
+Development.
+2027 IN 1083—LS 6556/DI 148
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1083
+A BILL FOR AN ACT to amend the Indiana Code concerning
+agriculture and animals.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 15-15-1-34 IS REPEALED [EFFECTIVE JULY 1,
+2 2027]. Sec. 34. (a) A person who distributes agricultural seed or
+3 vegetable seed in Indiana may apply to the state seed commissioner for
+4 a permit to use the person's own labeling, report the quantity of seed
+5 sold, and pay the inspection fee on the basis of the report.
+6 (b) In making application for a permit under subsection (a), the
+7 distributor must agree to the following:
+8 (1) Label the seed with the information required by law.
+9 (2) Keep the records the state seed commissioner considers
+10 necessary to indicate accurately the number and size of containers
+11 of each kind of agricultural seed and vegetable seed distributed
+12 and the quantity of such seed distributed in bulk.
+13 (3) Grant the state seed commissioner or the state seed
+14 commissioner's authorized representative permission to examine
+15 the records described in subdivision (2) and verify the statement
+16 of quantity of seed distributed.
+17 (4) Report under oath to the state seed commissioner on forms
+2027 IN 1083—LS 6556/DI 148
+
+2
+1 furnished by the state seed commissioner the quantity of
+2 agricultural seed and vegetable seed sold during the period
+3 covered.
+4 (c) The state seed commissioner may grant a permit under
+5 subsection (a) if the state seed commissioner determines that the
+6 applicant's proposed report of the quality of agricultural seed and
+7 vegetable seed sold will lead to efficient enforcement of this chapter.
+8 The state seed commissioner may revoke the permit at any time if it
+9 appears to the state seed commissioner that the distributor is not
+10 complying with the agreement described in subsection (b) or this
+11 chapter. If:
+12 (1) the report is not filed and the inspection fee not paid before
+13 ten (10) days following the due date;
+14 (2) the report of volume is false; or
+15 (3) the labeling requirements of this chapter have not been
+16 complied with;
+17 the state seed commissioner may revoke the permit. If the inspection
+18 fee is unpaid after the ten (10) day grace period, a penalty shall be
+19 assessed in the amount of ten percent (10%) in addition to the amount
+20 due.
+21 (d) The report of quantity sold required under subsection (b)(4) is
+22 due, and the inspection fees required under this chapter are payable,
+23 semiannually on the last day of the month following the end of the
+24 semiannual period. The first half reporting period ends June 30 and the
+25 second half reporting period ends December 31.
+26 SECTION 2. IC 15-15-13-9, AS AMENDED BY P.L.190-2019,
+27 SECTION 10, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+28 JULY 1, 2027]: Sec. 9. (a) An agricultural hemp seed production
+29 license issued under this chapter authorizes a grower or handler to
+30 produce and handle agricultural hemp seed for sale to licensed hemp
+31 growers and handlers. A seller of agricultural hemp seed shall ensure
+32 that the seed complies with any standards set by the state seed
+33 commissioner. The state seed commissioner shall make available to
+34 growers information that identifies sellers of agricultural hemp seed.
+35 (b) A person who sells agricultural hemp seed to a grower must be
+36 a seed distributor who has a permit under IC 15-15-1-34.
+37 IC 15-15-1-34.5.
+38 (c) All growers and handlers must keep records in accordance with
+39 rules adopted by the state seed commissioner. Upon at least three (3)
+40 days notice, the state seed commissioner may audit the required records
+41 during normal business hours. The state seed commissioner may
+42 conduct an audit for the purpose of ensuring compliance with:
+2027 IN 1083—LS 6556/DI 148
+
+3
+1 (1) this chapter;
+2 (2) rules adopted by the state seed commissioner; or
+3 (3) hemp license or agricultural hemp seed production license
+4 requirements, terms, and conditions.
+5 (d) In addition to an audit conducted in accordance with subsection
+6 (c), the state seed commissioner may inspect independently, or in
+7 cooperation with the state police department, a federal law enforcement
+8 agency, or a local law enforcement agency, any hemp crop during the
+9 crop's growth phase and take a representative composite sample for
+10 field analysis. If a crop contains an average
+11 delta-9-tetrahydrocannabinol (THC) concentration exceeding
+12 three-tenths of one percent (0.3%) on a dry weight basis, the state seed
+13 commissioner may detain, seize, or embargo the crop.
+14 (e) The state seed commissioner may revoke a license issued under
+15 this chapter to a person that fails to cooperate with:
+16 (1) the state seed commissioner;
+17 (2) the state police;
+18 (3) a federal law enforcement agency; or
+19 (4) a local law enforcement agency;
+20 in an inspection, or in the taking of a sample, under subsection (d).
+21 (f) A failure to cooperate described in subsection (e) constitutes
+22 probable cause for the state seed commissioner, state police, federal
+23 law enforcement agency, or local law enforcement agency to search the
+24 premises of the licensee's hemp operation.
+25 (g) If the state police department, a federal law enforcement agency,
+26 or a local law enforcement agency cooperates with the state seed
+27 commissioner in the detention, seizure, or embargo of a crop under this
+28 section:
+29 (1) the state police department, federal law enforcement agency,
+30 or local law enforcement agency; and
+31 (2) any officer or employee of the state police department, federal
+32 law enforcement agency, or local law enforcement agency who is
+33 involved in the detention, seizure, or embargo;
+34 is immune from civil liability for the detention, seizure, or embargo.
+35 (h) The state seed commissioner may order a hemp crop that is
+36 detained, seized, or embargoed for noncompliance with this chapter to
+37 be destroyed by the owner. However, except as prohibited by federal
+38 law, the grower may appeal to the state seed commissioner for the
+39 hemp crop to be diverted to a willing licensed processor for processing
+40 and sale for industrial use. A hemp crop that is detained, seized, or
+41 embargoed may not be used for cannabidiol, other extracts, oil, food,
+42 or cosmetic products that are used for humans or animals.
+2027 IN 1083—LS 6556/DI 148
+
+4
+1 (i) A grower shall reimburse the state seed commissioner for the
+2 cost of testing conducted on the grower's crop under this section.
+3 SECTION 3. IC 15-16-5-64.7, AS ADDED BY P.L.29-2024,
+4 SECTION 55, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+5 JULY 1, 2027]: Sec. 64.7. (a) A school must send a notification to the
+6 parents and guardians of a student and the staff at the school that they
+7 may be added to a pesticide notification registry:
+8 (1) at the start of each school year; or
+9 (2) during the school year when a student:
+10 (A) enrolls in; or
+11 (B) transfers to;
+12 the school.
+13 (b) An individual may request to be added to the registry at any time
+14 during the school year.
+15 (c) Except as provided in subsection (e), a school must, by whatever
+16 means the school determines to be appropriate, provide individuals on
+17 the registry with a pesticide notice.
+18 (d) The pesticide notice must include the following:
+19 (1) The name or address of the school.
+20 (2) The licensed commercial applicator responsible for the
+21 application, including the applicator's:
+22 (A) name;
+23 (B) license number, if applicable; and
+24 (C) telephone number.
+25 (3) The designee for information about the pesticide application
+26 if different than the applicator.
+27 (4) The anticipated date and time of the application.
+28 (5) The principal target pest.
+29 (6) A description of the application area.
+30 (7) Each pesticide to be applied, including the following:
+31 (A) The name of the manufacturer.
+32 (B) The United States Environmental Protection Agency
+33 registration number.
+34 (C) The brand name.
+35 (8) If forty-eight (48) hours advance notice is not provided, an
+36 explanation of why it was not provided.
+37 (e) The pesticide notice must be provided at least forty-eight (48)
+38 hours in advance of a pesticide application on school property.
+39 However, a pesticide notice is not required for a pesticide application:
+40 (1) made more than forty-eight (48) hours before a scheduled
+41 school day; or
+42 (2) described in section 64.5(b) of this chapter.
+2027 IN 1083—LS 6556/DI 148

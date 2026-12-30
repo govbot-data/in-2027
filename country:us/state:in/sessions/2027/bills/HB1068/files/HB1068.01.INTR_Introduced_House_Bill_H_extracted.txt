@@ -1,0 +1,123 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1068
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 34-30-37.
+Synopsis: Liability connected with motorsport activities. Provides that
+an owner, a spectator, and a promoter are immune from civil liability
+arising from a claim brought by a participant or the participant's
+personal representative concerning the: (1) damage to or loss of the
+participant's property; or (2) participant's injury or death; that results
+from the inherent risks of motorsport activities. Provides that an owner,
+a participant, and a promoter are immune from civil liability arising
+from a claim brought by a spectator or the spectator's personal
+representative concerning the: (1) damage to or loss of the spectator's
+property; or (2) spectator's injury or death; that results from the
+inherent risks of motorsport activities.
+Effective: July 1, 2027.
+Commons, Goss-Reaves, Baird
+January 11, 2027, read first time and referred to Committee on Judiciary.
+2027 IN 1068—LS 6238/DI 154
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1068
+A BILL FOR AN ACT to amend the Indiana Code concerning civil
+procedure.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 34-30-37 IS ADDED TO THE INDIANA CODE
+2 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]:
+4 Chapter 37. Liability Connected With Motorsport Activities
+5 Sec. 1. This chapter does not:
+6 (1) apply to a relationship between an employer (as defined in
+7 IC 22-3-6-1(a)) and an employee (as defined in
+8 IC 22-3-6-1(b)); or
+9 (2) prevent or limit the liability of a person that does any of
+10 the following:
+11 (A) Intentionally injures a participant or a spectator.
+12 (B) Commits an act or omission of gross negligence
+13 concerning the safety of a participant or a spectator that
+14 proximately causes the participant's or the spectator's
+15 injury or death.
+16 (C) Fails to use the degree of care that an ordinarily
+17 careful and prudent person would use under the same or
+2027 IN 1068—LS 6238/DI 154
+
+2
+1 similar circumstances.
+2 (D) Commits other acts, errors, or omissions that:
+3 (i) constitute willful or wanton misconduct, gross
+4 negligence, or criminal conduct; and
+5 (ii) proximately cause injury, damage, or death.
+6 Sec. 2. As used in this chapter, "inherent risks of motorsport
+7 activities" means the dangers or conditions that are an integral
+8 part of motorsport activities.
+9 Sec. 3. As used in this chapter, "motorsport activity" means a
+10 recreational activity, whether competitive or noncompetitive, that
+11 involves the use of a motor vehicle or off-road vehicle on a
+12 racetrack, closed course, designated trail, off-road use area, or
+13 arena.
+14 Sec. 4. As used in this chapter, "motor vehicle" means any
+15 vehicle that:
+16 (1) is manufactured primarily for use on public streets, roads,
+17 and highways (not including a vehicle operated exclusively on
+18 a rail or rails); and
+19 (2) has at least four (4) wheels.
+20 Sec. 5. (a) As used in this chapter, "off-road vehicle" means a
+21 vehicle that is:
+22 (1) self-propelled; and
+23 (2) designed primarily for off-road use.
+24 (b) The term includes a vehicle that is designed to be operated
+25 on a racetrack, closed course, or arena.
+26 Sec. 6. As used in this chapter, "owner" means an individual, a
+27 group of individuals, a club, or a business entity (as defined in
+28 IC 2-2.2-1-2), whether or not operating for profit, or an employee
+29 of a business entity, that owns real property and allows a
+30 participant to use the real property for a motorsport activity.
+31 Sec. 7. As used in this chapter, "participant" means an
+32 individual who, with an owner's permission, engages in a
+33 motorsport activity on the owner's real property whether or not
+34 the participant is required to pay a fee.
+35 Sec. 8. As used in this chapter, "promoter" means an individual,
+36 a group of individuals, a club, or a business entity (as defined in
+37 IC 2-2.2-1-2), whether or not operating for profit, or an employee
+38 of a business entity, that sponsors or organizes a participant's use
+39 of an owner's real property for a motorsport activity.
+40 Sec. 9. As used in this chapter, "spectator" means an individual
+41 who is legally present on an owner's real property for the purpose
+42 of watching a participant engage in a motorsport activity.
+2027 IN 1068—LS 6238/DI 154
+
+3
+1 Sec. 10. An owner, a spectator, and a promoter are immune
+2 from civil liability arising from a claim brought by a participant or
+3 the participant's personal representative concerning the:
+4 (1) damage to or loss of the participant's property; or
+5 (2) participant's injury or death;
+6 that results from the inherent risks of motorsport activities.
+7 Sec. 11. An owner, a participant, and a promoter are immune
+8 from civil liability arising from a claim brought by a spectator or
+9 the spectator's personal representative concerning the:
+10 (1) damage to or loss of the spectator's property; or
+11 (2) spectator's injury or death;
+12 that results from the inherent risks of motorsport activities.
+2027 IN 1068—LS 6238/DI 154

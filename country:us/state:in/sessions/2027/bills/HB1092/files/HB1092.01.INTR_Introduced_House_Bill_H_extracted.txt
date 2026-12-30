@@ -1,0 +1,102 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1092
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 36-1-31.5.
+Synopsis: Youths and street camping. Specifies that the street
+camping law does not apply to a person less than 21 years of age.
+Requires a law enforcement officer who encounters an unaccompanied
+child or an adult less than 21 years of age who is camping on certain
+public land to: (1) put the person in contact with a youth specific case
+manager; and (2) arrange to have the person transported to an
+emergency housing shelter.
+Effective: July 1, 2027.
+Rosberg
+January 11, 2027, read first time and referred to Committee on Courts and Criminal Code.
+2027 IN 1092—LS 6694/DI 106
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1092
+A BILL FOR AN ACT to amend the Indiana Code concerning local
+government.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 36-1-31.5-1, AS ADDED BY P.L.138-2026,
+2 SECTION 5, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]: Sec. 1. (a) A person at least twenty-one (21) years of
+4 age may not camp on, sleep on, or use for long term shelter land owned
+5 by the state or a political subdivision, unless the land has been
+6 authorized for that use by law.
+7 (b) If a person violates subsection (a), the law enforcement officer
+8 who discovers the violation shall first determine if there are reasonable
+9 grounds for an emergency detention of the person. If there are
+10 reasonable grounds for an emergency detention, the law enforcement
+11 officer shall proceed under IC 12-26-5 and not this chapter.
+12 (c) If:
+13 (1) a person violates subsection (a);
+14 (2) the person has not previously violated subsection (a); and
+15 (3) subsection (b) does not apply;
+16 the law enforcement officer who discovers the violation shall first give
+17 the person a warning and provide the person with information
+2027 IN 1092—LS 6694/DI 106
+
+2
+1 regarding locations authorized by law to provide services or shelter.
+2 (d) A person who knowingly or intentionally violates subsection (a)
+3 commits street camping, a Class C misdemeanor, if:
+4 (1) subsection (b) does not apply;
+5 (2) the person has received a warning under subsection (c);
+6 (3) at least forty-eight (48) hours have elapsed since the warning
+7 was issued; and
+8 (4) the person is camping or sleeping on, or using for long term
+9 shelter, land owned by the state or a political subdivision that is
+10 located within a three hundred (300) foot radius of the location
+11 where the warning under subsection (c) was issued.
+12 (e) A person charged with an offense under subsection (d) is eligible
+13 to participate in a diversion program, including:
+14 (1) a prosecutorial diversion program under IC 33-39-1-8; or
+15 (2) a forensic diversion program under IC 11-12-3.7.
+16 (f) It is a defense to a prosecution under subsection (d) that:
+17 (1) no beds are available to the person at a shelter or treatment
+18 facility located within five (5) miles of the location where the
+19 violation occurred; or
+20 (2) less than six (6) months have passed since the person was
+21 released from a facility in which the person was held following a
+22 finding that the person was mentally ill and either:
+23 (A) gravely disabled; or
+24 (B) dangerous;
+25 under IC 12-26.
+26 SECTION 2. IC 36-1-31.5-2.5 IS ADDED TO THE INDIANA
+27 CODE AS A NEW SECTION TO READ AS FOLLOWS
+28 [EFFECTIVE JULY 1, 2027]: Sec. 2.5. (a) This section applies to:
+29 (1) a child less than eighteen (18) years of age who is not
+30 accompanied by the child's parent or guardian; or
+31 (2) an adult less than twenty-one (21) years of age.
+32 (b) If a law enforcement officer encounters a person to whom
+33 this section applies who is camping on, sleeping on, or using for
+34 long term shelter land owned by the state or a political subdivision
+35 that has not been authorized for that use by law, the law
+36 enforcement officer shall:
+37 (1) put the person in contact with a youth specific case
+38 manager; and
+39 (2) arrange to have the person transported to an emergency
+40 housing facility or shelter.
+2027 IN 1092—LS 6694/DI 106

@@ -1,0 +1,404 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1093
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 20-19-13.
+Synopsis: State bullying ombudsman. Establishes a state bullying
+ombudsman (ombudsman) position within the department of education
+(department). Establishes duties and requirements of the ombudsman
+and for school corporations and charter schools. Establishes
+requirements for the department with regard to the ombudsman.
+Requires each school corporation and charter school to provide the
+ombudsman's contact information in certain rules, policies, and notices.
+Effective: July 1, 2027.
+Manning
+January 11, 2027, read first time and referred to Committee on Education.
+2027 IN 1093—LS 6580/DI 152
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1093
+A BILL FOR AN ACT to amend the Indiana Code concerning
+education.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 20-19-13 IS ADDED TO THE INDIANA CODE
+2 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]:
+4 Chapter 13. State Bullying Ombudsman
+5 Sec. 1. This chapter applies to students who are enrolled in a
+6 school corporation or charter school.
+7 Sec. 2. As used in this chapter, "bullying" has the meaning set
+8 forth in IC 20-33-8-0.2.
+9 Sec. 3. As used in this chapter, "complaint" means a complaint
+10 received by the ombudsman under section 7(a)(1) of this chapter,
+11 unless context clearly indicates otherwise.
+12 Sec. 4. As used in this chapter, "ombudsman" refers to the state
+13 bullying ombudsman appointed under section 6(b) of this chapter.
+14 Sec. 5. As used in this chapter, "targeted student" is a student
+15 who is an alleged victim of bullying or physical assault by another
+16 student.
+17 Sec. 6. (a) A state bullying ombudsman position is established
+2027 IN 1093—LS 6580/DI 152
+
+2
+1 within the department.
+2 (b) The secretary of education shall appoint the ombudsman.
+3 The secretary of education shall appoint a successor ombudsman
+4 not later than thirty (30) days after the date a vacancy in the
+5 position of the ombudsman occurs.
+6 Sec. 7. (a) The ombudsman shall do the following:
+7 (1) Receive written complaints from parents of a student or a
+8 student, if the student is an adult or emancipated minor,
+9 regarding alleged bullying or physical assault incidents that
+10 are:
+11 (A) unresolved by the applicable school corporation or
+12 charter school; or
+13 (B) resolved by the applicable school corporation or
+14 charter school, regardless of the school's determination
+15 whether the alleged bullying or physical assault incident
+16 was bullying or not;
+17 that occur on or after July 1, 2028, by a student against
+18 another student.
+19 (2) Promptly acknowledge receipt of a written complaint
+20 under subdivision (1) and provide:
+21 (A) periodic status updates to a parent or student
+22 described in subdivision (1) regarding the complaint; and
+23 (B) a notice to the parent or student, as applicable, that a
+24 complaint filed with the ombudsman does not affect any
+25 other rights or remedies that the parent or student has
+26 under law.
+27 (3) Provide technical assistance and procedural guidance to
+28 school corporations, charter schools, and families of students
+29 regarding bullying and physical assault.
+30 (4) Serve as a neutral liaison to promote the fair resolution of
+31 complaints, including helping with communication and
+32 voluntary mediation.
+33 (5) Review whether a school corporation or charter school
+34 received and assessed complaints, investigated as required,
+35 communicated appropriately, followed applicable procedures,
+36 and provided existing local review options.
+37 (6) Monitor trends in complaint data and identify patterns of
+38 noncompliance with bullying or physical assault laws, rules,
+39 and policies, as applicable.
+40 (7) Upon request by the parent or student or the school
+41 corporation or charter school involved in a complaint,
+42 provide the parent, student, school corporation, or charter
+2027 IN 1093—LS 6580/DI 152
+
+3
+1 school an appropriately redacted, as applicable, written
+2 explanation of the ombudsman's review, conclusions,
+3 recommendations, and next steps, including any information
+4 gaps that limited the review.
+5 (8) Receive, review, and provide recommended action or
+6 referrals if the ombudsman receives a complaint regarding a
+7 disciplinary action, which is not an ordinary disciplinary
+8 action, or retaliation described in section 22 of this chapter.
+9 (b) If the ombudsman receives a complaint, the ombudsman
+10 may review a school corporation's or charter school's process or
+11 procedures regarding the alleged bullying or physical assault
+12 incident only after the earliest of the following:
+13 (1) Completion of the school corporation's or charter school's
+14 process or procedures.
+15 (2) A written refusal by the superintendent of a school
+16 corporation or administrator of a charter school to consider
+17 a complaint of alleged bullying or physical assault.
+18 (3) A date established and published by the school corporation
+19 or charter school by which a final decision regarding a
+20 complaint is due.
+21 (4) Thirty (30) business days after the date the superintendent
+22 of a school corporation or the administrator of a charter
+23 school receives a written request by a parent or student for
+24 review of the handling by a school of an incident of alleged
+25 bullying or physical assault.
+26 (5) The expiration of an applicable legal deadline or published
+27 local deadline.
+28 Sec. 8. For a complaint to be eligible for review by the
+29 ombudsman, the complaint must describe a plausible process or
+30 procedural concern.
+31 Sec. 9. The ombudsman:
+32 (1) may review:
+33 (A) a complaint;
+34 (B) information supplied by a parent of a student or a
+35 student, as applicable, involved in an alleged bullying or
+36 physical assault incident by a student against another
+37 student;
+38 (C) the school corporation's or charter school's records of
+39 the alleged bullying or physical assault incident; and
+40 (D) any other relevant existing records reasonably
+41 required as follow-up for procedural review;
+42 for the purpose of reviewing the school corporation's or
+2027 IN 1093—LS 6580/DI 152
+
+4
+1 charter school's process or procedures;
+2 (2) may issue only advisory recommendations regarding
+3 complaints;
+4 (3) may not conduct a full investigation of the incident; and
+5 (4) may not overturn discipline, order punishments, decide
+6 legal liability, compel student testimony, conduct open ended
+7 discovery, or repeat a school corporation's or charter school's
+8 investigation.
+9 Sec. 10. (a) The ombudsman may decline to review or close
+10 complaints or matters within a complaint that:
+11 (1) are outside the ombudsman's scope of authority;
+12 (2) have been resolved;
+13 (3) are duplicative and without material new information; or
+14 (4) are incomplete after reasonable measures taken by the
+15 ombudsman to receive the information.
+16 (b) If the ombudsman declines to review a complaint under this
+17 section, the ombudsman shall provide the parent or student, as
+18 applicable, with a written notice that:
+19 (1) includes the reason the ombudsman is declining to review
+20 the complaint; and
+21 (2) provides the parent or student information, if any, to assist
+22 the parent or student with resolving the subject matter of the
+23 complaint.
+24 Sec. 11. If a complaint contains matters not within the
+25 ombudsman's authority to review, the ombudsman shall:
+26 (1) review any subject matter that is within the ombudsman's
+27 authority to review; and
+28 (2) provide notice to the parent or student, as applicable,
+29 regarding any matters in the complaint that the ombudsman
+30 does not have authority to review.
+31 Sec. 12. (a) After accepting an eligible complaint for review, the
+32 ombudsman:
+33 (1) shall notify the applicable school corporation or charter
+34 school that the complaint has been accepted; and
+35 (2) may request information relevant to the subject matter in
+36 the complaint.
+37 (b) A school corporation or charter school shall provide the
+38 ombudsman with:
+39 (1) a substantive written response to the complaint not later
+40 than fifteen (15) business days after receiving the notice under
+41 subsection (a)(1), regardless of whether the ombudsman
+42 requests information under subsection (a)(2); and
+2027 IN 1093—LS 6580/DI 152
+
+5
+1 (2) subject to subsection (d), any information requested under
+2 subsection (a)(2) not later than fifteen (15) business days after
+3 receiving the request.
+4 (c) Upon a request by a school corporation or charter school, the
+5 ombudsman may extend for good cause the time period by which
+6 a school corporation or charter school is required to respond under
+7 subsection (b).
+8 (d) If the school corporation or charter school is unable to
+9 provide information requested by the ombudsman in compliance
+10 with state or federal privacy laws, the school corporation or
+11 charter school shall, not later than fifteen (15) business days after
+12 the school corporation or charter school receives a request under
+13 subsection (a)(2), provide the ombudsman with a written notice
+14 that explains the information the school corporation or charter
+15 school may not provide and the federal or state law that prohibits
+16 the disclosure.
+17 Sec. 13. (a) Except as provided in subsection (c), not later than
+18 forty-five (45) business days after the date the ombudsman receives
+19 a complaint, the ombudsman shall:
+20 (1) issue written findings and advisory recommendations, as
+21 applicable; and
+22 (2) mail a copy of the written findings and advisory
+23 recommendations to the parent or student, as applicable, and
+24 the school corporation or charter school;
+25 regarding the complaint.
+26 (b) If the ombudsman is unable to meet the requirements under
+27 subsection (a) within the time period established under subsection
+28 (a), the ombudsman may extend the time period for an additional
+29 fifteen (15) business days. The ombudsman may extend the time
+30 period under this subsection only one (1) time.
+31 (c) If the ombudsman does not issue written findings or advisory
+32 recommendations under subsection (a), the ombudsman shall, not
+33 later than forty-five (45) business days after the date the
+34 ombudsman receives a complaint:
+35 (1) issue an appropriate written disposition that includes the
+36 explanation for declining or closing a complaint; and
+37 (2) mail a copy of the written disposition to the parent or
+38 student, as applicable, and the school corporation or charter
+39 school.
+40 Sec. 14. (a) If the ombudsman issues recommendations
+41 regarding the procedures or process of a school corporation or
+42 charter school, the school corporation or charter school shall, not
+2027 IN 1093—LS 6580/DI 152
+
+6
+1 later than fifteen (15) business days after the school corporation or
+2 charter school receives the recommendations, submit a written
+3 response to the ombudsman stating which recommendations the
+4 school corporation or charter school accepts, partially accepts, or
+5 declines and an explanation regarding the school corporation's or
+6 charter school's decision to accept, partially accept, or decline.
+7 (b) If a school corporation or charter school accepts or partially
+8 accepts a recommendation under subsection (a), the school
+9 corporation or charter school shall do the following:
+10 (1) In the written response to the ombudsman described in
+11 subsection (a):
+12 (A) identify the actions the school corporation or charter
+13 school plans to take on the accepted or partially accepted
+14 recommendations; and
+15 (B) provide an expected completion date for each planned
+16 action identified in clause (A).
+17 (2) For each action identified under subdivision (1)(A),
+18 provide a brief written update to the ombudsman not later
+19 than the expected completion date that:
+20 (A) confirms the action is complete;
+21 (B) explains why the action is not complete and provides a
+22 revised expected completion date; or
+23 (C) explains why the school corporation or charter school
+24 has decided not to proceed with the action.
+25 (c) A school corporation or charter school that provides an
+26 update under subsection (b)(2)(B) shall provide another update
+27 under subsection (b)(2) not later than the revised expected
+28 completion date. This requirement applies to each revised expected
+29 completion date until the school corporation or charter school
+30 provides an update described in subsection (b)(2)(A) or (b)(2)(C)
+31 for the action.
+32 (d) Upon request by a school corporation or charter school, the
+33 ombudsman may extend for good cause the time period by which
+34 a school corporation or charter school is required to respond under
+35 subsection (a).
+36 (e) A school corporation or charter school is not required to
+37 accept or implement a recommendation by the ombudsman, even
+38 if the school corporation or charter school previously accepted or
+39 partially accepted a recommendation.
+40 Sec. 15. (a) If a school corporation or charter school fails to
+41 respond to the ombudsman as required under section 12 or 14 of
+42 this chapter, the ombudsman shall provide written notice to the
+2027 IN 1093—LS 6580/DI 152
+
+7
+1 superintendent of the school corporation or the administrator of
+2 the charter school and provide a reasonable opportunity for the
+3 superintendent or administrator to respond. If, after a reasonable
+4 time has passed and the school corporation or charter school
+5 continues to fail to respond, the ombudsman shall do the following:
+6 (1) Document the:
+7 (A) failure of the school corporation or charter school to
+8 respond; and
+9 (B) effect of the failure on the ombudsman's review.
+10 (2) Report the school corporation or charter school to the
+11 secretary of education for any recurring issues with:
+12 (A) complaints with regard to; or
+13 (B) failures to respond by;
+14 the school corporation or charter school.
+15 (b) A school corporation's or charter school's failure to respond,
+16 as described in subsection (a), does not, by itself, establish that the
+17 underlying alleged bullying or physical assault incident is true.
+18 Sec. 16. The ombudsman shall do the following:
+19 (1) Establish procedures to receive and investigate complaints.
+20 (2) Establish physical, technological, and administrative
+21 access controls for all information maintained by the
+22 ombudsman.
+23 (3) Except as necessary to investigate and resolve a complaint,
+24 ensure that the identity of a complainant will not be disclosed
+25 without:
+26 (A) the complainant's written consent; or
+27 (B) a court order.
+28 Sec. 17. (a) The ombudsman shall do the following annually:
+29 (1) Prepare a report that includes the following:
+30 (A) The activities of the office of the state bullying
+31 ombudsman.
+32 (B) A summary of the following:
+33 (i) The volume and outcomes of the complaints received
+34 by the ombudsman.
+35 (ii) Response times for both the ombudsman and the
+36 school corporations and charter schools involved.
+37 (iii) Recurring issues.
+38 (iv) Training activity.
+39 (C) Any policy recommendations by the ombudsman.
+40 (D) Any other issues, concerns, or information concerning
+41 the alleged bullying or physical assault of students in
+42 school.
+2027 IN 1093—LS 6580/DI 152
+
+8
+1 (2) Submit a copy of the report under subdivision (1) to the
+2 following:
+3 (A) The governor.
+4 (B) The legislative council.
+5 A report provided under this subdivision to the legislative
+6 council must be in an electronic format under IC 5-14-6.
+7 (b) The report described in subsection (a), and any other report
+8 disclosed to the public under this chapter, may not include
+9 personal, identifiable information about an individual or the name
+10 of a school, school corporation, or charter school.
+11 Sec. 18. Subject to section 7(a)(7) of this chapter, all records or
+12 other information regarding a complaint, an investigation,
+13 findings, recommendations, and written dispositions under this
+14 chapter are confidential and are not public records. This section
+15 does not prohibit:
+16 (1) disclosures required under this chapter to the persons
+17 entitled to receive them, with redactions required by state or
+18 federal law;
+19 (2) subject to section 17(b) of this chapter, public disclosure of
+20 the annual report required under section 17(a) of this
+21 chapter; or
+22 (3) public access to school policies or general information
+23 about the office of the state bullying ombudsman that is
+24 otherwise available to the public.
+25 Sec. 19. (a) If the ombudsman reasonably believes that a conflict
+26 of interest exists with respect to the exercise of the ombudsman's
+27 official duties in a particular complaint, the ombudsman:
+28 (1) shall disclose to the department that a conflict of interest
+29 exists; and
+30 (2) is recused from the ombudsman's duties regarding the
+31 complaint.
+32 (b) If the ombudsman is recused under subsection (a), the
+33 secretary of education shall designate another department
+34 employee to perform the duties of the ombudsman with regard to
+35 the complaint.
+36 Sec. 20. The department shall do the following:
+37 (1) Be staffed, operational, and able to perform the duties and
+38 requirements of this chapter not later than July 1, 2028.
+39 (2) Establish staffing procedures, intake systems, and privacy
+40 guidelines for use under this chapter not later than July 1,
+41 2028.
+42 (3) Provide staff and administrative support to the
+2027 IN 1093—LS 6580/DI 152
+
+9
+1 ombudsman.
+2 (4) Post the ombudsman's contact information on the
+3 department's website.
+4 (5) Establish guidance for the ombudsman regarding privacy
+5 of records and other information, including guidelines
+6 regarding access, confidentiality, and redaction.
+7 (6) Use recurring issues to improve model policies,
+8 investigative procedures, complaint forms, communication
+9 with families, prevention resources, and training regarding
+10 incidents of bullying or physical assault.
+11 Sec. 21. Each school corporation and charter school shall
+12 include the ombudsman's contact information in the school
+13 corporation's or charter school's:
+14 (1) discipline rules adopted under IC 20-33-8-13.5, as
+15 applicable;
+16 (2) bullying policy, as applicable; and
+17 (3) notice to a parent of a targeted student regarding an
+18 alleged bullying or physical assault incident.
+19 Sec. 22. A school corporation, charter school, or employee of a
+20 school corporation or charter school may not take any disciplinary
+21 action or retaliate against any school staff, student, parent, or
+22 witness because of good faith reporting or participation in the
+23 filing, investigation, or review of a complaint under this chapter.
+24 Sec. 23. Nothing in this chapter may be construed to supersede:
+25 (1) reporting requirements under IC 20-33-8-13.5; or
+26 (2) the duty to report child abuse or neglect, as required
+27 under IC 31-33-5.
+2027 IN 1093—LS 6580/DI 152

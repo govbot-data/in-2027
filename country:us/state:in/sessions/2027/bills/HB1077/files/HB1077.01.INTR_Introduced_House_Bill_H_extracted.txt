@@ -1,0 +1,150 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1077
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 2-5-56.2.
+Synopsis: Task force on local government finance. Establishes the
+local government finance task force (task force) to: (1) study the impact
+of reduced revenue to political subdivisions, including the impact on
+public safety, infrastructure, and public schools, resulting from Senate
+Bill 1 (2025) and other legislation enacted by the general assembly in
+the 2025, 2026, 2027, and 2028 legislative sessions; and (2) make
+recommendations to address funding shortfalls. Sets forth the
+membership, and requires the task force to issue a report to the general
+assembly and the governor.
+Effective: June 1, 2027.
+Gramlich
+January 11, 2027, read first time and referred to Committee on Government and Regulatory
+Reform.
+2027 IN 1077—LS 6381/DI 51
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1077
+A BILL FOR AN ACT to amend the Indiana Code concerning the
+general assembly.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 2-5-56.2 IS ADDED TO THE INDIANA CODE
+2 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+3 JUNE 1, 2027]:
+4 Chapter 56.2. Local Government Finance Task Force
+5 Sec. 1. As used in this chapter, "task force" refers to the local
+6 government finance task force established by section 2 of this
+7 chapter.
+8 Sec. 2. The local government finance task force is established as
+9 a temporary task force serving the general assembly.
+10 Sec. 3. (a) The task force consists of the following seventeen (17)
+11 voting members:
+12 (1) Six (6) members of the senate, appointed as follows:
+13 (A) Four (4) members appointed by the president pro
+14 tempore.
+15 (B) Two (2) members appointed by the minority leader of
+16 the senate.
+17 (2) Six (6) members of the house of representatives, appointed
+2027 IN 1077—LS 6381/DI 51
+
+2
+1 as follows:
+2 (A) Four (4) members appointed by the speaker.
+3 (B) Two (2) members appointed by the minority leader of
+4 the house of representatives.
+5 (3) The state fire marshal.
+6 (4) The following four (4) members appointed by the
+7 governor:
+8 (A) One (1) member representing counties after
+9 considering the recommendation of the Association of
+10 Indiana Counties.
+11 (B) One (1) member representing municipalities after
+12 considering the recommendation of Accelerate Indiana
+13 Municipalities.
+14 (C) One (1) member representing townships.
+15 (D) One (1) member representing school corporations.
+16 (b) Not later than July 30, 2027, the:
+17 (1) chairperson of the legislative council shall select a member
+18 of the task force to serve as the chairperson of the task force;
+19 and
+20 (2) vice chairperson of the legislative council shall select a
+21 member of the task force to serve as the vice chairperson of
+22 the task force.
+23 The members selected under subdivisions (1) and (2) shall serve as
+24 chairperson and vice chairperson, respectively, until April 30,
+25 2028. Beginning May 1, 2028, the member initially appointed under
+26 subdivision (2) shall instead serve as the chairperson of the task
+27 force, and the member initially appointed under subdivision (1)
+28 shall instead serve as the vice chairperson of the task force.
+29 (c) A member of the task force serves for the duration of the
+30 task force.
+31 (d) If a vacancy occurs on the task force, the appointing
+32 authority that appointed the member whose position is vacant shall
+33 appoint an individual to fill the vacancy. An individual appointed
+34 to fill a vacancy must have the qualifications that the vacating
+35 member must have. An individual appointed to fill a vacancy
+36 serves for the remainder of the task force's duration.
+37 (e) Appointments to the task force under this section must be
+38 made not later than July 30, 2027.
+39 Sec. 4. (a) Nine (9) members of the task force constitute a
+40 quorum.
+41 (b) The affirmative vote of at least a majority of the members at
+42 a meeting at which a quorum is present is necessary for the task
+2027 IN 1077—LS 6381/DI 51
+
+3
+1 force to take action on any measure, including final reports, other
+2 than to meet and take testimony.
+3 (c) The task force shall meet at the call of the chairperson.
+4 Sec. 5. All meetings of the task force shall be open to the public
+5 in accordance with and subject to IC 5-14-1.5. All records of the
+6 task force shall be subject to the requirements of IC 5-14-3.
+7 Sec. 6. The task force shall study the impact of reduced revenue
+8 to political subdivisions, including the impact on public safety,
+9 infrastructure, and public schools, resulting from P.L.68-2025
+10 (Senate Bill 1) and other legislation enacted by the general
+11 assembly in the 2025, 2026, 2027, and 2028 legislative sessions.
+12 Sec. 7. The task force shall make recommendations based upon
+13 the study conducted under section 6 of this chapter, including
+14 recommendations to address funding shortfalls.
+15 Sec. 8. The task force shall:
+16 (1) issue a report setting forth the determinations and
+17 recommendations made under this chapter; and
+18 (2) not later than October 31 in 2027 and 2028, submit the
+19 report:
+20 (A) in an electronic format under IC 5-14-6 to the
+21 executive director of the legislative services agency for
+22 distribution to the members of the general assembly; and
+23 (B) to the governor.
+24 Sec. 9. The legislative services agency shall provide staff support
+25 to the task force.
+26 Sec. 10. (a) Each legislative member and each lay member of the
+27 task force is entitled to receive the same per diem, mileage, and
+28 travel allowances paid to individuals serving as legislative and lay
+29 members, respectively, on an interim study committee established
+30 by the legislative council.
+31 (b) A member of the task force who is a state employee is not
+32 entitled to a per diem. However, the member is entitled to receive
+33 the same travel allowances paid to members of the task force
+34 described in subsection (a).
+35 Sec. 11. The task force's expenses, including the payment of per
+36 diem, mileage, and travel allowances under section 10 of this
+37 chapter, are payable from amounts appropriated to the legislative
+38 council.
+39 Sec. 12. This chapter expires November 1, 2028.
+40 SECTION 2. An emergency is declared for this act.
+2027 IN 1077—LS 6381/DI 51

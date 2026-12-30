@@ -1,0 +1,179 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1081
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 4-10-22-3; IC 6-1.1-22.3.
+Synopsis: School funding stabilization fund. Establishes the school
+funding stabilization fund (fund) for the purpose of distributing grants
+each year to qualified school corporations that have experienced or are
+expected to experience significant revenue losses as a result of the
+property tax provisions enacted in SEA 1 in the 2025 session. Provides
+that the department of local government finance (department) shall
+administer the fund. Requires 100% of the excess reserves to be
+transferred to the fund each odd-numbered year beginning in 2027.
+Provides that a school corporation wishing to receive a grant from the
+fund must apply to the department. Allows the department to distribute
+money from the fund using a needs based approach based on the
+information provided to the department by the school corporation after
+first giving priority to those school corporations that sought a property
+tax increase by voter approved referendum in the most recent general
+election which failed. Urges the legislative council to assign to the
+appropriate study committee during the 2027 legislative interim the
+task of studying issues related to the school funding formula and the
+methodology used to determine state funding of schools in Indiana.
+Makes an appropriation.
+Effective: Upon passage; July 1, 2027.
+Townsend
+January 11, 2027, read first time and referred to Committee on Ways and Means.
+2027 IN 1081—LS 6562/DI 116
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1081
+A BILL FOR AN ACT to amend the Indiana Code concerning state
+and local administration and to make an appropriation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 4-10-22-3, AS AMENDED BY P.L.201-2023,
+2 SECTION 66, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]: Sec. 3. (a) This subsection does not apply in calendar
+4 year 2016, or calendar year 2025, or calendar year 2027, and each
+5 applicable calendar year thereafter. If, after completing the
+6 presentation to the state budget committee described in section 2 of this
+7 chapter, the amount of the excess reserves is fifty million dollars
+8 ($50,000,000) or more, the governor shall do the following:
+9 (1) If the year is calendar year 2013, transfer one hundred percent
+10 (100%) of the excess reserves to the pension stabilization fund
+11 established by IC 5-10.4-2-5 for the purposes of the pension
+12 stabilization fund. If the year is calendar year 2014 or the calendar
+13 year is 2017 or an odd-numbered year thereafter other than
+14 calendar year 2023 or 2025, transfer fifty percent (50%) of any
+15 excess reserves to the pension stabilization fund established by
+16 IC 5-10.4-2-5 for the purposes of the pension stabilization fund.
+17 If the year is calendar year 2023, transfer the first one billion
+2027 IN 1081—LS 6562/DI 116
+
+2
+1 dollars ($1,000,000,000) of any excess reserves to the pension
+2 stabilization fund established by IC 5-10.4-2-5 for the purposes of
+3 the pension stabilization fund.
+4 (2) If the year is calendar year 2014 or the calendar year is 2017
+5 or an odd-numbered year thereafter other than calendar year 2023
+6 or 2025, use fifty percent (50%) of any excess reserves for the
+7 purposes of providing an automatic taxpayer refund under section
+8 4 of this chapter. If the year is calendar year 2023, after
+9 transferring the first one billion dollars ($1,000,000,000) to the
+10 pension stabilization fund under subdivision (1), use the
+11 remaining excess reserves, if any, for the purposes of providing
+12 an automatic taxpayer refund under section 4 of this chapter.
+13 (b) This subsection applies only in calendar year 2016. If excess
+14 reserves exist, and after completing the calculation required in section
+15 1 of this chapter and the presentation to the state budget committee
+16 described in section 2 of this chapter, the governor shall transfer one
+17 hundred percent (100%) of the excess reserves as follows:
+18 (1) Fifty-five percent (55%) of the excess reserves transferred
+19 shall be transferred to the state highway fund.
+20 (2) Forty-five percent (45%) of the excess reserves transferred
+21 shall be transferred to the local road and bridge matching grant
+22 fund established by IC 8-23-30.
+23 This transfer shall be made from the state general fund. Money
+24 transferred to the state highway fund under this subsection is
+25 appropriated from the state highway fund to the Indiana department of
+26 transportation for the Indiana department of transportation's use for
+27 preserving and reconstructing existing state highways and bridges for
+28 which the Indiana department of transportation is responsible. Money
+29 transferred to the state highway fund under this subsection does not
+30 revert to the state general fund at the end of a state fiscal year.
+31 (c) Beginning in calendar year 2027, after completing the
+32 presentation to the state budget committee described in section 2
+33 of this chapter, if excess reserves exist, the governor shall transfer
+34 one hundred percent (100%) of the excess reserves to the school
+35 funding stabilization fund established under IC 6-1.1-22.3 for the
+36 purpose of the school funding stabilization fund.
+37 SECTION 2. IC 6-1.1-22.3 IS ADDED TO THE INDIANA CODE
+38 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+39 JULY 1, 2027]:
+40 Chapter 22.3. School Funding Stabilization Fund
+41 Sec. 1. As used in this chapter, "department" refers to the
+42 department of local government finance.
+2027 IN 1081—LS 6562/DI 116
+
+3
+1 Sec. 2. As used in this chapter, "fund" refers to the school
+2 funding stabilization fund established by section 4 of this chapter.
+3 Sec. 3. As used in this chapter, "qualified school corporation"
+4 means a school corporation (as defined in IC 6-1.1-1-16) that has
+5 experienced or is expected to experience significant revenue losses
+6 as a result of the property tax provisions enacted in SEA 1 in the
+7 2025 session of the general assembly.
+8 Sec. 4. (a) The school funding stabilization fund is established
+9 for the purpose of distributing grants each year to qualified school
+10 corporations. The department shall administer the fund.
+11 (b) The fund consists of the following:
+12 (1) Money transferred to the fund under IC 4-10-22-3(c).
+13 (2) Appropriations.
+14 (c) The expenses of administering the fund shall be paid from
+15 money in the fund.
+16 (d) The treasurer of state shall invest the money in the fund not
+17 currently needed to meet the obligations of the fund in the same
+18 manner as other public money may be invested. Interest that
+19 accrues from these investments shall be deposited in the fund.
+20 (e) Money in the fund at the end of a state fiscal year does not
+21 revert to the state general fund.
+22 (f) Money in the fund is continuously appropriated for the
+23 purposes set forth in this chapter.
+24 Sec. 5. (a) A school corporation wishing to receive a grant from
+25 the fund must apply to the department. The department shall
+26 establish the manner, timing, form, and information required for
+27 a school corporation to apply for a grant from the fund.
+28 (b) A school corporation that applies for a grant must provide
+29 to the department upon request any information that the
+30 department deems necessary for the purpose of a determination
+31 under this chapter.
+32 Sec. 6. Upon application and subject to section 7 of this chapter,
+33 the department may distribute money from the fund in the form of
+34 grants each year to qualified school corporations using a needs
+35 based approach based on the information provided to the
+36 department by the school corporation.
+37 Sec. 7. The department must give first priority to those school
+38 corporations that sought a property tax increase by voter approved
+39 referendum in the most recent general election which failed.
+40 Sec. 8. Money received by a qualified school corporation under
+41 this chapter shall not be considered in determining the school
+42 corporation's maximum permissible ad valorem property tax levy.
+2027 IN 1081—LS 6562/DI 116
+
+4
+1 SECTION 3. [EFFECTIVE UPON PASSAGE] (a) As used in this
+2 SECTION, "legislative council" refers to the legislative council
+3 created by IC 2-5-1.1-1.
+4 (b) During the 2027 legislative interim, the legislative council is
+5 urged to assign to the appropriate study committee the task of
+6 studying issues related to the school funding formula and the
+7 methodology used to determine state funding of schools in Indiana.
+8 (c) If the study topics described in subsection (b) are assigned to
+9 the appropriate study committee the study committee shall issue a
+10 final report to the legislative council containing the study
+11 committee's findings and recommendations, including any
+12 recommended legislation concerning the topics, in an electronic
+13 format under IC 5-14-6 not later than November 1, 2027.
+14 (d) This SECTION expires December 31, 2027.
+15 SECTION 4. An emergency is declared for this act.
+2027 IN 1081—LS 6562/DI 116

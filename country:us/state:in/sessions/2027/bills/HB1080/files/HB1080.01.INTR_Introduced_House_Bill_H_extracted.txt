@@ -1,0 +1,141 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1080
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 36-7-41.7.
+Synopsis: Community revitalization. Requires the executive of each
+county, city, or town to establish a coordinating committee on
+community excellence and stewardship (committee). Specifies the
+membership and duties of the committee. Requires the committee to
+submit a report to the Indiana housing and community development
+authority (IHCDA) and the legislative council. Requires the IHCDA to
+provide technical assistance to a community upon request. Provides
+that the IHCDA may, subject to appropriation from the general
+assembly, establish a grant program to assist communities in the
+implementation of the statute.
+Effective: Upon passage.
+Townsend
+January 11, 2027, read first time and referred to Committee on Local Government.
+2027 IN 1080—LS 6590/DI 92
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1080
+A BILL FOR AN ACT to amend the Indiana Code concerning local
+government.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 36-7-41.7 IS ADDED TO THE INDIANA CODE
+2 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+3 UPON PASSAGE]:
+4 Chapter 41.7. Community Excellence and Stewardship
+5 Sec. 1. This chapter applies to a county, city, or town.
+6 Sec. 2. As used in this chapter, "authority" refers to the Indiana
+7 housing and community development authority created by
+8 IC 5-20-1.
+9 Sec. 3. As used in this chapter, "blight" refers to any of the
+10 following:
+11 (1) Abandoned property.
+12 (2) Overgrown lots.
+13 (3) The presence of excessive trash or debris.
+14 (4) Damaged or unsafe buildings.
+15 (5) Faded, damaged, or weathered public infrastructure.
+16 (6) Any other factor relating to the appearance of property
+17 and infrastructure that is a barrier to achieving excellence
+2027 IN 1080—LS 6590/DI 92
+
+2
+1 and fostering stewardship within the community.
+2 Sec. 4. As used in this chapter, "community" refers to a county,
+3 city, or town.
+4 Sec. 5. Before September 1, 2027, the executive of each
+5 community must establish a committee to coordinate the
+6 community's efforts to combat blight, promote excellence, and
+7 foster stewardship.
+8 Sec. 6. (a) A committee established under section 5 of this
+9 chapter must consist of five (5) residents of the community
+10 appointed by the executive as follows:
+11 (1) One (1) individual employed by the community who has
+12 experience in public works or the maintenance of community
+13 property and infrastructure.
+14 (2) Two (2) individuals with experience in design,
+15 architecture, landscaping, or construction.
+16 (3) Two (2) individuals with experience in marketing,
+17 community relations, or communications.
+18 (b) Not more than three (3) of the members appointed under
+19 this section may be affiliated with the same political party.
+20 (c) A member of the committee is not entitled to a salary per
+21 diem. However, a member is entitled to reimbursement for travel
+22 expenses incurred in connection with the member's duties, as
+23 provided in the travel policies and procedures established by an
+24 applicable ordinance of the community.
+25 Sec. 7. A committee established under section 5 of this chapter
+26 is charged with coordinating the community's efforts to promote
+27 excellence and foster stewardship by improving the appearance of
+28 the property and infrastructure located in the community. The
+29 committee shall do the following:
+30 (1) Assess the appearance of the community.
+31 (2) Identify blight and other ways in which the appearance of
+32 public infrastructure and privately owned property may be
+33 improved.
+34 (3) Develop a strategy for eliminating blight and improving
+35 the appearance of the community's public infrastructure.
+36 (4) Encourage private property owners to invest in improving
+37 the appearance of properties.
+38 (5) Advise the fiscal body, legislative body, and executive of
+39 the community on establishing amnesty and other programs
+40 that enable private property owners to voluntarily improve
+41 the appearance of their properties without governmental
+42 intervention.
+2027 IN 1080—LS 6590/DI 92
+
+3
+1 (6) Establish goals for the community's restoration efforts
+2 under this chapter and monitor the community's progress
+3 toward meeting those goals.
+4 (7) Serve as a liaison between the community and the
+5 community's governmental officials.
+6 (8) Apply for grants and other aid that may be used to fund
+7 the community's efforts under this chapter.
+8 Sec. 8. A committee established under section 5 of this chapter
+9 may receive and review complaints from residents of the
+10 community. The committee shall advise the community's
+11 governmental officials on the community's response to any verified
+12 complaint reviewed by the committee.
+13 Sec. 9. Before July 1, 2028, a committee established under
+14 section 5 of this chapter shall submit a report to the authority and
+15 to the legislative council in an electronic format under IC 5-14-6
+16 that:
+17 (1) identifies where blight is present in the community and
+18 where other areas of the community need improvement in
+19 appearances;
+20 (2) describes the community's strategy for removing blight
+21 and improving the community's appearance; and
+22 (3) describes the financial and other challenges that the
+23 community faces in deploying the strategy described in
+24 subdivision (2).
+25 Sec. 10. The authority shall provide technical assistance to a
+26 community requesting assistance in the deployment of the
+27 community's strategy to combat blight.
+28 Sec. 11. Subject to appropriation from the general assembly, the
+29 authority may establish a grant program for assisting communities
+30 in the implementation of this chapter.
+31 SECTION 2. An emergency is declared for this act.
+2027 IN 1080—LS 6590/DI 92

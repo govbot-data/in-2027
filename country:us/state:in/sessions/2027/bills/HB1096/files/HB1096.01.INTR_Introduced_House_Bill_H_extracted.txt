@@ -1,0 +1,185 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1096
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 31-9-2.1; IC 31-19-5.5; IC 35-52-31.
+Synopsis: Adoption. Establishes: (1) the birth mother registry; (2)
+requirements regarding the registry; (3) fees associated with the
+registry; and (4) a birth mother registry fund. Provides that, subject to
+certain defenses, a person who knowingly or intentionally: (1) registers
+false information; or (2) releases or requests confidential information;
+commits a Class A misdemeanor.
+Effective: July 1, 2027.
+Genda
+January 11, 2027, read first time and referred to Committee on Judiciary.
+2027 IN 1096—LS 6767/DI 148
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1096
+A BILL FOR AN ACT to amend the Indiana Code concerning
+family law and juvenile law.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 31-9-2.1-206, AS ADDED BY P.L.145-2026,
+2 SECTION 161, IS AMENDED TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2027]: Sec. 206. (a) "Registry", for purposes of
+4 IC 31-19-5, refers to the putative father registry established by
+5 IC 31-19-5-2.
+6 (b) "Registry", for purposes of IC 31-19-5.5, refers to the birth
+7 mother registry established by IC 31-19-5.5-1.
+8 SECTION 2. IC 31-9-2.1-231, AS ADDED BY P.L.145-2026,
+9 SECTION 161, IS AMENDED TO READ AS FOLLOWS
+10 [EFFECTIVE JULY 1, 2027]: Sec. 231. "State department", for
+11 purposes of IC 31-19-5 and IC 31-19-5.5, refers to the Indiana
+12 department of health.
+13 SECTION 3. IC 31-19-5.5 IS ADDED TO THE INDIANA CODE
+14 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+15 JULY 1, 2027]:
+16 Chapter 5.5. Birth Mother Registry
+17 Sec. 1. The birth mother registry is established within the
+2027 IN 1096—LS 6767/DI 148
+
+2
+1 Indiana department of health. The state department may adopt
+2 rules under IC 4-22-2 to administer the registry.
+3 Sec. 2. The registry's purpose is to determine whether a birth
+4 mother has entered into an agreement with:
+5 (1) a licensed child placing agency;
+6 (2) an attorney; or
+7 (3) a prospective adoptive parent who is working with a
+8 licensed child placing agency or attorney;
+9 regarding the potential adoption of the birth mother's unborn
+10 child.
+11 Sec. 3. If a birth mother enters into an agreement with a
+12 licensed child placing agency, an attorney, or a prospective
+13 adoptive parent described in section 2 of this chapter regarding the
+14 potential adoption of the birth mother's unborn child, the licensed
+15 child placing agency or attorney shall, not later than ten (10)
+16 business days after the date the agreement is entered into, submit
+17 to the state department the following information:
+18 (1) The legal name of the birth mother.
+19 (2) The birth mother's date of birth.
+20 (3) The name and contact information of the licensed child
+21 placing agency or attorney.
+22 Sec. 4. The state department shall maintain the information
+23 submitted under section 3 of this chapter in the registry.
+24 Sec. 5. To receive registry information under section 11 of this
+25 chapter, a licensed child placing agency or attorney shall:
+26 (1) register on a form prescribed by the state department and
+27 pay a fifty dollar ($50) registration fee;
+28 (2) sign a written agreement that the licensed child placing
+29 agency or attorney will only request information in the
+30 registry regarding a birth mother with whom the licensed
+31 child placing agency, attorney, or prospective adoptive parent
+32 who is working with the licensed child placing agency or
+33 attorney has entered into an agreement; and
+34 (3) pay a sixteen dollar ($16) user fee for each search request
+35 made to the registry.
+36 Sec. 6. Each licensed child placing agency and attorney that
+37 registers under section 5 of this chapter is responsible for
+38 submitting to the state department an amended registration each
+39 time the information supplied by the child placing agency or
+40 attorney changes.
+41 Sec. 7. A licensed child placing agency or attorney shall notify
+42 the state department if an agreement with a birth mother is
+2027 IN 1096—LS 6767/DI 148
+
+3
+1 terminated or no longer in effect.
+2 Sec. 8. Not later than five (5) days after the state department
+3 receives a notification under section 7 of this chapter, the state
+4 department shall remove the birth mother's name from the
+5 registry with regard to the specific child placing agency or
+6 attorney.
+7 Sec. 9. The state department shall:
+8 (1) prescribe a registration form for the information that a
+9 licensed child placing agency or attorney submits along with
+10 the applicable registration fee under section 5 of this chapter;
+11 (2) make the registration forms available through the state
+12 department; and
+13 (3) collect a user fee for each search the state department runs
+14 in response to a request made by a licensed child placing
+15 agency or attorney.
+16 Sec. 10. A licensed child placing agency or attorney that
+17 arranges an adoption or may arrange an adoption may at any time
+18 after registering and paying the registration fee request that the
+19 state department search the registry to determine whether the
+20 birth mother is listed in the registry as having entered into an
+21 agreement with another licensed child placing agency, attorney, or
+22 prospective adoptive parent who is working with a licensed child
+23 placing agency or attorney. The required user fee must be paid at
+24 the same time a search request is made.
+25 Sec. 11. (a) Not later than five (5) days after receiving a request
+26 and the user fee under section 10 of this chapter, the state
+27 department shall:
+28 (1) search the state department's records of registered birth
+29 mothers; and
+30 (2) provide a notice to the licensed child placing agency or
+31 attorney verifying whether the birth mother is listed in the
+32 registry.
+33 (b) Whenever the state department finds that one (1) or more
+34 licensed child placing agencies or attorneys submitted information
+35 regarding a birth mother under section 3 of this chapter, the state
+36 department shall provide the following to the licensed child placing
+37 agency or attorney:
+38 (1) Confirmation that the birth mother is listed in the registry.
+39 (2) The number of licensed child placing agencies or attorneys
+40 that submitted information under section 3 of this chapter.
+41 Sec. 12. Except as otherwise provided in this chapter,
+42 information contained in the registry is confidential.
+2027 IN 1096—LS 6767/DI 148
+
+4
+1 Sec. 13. A person who knowingly or intentionally registers false
+2 information under this chapter commits a Class A misdemeanor.
+3 Sec. 14. (a) A person who knowingly or intentionally releases or
+4 requests confidential information in violation of this chapter
+5 commits a Class A misdemeanor.
+6 (b) It is a defense under this section if the state department
+7 releases confidential information while acting:
+8 (1) in good faith; and
+9 (2) with reasonable diligence.
+10 Sec. 15. (a) The birth mother registry user fee fund is
+11 established for the purpose of providing for the cost of the birth
+12 mother registry maintenance and administration. The state
+13 department shall administer the fund.
+14 (b) The fund consists of the following:
+15 (1) Any fee collected under this chapter.
+16 (2) Interest accrued under subsection (d).
+17 (3) Appropriations.
+18 (4) Donations.
+19 (c) The expenses of administering the fund must be paid from
+20 money in the fund.
+21 (d) The treasurer of state shall invest the money in the fund not
+22 currently needed to meet the obligations of the fund in the same
+23 manner as other public money may be invested. Interest that
+24 accrues from the investments must be deposited in the fund.
+25 (e) Money in the fund at the end of a state fiscal year does not
+26 revert to the state general fund.
+27 SECTION 4. IC 35-52-31-8.4 IS ADDED TO THE INDIANA
+28 CODE AS A NEW SECTION TO READ AS FOLLOWS
+29 [EFFECTIVE JULY 1, 2027]: Sec. 8.4. IC 31-19-5.5-13 defines a
+30 crime concerning adoption.
+31 SECTION 5. IC 35-52-31-8.5 IS ADDED TO THE INDIANA
+32 CODE AS A NEW SECTION TO READ AS FOLLOWS
+33 [EFFECTIVE JULY 1, 2027]: Sec. 8.5. IC 31-19-5.5-14 defines a
+34 crime concerning adoption.
+2027 IN 1096—LS 6767/DI 148

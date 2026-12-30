@@ -1,0 +1,139 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1097
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 3-9-3.
+Synopsis: Authorized campaign expenditures for security. Allows a
+candidate or an elected office holder to use money received as a
+contribution for certain security expenses. Specifies items that
+contribution money may not be used for, including firearms purchases
+or unrelated home improvements. Requires that contributions used for
+security purposes be reported as an expenditure. Repeals a provision
+concerning the use of contributions for federal campaign expenses.
+Effective: Upon passage.
+Jackson C, Porter
+January 11, 2027, read first time and referred to Committee on Elections and
+Apportionment.
+2027 IN 1097—LS 6345/DI 144
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1097
+A BILL FOR AN ACT to amend the Indiana Code concerning
+elections.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 3-9-3-1 IS AMENDED TO READ AS FOLLOWS
+2 [EFFECTIVE UPON PASSAGE]: Sec. 1. (a) Except as provided in
+3 subsections (b) and (c), this chapter applies to candidates in all
+4 elections and caucuses and to the following types of committees:
+5 (1) Candidate's committees.
+6 (2) Regular party committees.
+7 (3) Political action committees.
+8 (4) An auxiliary party organization.
+9 (5) A legislative caucus committee.
+10 (b) Section Sections 4 and 4.5 of this chapter does do not apply to
+11 candidates for federal office.
+12 (c) Section 2.5 of this chapter does not apply to candidates for the
+13 following:
+14 (1) Precinct committeeman.
+15 (2) State convention delegate.
+16 SECTION 2. IC 3-9-3-4 IS AMENDED TO READ AS FOLLOWS
+17 [EFFECTIVE UPON PASSAGE]: Sec. 4. (a) Money received by a
+2027 IN 1097—LS 6345/DI 144
+
+2
+1 candidate or committee as a contribution may be used only:
+2 (1) to defray any expense reasonably related to the person's or
+3 committee's:
+4 (A) campaign for federal, state, legislative, or local office;
+5 (B) continuing political activity; or
+6 (C) activity related to service in an elected office;
+7 (2) to make an expenditure to any national, state, or local
+8 committee of any political party or another candidate's committee;
+9 or
+10 (3) upon dissolution of a committee, in a manner permitted under
+11 IC 3-9-1-12.
+12 (b) Except as described in subsection (a) and section 4.5 of this
+13 chapter, money received by a candidate or committee as a contribution
+14 may not be used for primarily personal purposes by the candidate or by
+15 any other person. except as described in subsection (a).
+16 (c) Money received as a contribution may be invested by a
+17 committee in an account with a financial institution, savings
+18 association, or credit union, or in any equity account. Any loss resulting
+19 from an investment under this subsection must be reported as a
+20 committee expenditure. Any gain resulting from an investment under
+21 this subsection must be reported as income.
+22 SECTION 3. IC 3-9-3-4.5 IS ADDED TO THE INDIANA CODE
+23 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE
+24 UPON PASSAGE]: Sec. 4.5. (a) The following definitions apply
+25 throughout this section:
+26 (1) "Immediate family" means:
+27 (A) the spouse or registered domestic partner of a
+28 candidate or an elected office holder; or
+29 (B) a minor child who resides in a candidate's or an elected
+30 office holder's household.
+31 (2) "Physical security equipment" includes surveillance
+32 cameras, door access controls, locks, alarms, and motion
+33 detectors.
+34 (3) "Security expenses" include the following:
+35 (A) The purchase, installation, maintenance, and upgrade
+36 of physical security equipment installed by a company
+37 authorized and licensed to perform that work under state
+38 law.
+39 (B) Monitoring and other services, including maintenance,
+40 directly associated with the physical security equipment
+41 described in clause (A).
+42 (b) Except as provided in subsection (c), a candidate or an
+2027 IN 1097—LS 6345/DI 144
+
+3
+1 elected office holder may use money received as a contribution for
+2 security expenses incurred to address security risks to:
+3 (1) the candidate or office holder;
+4 (2) staff of the candidate or office holder; or
+5 (3) immediate family of the candidate or office holder;
+6 associated with the candidate's or office holder's status or activities
+7 as a candidate or an office holder.
+8 (c) Money received as a contribution may not be used for any of
+9 the following:
+10 (1) The purchase of firearms or ammunition.
+11 (2) A payment to a family member or an entity controlled by
+12 the candidate or elected office holder.
+13 (3) A home improvement that is not related to a security risk
+14 described in subsection (b).
+15 (d) The following apply to a candidate or an elected office
+16 holder who uses money received as a contribution for security
+17 expenses under this section:
+18 (1) The candidate or office holder must determine that the
+19 security expenses are reasonably related to security risks
+20 described in subsection (b). Documentation of a specific threat
+21 or law enforcement verification is not required.
+22 (2) The use of money received as a contribution for security
+23 expenses:
+24 (A) must be reported as an expenditure under IC 3-9-5;
+25 (B) must be supported by itemized receipts or invoices; and
+26 (C) except as provided in subdivision (3), is subject to
+27 public disclosure under IC 3-9-4-4(g) and IC 3-9-4-5.
+28 (3) A plan, design, or schematic for physical security
+29 equipment is confidential and is not subject to public
+30 disclosure.
+31 SECTION 4. An emergency is declared for this act.
+2027 IN 1097—LS 6345/DI 144

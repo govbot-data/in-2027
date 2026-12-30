@@ -1,0 +1,112 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1070
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 14-8-2-37.2; IC 14-22-12-6.5.
+Synopsis: Deer hunting by persons who have a disability. Requires the
+department of natural resources to issue a special permit that is only
+valid during youth deer hunting season to certain individuals with a
+disability.
+Effective: July 1, 2027.
+Manning
+January 11, 2027, read first time and referred to Committee on Natural Resources.
+2027 IN 1070—LS 6612/DI 150
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1070
+A BILL FOR AN ACT to amend the Indiana Code concerning
+natural and cultural resources.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 14-8-2-37.2, AS ADDED BY P.L.12-2024,
+2 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]: Sec. 37.2. "Catastrophically disabled", for purposes of
+4 IC 14-22-11-18 and IC 14-22-12-6.5, has the meaning set forth in
+5 IC 14-22-11-18.
+6 SECTION 2. IC 14-22-12-6.5 IS ADDED TO THE INDIANA
+7 CODE AS A NEW SECTION TO READ AS FOLLOWS
+8 [EFFECTIVE JULY 1, 2027]: Sec. 6.5. (a) As used in this section,
+9 "catastrophically disabled" has the meaning set forth in
+10 IC 14-22-11-18.
+11 (b) Subject to IC 14-22-2-10, the department shall issue a special
+12 permit for the taking of deer to a catastrophically disabled hunter
+13 who is:
+14 (1) at least eighteen (18) years of age; and
+15 (2) a resident of Indiana.
+16 (c) A special permit issued under subsection (b) is valid only
+17 during youth deer hunting season.
+2027 IN 1070—LS 6612/DI 150
+
+2
+1 (d) A catastrophically disabled hunter who receives a valid
+2 special permit to take deer during youth deer hunting season must:
+3 (1) comply with the conditions and rules adopted by the
+4 director;
+5 (2) possess the appropriate valid deer hunting license, unless
+6 otherwise exempt from the licensing requirement; and
+7 (3) be accompanied by an individual who is at least eighteen
+8 (18) years of age.
+9 (e) The individual described in subsection (d)(3) who
+10 accompanies the catastrophically disabled hunter:
+11 (1) is not required to hold a hunting license solely to provide
+12 assistance under this section, but shall comply with applicable
+13 licensing and supervision requirements when accompanying
+14 the holder of an apprentice hunting license;
+15 (2) must be in close enough proximity to monitor the hunter's
+16 activities and communicate with the hunter at all times;
+17 (3) may assist the hunter, including by carrying the hunter's:
+18 (A) firearm;
+19 (B) bow;
+20 (C) crossbow; or
+21 (D) other equipment;
+22 assisting with equipment setup, and retrieving a deer after the
+23 hunter has lawfully killed the deer; and
+24 (4) may not shoot at or kill a deer on behalf of the hunter.
+25 (f) Notwithstanding an age restriction for participation in youth
+26 deer hunting season, a catastrophically disabled hunter who holds
+27 a valid special permit issued under subsection (b) may take deer
+28 during youth deer hunting season. A license described in subsection
+29 (d)(2) is valid for taking deer under this section during youth deer
+30 hunting season. Except as provided in this section or under a
+31 disability accommodation otherwise authorized by law, the hunter
+32 and accompanying individual described in subsection (d)(3) shall
+33 comply with all other applicable statutes and rules governing deer
+34 hunting.
+35 (g) The department may use an existing application form for an
+36 application for a special permit issued under this section.
+37 (h) The department shall accept medical documentation
+38 previously submitted to the department if the documentation is
+39 sufficient to establish that the applicant is catastrophically
+40 disabled. If that documentation establishes a permanent disability,
+41 the department may not require additional medical documentation
+42 solely to reestablish the same disability.
+2027 IN 1070—LS 6612/DI 150
+
+3
+1 (i) Subject to subsections (g) and (h), the director may adopt
+2 rules under IC 4-22-2 to implement this section, including rules
+3 concerning the following:
+4 (1) The special permit application submission, forms, and
+5 issuance process.
+6 (2) A reasonable deadline for applying for a special permit.
+7 (3) The documentation necessary to establish an applicant's
+8 disability.
+2027 IN 1070—LS 6612/DI 150

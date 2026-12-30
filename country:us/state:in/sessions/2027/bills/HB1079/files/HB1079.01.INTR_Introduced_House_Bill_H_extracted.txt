@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1079
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 32-25.5-3.3.
+Synopsis: Homeowners associations. Provides that a homeowners
+association may not prohibit a person from: (1) constructing an outdoor
+kennel, enclosure, or similar structure for the housing of a law
+enforcement animal; or (2) housing a law enforcement animal in an
+outdoor kennel, enclosure, or similar structure.
+Effective: July 1, 2027.
+Lehman
+January 11, 2027, read first time and referred to Committee on Judiciary.
+2027 IN 1079—LS 6181/DI 137
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1079
+A BILL FOR AN ACT to amend the Indiana Code concerning
+property.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 32-25.5-3.3 IS ADDED TO THE INDIANA CODE
+2 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]:
+4 Chapter 3.3. Homeowners Association Regulation of Law
+5 Enforcement Animals
+6 Sec. 1. This chapter applies to all governing documents
+7 established, adopted, enacted, or enforced before, on, or after June
+8 30, 2027.
+9 Sec. 2. As used in this chapter, "law enforcement animal" means
+10 a dog that is specially trained and is owned or used by a law
+11 enforcement agency for one (1) or more of the following purposes:
+12 (1) Arson investigation.
+13 (2) Bomb detection.
+14 (3) Narcotic detection.
+15 (4) Patrol.
+16 Sec. 3. A homeowners association may not prohibit a person
+17 from:
+2027 IN 1079—LS 6181/DI 137
+
+2
+1 (1) constructing an outdoor kennel, enclosure, or similar
+2 structure for the housing of a law enforcement animal; or
+3 (2) housing a law enforcement animal in an outdoor kennel,
+4 enclosure, or similar structure.
+2027 IN 1079—LS 6181/DI 137

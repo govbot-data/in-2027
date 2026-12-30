@@ -1,0 +1,75 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1086
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 4-21.5-2-6; IC 12-8; IC 12-15-28-8.
+Synopsis: Administrative review of Medicaid appeals. Repeals law
+designating the secretary of family and social services as the ultimate
+authority for Medicaid applicant and eligibility appeals.
+Effective: July 1, 2027.
+Colteryahn
+January 11, 2027, read first time and referred to Committee on Judiciary.
+2027 IN 1086—LS 6634/DI 104
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1086
+A BILL FOR AN ACT to amend the Indiana Code concerning
+human services.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 4-21.5-2-6, AS AMENDED BY P.L.92-2025,
+2 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]: Sec. 6. This article does not apply to the formulation,
+4 issuance, or administrative review (but does apply to the judicial
+5 review and civil enforcement) of any of the following:
+6 (1) Except as provided in IC 12-17.2-3.5-17, IC 12-17.2-4-18.7,
+7 IC 12-17.2-5-18.7, and IC 12-17.2-6-20, determinations by the
+8 division of family resources.
+9 (2) Determinations by the alcohol and tobacco commission.
+10 (3) Determinations by the office of Medicaid policy and planning
+11 concerning recipients and applicants of Medicaid. However, this
+12 article does apply to determinations by the office of Medicaid
+13 policy and planning concerning providers.
+14 SECTION 2. IC 12-8-6.5-6 IS REPEALED [EFFECTIVE JULY 1,
+15 2027]. Sec. 6. (a) For purposes of IC 4-15-10.5 and IC 4-21.5, the
+16 secretary is the ultimate authority for the state Medicaid applicant and
+17 eligibility appeals.
+2027 IN 1086—LS 6634/DI 104
+
+2
+1 (b) The secretary shall adopt rules under IC 4-22-2 to specify any
+2 additional necessary procedures for administrative review of an agency
+3 action under IC 4-21.5 and the state Medicaid program.
+4 SECTION 3. IC 12-8-8.5-5 IS REPEALED [EFFECTIVE JULY 1,
+5 2027]. Sec. 5. (a) The secretary is the ultimate authority for Medicaid
+6 applicant and eligibility appeals under IC 4-15-10.5 and IC 4-21.5 for
+7 purposes of the operation of the division and the programs of the
+8 division.
+9 (b) The secretary may delegate an individual to serve as the ultimate
+10 authority.
+11 SECTION 4. IC 12-15-28-8 IS REPEALED [EFFECTIVE JULY 1,
+12 2027]. Sec. 8. (a) The secretary is the ultimate authority under
+13 IC 4-21.5 for Medicaid applicants and recipient eligibility appeals.
+14 (b) For a Medicaid applicant eligibility case, in the absence of an
+15 objection or notice under IC 4-21.5-3-29(d), the order from the
+16 administrative law judge is final after sixty-one (61) days without
+17 further affirmation from the ultimate authority.
+2027 IN 1086—LS 6634/DI 104

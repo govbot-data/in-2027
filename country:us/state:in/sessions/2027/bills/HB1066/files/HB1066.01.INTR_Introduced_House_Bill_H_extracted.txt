@@ -1,0 +1,420 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1066
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 22-4.1-29.
+Synopsis: Paid family and medical leave program. Requires the
+department of workforce development to establish a paid family and
+medical leave program to provide payments for employees who take
+family and medical leave. Establishes the family and medical leave
+fund to be funded with appropriations from the general assembly and
+payroll contributions. Specifies requirements for administration of the
+paid family and medical leave program. Makes an appropriation.
+Effective: July 1, 2027.
+Rosberg
+January 11, 2027, read first time and referred to Committee on Employment, Labor and
+Pensions.
+2027 IN 1066—LS 6413/DI 144
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1066
+A BILL FOR AN ACT to amend the Indiana Code concerning labor
+and safety and to make an appropriation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 22-4.1-29 IS ADDED TO THE INDIANA CODE
+2 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]:
+4 Chapter 29. Paid Family and Medical Leave Program
+5 Sec. 1. As used in this chapter, "act" refers to the federal Family
+6 and Medical Leave Act of 1993 (29 U.S.C. 2601 et seq.) as in effect
+7 on July 1, 2027.
+8 Sec. 2. As used in this chapter, "application year" is the twelve
+9 (12) month period beginning on the first day of the calendar week
+10 during which an individual files an application for program
+11 benefits.
+12 Sec. 3. As used in this chapter, "benefit payments" means
+13 payments to a covered individual under the program.
+14 Sec. 4. As used in this chapter, "commissioner" refers to the
+15 commissioner of the department appointed under IC 22-4.1-3-1.
+16 Sec. 5. As used in this chapter, "covered individual" means an
+17 individual who:
+2027 IN 1066—LS 6413/DI 144
+
+2
+1 (1) is eligible for benefit payments under section 23 of this
+2 chapter; and
+3 (2) meets the application and other administrative
+4 requirements of this chapter.
+5 Sec. 6. As used in this chapter, "covered service member"
+6 means one (1) of the following:
+7 (1) A member of the armed forces of the United States or
+8 reserves, including a member of the national guard or
+9 reserves, who is:
+10 (A) undergoing medical treatment, recuperation, or
+11 therapy;
+12 (B) otherwise in outpatient status; or
+13 (C) otherwise on the temporary disability retired list;
+14 for a serious injury or illness that was incurred by the
+15 member in the line of duty on active duty in the armed forces,
+16 or a serious injury or illness that existed before the beginning
+17 of the member's active duty and was aggravated by service in
+18 the line of duty on active duty in the armed forces.
+19 (2) A former member of the armed forces of the United States
+20 or reserves, including a former member of the national guard
+21 or reserves, who is undergoing medical treatment,
+22 recuperation, or therapy for a serious injury or illness that
+23 was incurred by the member in the line of duty on active duty
+24 in the armed forces, or a serious injury or illness that existed
+25 before the beginning of the member's active duty and was
+26 aggravated by service in the line of duty on active duty in the
+27 armed forces and manifested before or after the member was
+28 discharged or released from service.
+29 Sec. 7. As used in this chapter, "department" refers to the
+30 department of workforce development established by
+31 IC 22-4.1-2-1.
+32 Sec. 8. As used in this chapter, "employee" means an individual
+33 who works directly for an employer under an express or implied
+34 contract of hire.
+35 Sec. 9. As used in this chapter, "employer" has the meaning set
+36 forth in IC 6-3-1-5. The term includes the following:
+37 (1) The state (as defined in IC 5-23-2-16).
+38 (2) A political subdivision (as defined in IC 4-2-6-1).
+39 Sec. 10. As used in this chapter, "family member", with respect
+40 to a covered individual, means the following:
+41 (1) A:
+42 (A) biological, adopted, or foster child;
+2027 IN 1066—LS 6413/DI 144
+
+3
+1 (B) stepchild; or
+2 (C) legal ward;
+3 of the covered individual, regardless of age.
+4 (2) A:
+5 (A) biological, adoptive, or foster parent;
+6 (B) stepparent; or
+7 (C) legal guardian;
+8 of the covered individual or the covered individual's spouse.
+9 (3) An individual to whom the covered individual is legally
+10 married under the laws of any state.
+11 (4) A:
+12 (A) grandparent;
+13 (B) stepgrandparent;
+14 (C) biological, adoptive, or foster grandchild;
+15 (D) stepgrandchild;
+16 (E) biological, adoptive, or foster sibling; or
+17 (F) stepsibling;
+18 of the covered individual or the covered individual's spouse.
+19 Sec. 11. As used in this chapter, "fund" refers to the family and
+20 medical leave fund established by section 21 of this chapter.
+21 Sec. 12. As used in this chapter, "health care provider" means
+22 a person licensed under federal or state law to provide medical or
+23 emergency services, including a doctor, a nurse, emergency room
+24 personnel, or a certified midwife.
+25 Sec. 13. As used in this chapter, "next of kin" has the meaning
+26 set forth in 29 U.S.C. 2611(17).
+27 Sec. 14. As used in this chapter, "participating employer" means
+28 an employer that elects to participate in the program.
+29 Sec. 15. As used in this chapter, "program" refers to the paid
+30 family and medical leave program established under section 18 of
+31 this chapter.
+32 Sec. 16. As used in this chapter, "qualifying exigency leave"
+33 means leave for a need arising from a covered individual's family
+34 member's active duty service or notice of an impending call or
+35 order to active duty in the armed forces of the United States or
+36 reserves, including the national guard or reserves, including:
+37 (1) providing for the care or other needs of the military
+38 member's child or other family member;
+39 (2) making financial or legal arrangements for the military
+40 member;
+41 (3) attending counseling;
+42 (4) attending military events or ceremonies;
+2027 IN 1066—LS 6413/DI 144
+
+4
+1 (5) spending time with the military member during a rest and
+2 recuperation leave or following return from deployment; or
+3 (6) making arrangements following the death of the military
+4 member.
+5 Sec. 17. As used in this chapter, "serious health condition" has
+6 the meaning set forth in 29 U.S.C. 2611(11).
+7 Sec. 18. (a) Not later than January 1, 2029, the department shall
+8 establish and administer a paid family and medical leave program
+9 through which a covered individual may receive benefit payments
+10 under this chapter.
+11 (b) The department shall do the following:
+12 (1) Establish reasonable procedures and forms for filing:
+13 (A) a notice of election under section 19 of this chapter;
+14 (B) participating employer and employee payroll
+15 contributions to the fund under section 22 of this chapter;
+16 and
+17 (C) claims for program benefits.
+18 (2) Specify necessary documentation to support a claim for
+19 program benefits, including any documentation required
+20 from a health care provider for proof of a serious health
+21 condition.
+22 (3) Notify the participating employer of an individual who
+23 applies for program benefits not more than five (5) business
+24 days after a claim for program benefits is filed.
+25 (4) Use information sharing and integration technology to
+26 facilitate the disclosure of relevant information or records, as
+27 consented to by the individual under state law.
+28 (5) Determine the state average weekly wage for the purpose
+29 of calculating the weekly program benefit under section 26 of
+30 this chapter.
+31 (6) Adopt rules under IC 4-22-2 to implement this chapter.
+32 Sec. 19. (a) An:
+33 (1) employer; and
+34 (2) individual who is self-employed, including a sole
+35 proprietor, partner, or joint venturer;
+36 may elect to participate in the program by filing a notice of election
+37 with the department.
+38 (b) A notice of election filed under subsection (a) is effective on
+39 the date on which the notice is filed.
+40 Sec. 20. (a) Information concerning an individual described in
+41 this chapter is confidential and may be used only for the purposes
+42 of this chapter.
+2027 IN 1066—LS 6413/DI 144
+
+5
+1 (b) An individual described in subsection (a) or an authorized
+2 representative of the individual may review and receive
+3 information described in subsection (a) upon the presentation of
+4 the individual's signed authorization.
+5 Sec. 21. (a) The family and medical leave fund is established for
+6 the purpose of providing family and medical leave program benefit
+7 payments to covered individuals. The department shall administer
+8 the fund.
+9 (b) The fund consists of appropriations from the general
+10 assembly and payroll contributions under section 22 of this
+11 chapter.
+12 (c) The expenses of administering the fund must be paid from
+13 money in the fund.
+14 (d) The treasurer of state shall invest the money in the fund not
+15 currently needed to meet the obligations of the fund in the same
+16 manner as other public money may be invested. Interest that
+17 accrues from these investments must be deposited in the fund.
+18 (e) Money in the fund at the end of a state fiscal year does not
+19 revert to the state general fund.
+20 (f) Money in the fund is continuously appropriated for the
+21 purpose of funding the program.
+22 Sec. 22. (a) The department shall annually determine the
+23 amount of payroll contributions necessary to finance program
+24 benefits.
+25 (b) A participating employer shall make contributions to the
+26 fund in an amount determined under subsection (a), not to exceed
+27 seven-tenths of one percent (0.7%) of an employee's wage in a
+28 twelve (12) month period. Participating employers may deduct up
+29 to fifty percent (50%) of the contributions determined under
+30 subsection (a) from the employee's wages.
+31 Sec. 23. An individual is eligible for benefit payments if the
+32 individual:
+33 (1) either:
+34 (A) earned at least six thousand three hundred dollars
+35 ($6,300) from at least one (1) participating employer
+36 during the twelve (12) month period immediately
+37 preceding the date on which the individual submits an
+38 application for program benefits; or
+39 (B) is self-employed and has elected to participate in the
+40 program; and
+41 (2) is described in at least one (1) of the following:
+42 (A) Is caring for a child during the first year after the
+2027 IN 1066—LS 6413/DI 144
+
+6
+1 birth, adoption, or foster care placement of the child.
+2 (B) Is caring for a family member with a serious health
+3 condition.
+4 (C) Has a serious health condition or pregnancy that
+5 makes the individual unable to perform the functions of
+6 the employment position described in subdivision (1).
+7 (D) Is caring for a covered service member who is the
+8 individual's next of kin.
+9 (E) Is eligible for qualifying exigency leave.
+10 (F) Is subject to a state of emergency that affects the
+11 individual's ability to perform the functions of the
+12 employment position described in subdivision (1).
+13 Sec. 24. Beginning July 1, 2029, the department shall make
+14 benefit payments available to a covered individual who:
+15 (1) is eligible under section 23 of this chapter; and
+16 (2) applies for program benefits under this chapter.
+17 Sec. 25. (a) A covered individual may receive benefit payments
+18 for not more than twelve (12) weeks during an application year.
+19 (b) A covered individual may not receive benefit payments for
+20 less than eight (8) hours of family and medical leave taken in one
+21 (1) work week.
+22 Sec. 26. (a) Subject to subsection (b), the weekly benefit payment
+23 for paid family and medical leave is determined as follows:
+24 (1) If a covered individual's average weekly wage is not more
+25 than fifty percent (50%) of the state average weekly wage, the
+26 covered individual's weekly benefit payment is ninety percent
+27 (90%) of the covered individual's average weekly wage.
+28 (2) If a covered individual's average weekly wage is greater
+29 than fifty percent (50%) of the state average weekly wage, the
+30 covered individual's weekly benefit payment is the sum of:
+31 (A) ninety percent (90%) of the covered individual's
+32 average weekly wage up to fifty percent (50%) of the state
+33 average weekly wage; plus
+34 (B) fifty percent (50%) of the covered individual's average
+35 weekly wage that is greater than fifty percent (50%) of the
+36 state average weekly wage.
+37 (b) The maximum weekly benefit payment is an amount equal
+38 to the state average weekly wage.
+39 Sec. 27. (a) A covered individual may take paid family and
+40 medical leave on an intermittent or reduced leave schedule under
+41 which all of the leave is not taken sequentially.
+42 (b) Program benefit payments for an intermittent or reduced
+2027 IN 1066—LS 6413/DI 144
+
+7
+1 leave schedule must be prorated accordingly.
+2 (c) A covered individual shall do the following:
+3 (1) Make a reasonable effort to schedule paid family and
+4 medical leave so as not to unduly disrupt the operations of the
+5 participating employer.
+6 (2) To the extent practicable, provide to the participating
+7 employer prior notice of the schedule on which the covered
+8 individual will take the paid family and medical leave.
+9 (d) The total amount of paid family and medical leave available
+10 to a covered individual under this chapter is not reduced beyond
+11 the actual amount of paid family and medical leave taken under
+12 this section.
+13 (e) This section does not entitle a covered individual to receive
+14 more paid family and medical leave than the amount of paid family
+15 and medical leave specified in section 25(a) of this chapter.
+16 Sec. 28. (a) A participating employer shall:
+17 (1) upon hiring;
+18 (2) upon an employee's leave request;
+19 (3) when the participating employer acquires knowledge that
+20 an employee's leave may be qualifying exigency leave; and
+21 (4) annually;
+22 provide to the employee written notice as described in subsection
+23 (b).
+24 (b) Notice required by this section must include the following:
+25 (1) Notice of the employee's right to program benefits and the
+26 terms under which paid family and medical leave may be
+27 used.
+28 (2) The amount of benefit payments to which the employee
+29 would be entitled.
+30 (3) The procedure for filing a claim for program benefits.
+31 (4) That discrimination and retaliatory personnel actions
+32 against an employee for requesting, applying for, or using
+33 program benefits are prohibited.
+34 (5) That the employee has a right to file a complaint for
+35 violations of this chapter.
+36 (c) A participating employer shall display and maintain a poster
+37 in a conspicuous place accessible to employees at the participating
+38 employer's place of business that contains the information required
+39 by this section.
+40 (d) The commissioner may adopt rules under IC 4-22-2 to
+41 establish additional requirements concerning the means by which
+42 participating employers distribute the notice required by this
+2027 IN 1066—LS 6413/DI 144
+
+8
+1 section.
+2 Sec. 29. (a) A person that:
+3 (1) interferes with;
+4 (2) restrains;
+5 (3) denies; or
+6 (4) attempts to deny;
+7 the exercise of a provision of this chapter violates this chapter.
+8 (b) An employer, temporary help company, employment agency,
+9 employee organization, or other person shall not take retaliatory
+10 personnel action or otherwise discriminate against an individual
+11 because the individual does any of the following:
+12 (1) Requests, files for, applies for, or uses program benefits.
+13 (2) Communicates to the person or another person an intent
+14 to file a claim, a complaint with the department, a court
+15 action, or an appeal concerning program benefits.
+16 (3) Testifies, intends to testify, or assists in an investigation,
+17 hearing, or proceeding concerning program benefits.
+18 (4) Informs a person concerning an employer's alleged
+19 violation of this chapter.
+20 (5) Informs a person of the person's rights under this chapter.
+21 (c) A participating employer's absence policy may not count
+22 paid family and medical leave taken under this chapter as an
+23 absence that may lead to or result in discipline, discharge,
+24 demotion, suspension, or another adverse employment action.
+25 (d) The protections of this section apply to an individual who in
+26 good faith alleges a violation of this chapter, regardless of whether
+27 the allegation is mistaken.
+28 (e) The civil rights commission created by IC 22-9-1-4 shall
+29 enforce this section.
+30 Sec. 30. Paid family and medical leave taken under this chapter
+31 that also qualifies as leave under the act runs concurrently with
+32 leave taken under the act.
+33 Sec. 31. (a) An individual's right to benefit payments under this
+34 chapter may not be diminished by:
+35 (1) a collective bargaining agreement that is entered into or
+36 renewed; or
+37 (2) an employer policy adopted or retained;
+38 after June 30, 2027.
+39 (b) An agreement by an individual to waive the individual's
+40 rights under this chapter is void as against public policy.
+41 Sec. 32. An individual's eligibility for program benefits under
+42 this chapter does not entitle the individual to job protection beyond
+2027 IN 1066—LS 6413/DI 144
+
+9
+1 the job protection required by the act.
+2 Sec. 33. (a) This chapter does not do the following:
+3 (1) Supersede or diminish a participating employer's
+4 obligation to comply with a participating employer policy,
+5 law, or collective bargaining agreement that provides greater
+6 or additional rights to leave than provided in this chapter.
+7 (2) Curtail the rights, privileges, or remedies of an employee
+8 under a collective bargaining agreement or employment
+9 contract.
+10 (3) Allow a participating employer to compel an employee to
+11 exhaust rights to sick, vacation, or personal time before or
+12 while taking leave under this chapter.
+13 (b) A participating employer may require that benefit payments
+14 under this chapter be made concurrently or otherwise be
+15 coordinated with payment made or leave allowed under the terms
+16 of disability or family care leave under a collective bargaining
+17 agreement or participating employer policy such that the employee
+18 will receive the greater of the various benefits that are available for
+19 the covered reason.
+20 (c) Leave provided under a collective bargaining agreement or
+21 participating employer policy that is used by the employee for a
+22 covered reason and paid at the same or higher rate than leave
+23 available under this chapter counts against the allotment of leave
+24 available under this chapter.
+25 (d) A participating employer shall give each employee written
+26 notice of the requirements of this section at the same time that
+27 notice is provided under section 28(a) of this chapter.
+28 Sec. 34. The department shall conduct a public education
+29 campaign to inform employees and employers regarding the
+30 availability of the program.
+31 Sec. 35. The department may use state data collection and
+32 technology, to the extent possible, to integrate the program with
+33 existing state policies.
+34 Sec. 36. The department shall annually report to the:
+35 (1) legislative council in an electronic format under IC 5-14-6;
+36 and
+37 (2) budget committee;
+38 concerning projected and actual program participation,
+39 categorized by purpose of the leave, gender of employees taking
+40 leave, participating employer and employee contributions, fund
+41 balances, outreach efforts, and family members for whom leave
+42 was taken to provide care.
+2027 IN 1066—LS 6413/DI 144

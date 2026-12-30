@@ -1,0 +1,69 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1084
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 12-15-1-24.7.
+Synopsis: Medicaid aged and disabled waiver redetermination.
+Requires that the office of the secretary of family and social services
+and a managed care organization presume that a Medicaid aged and
+disabled waiver recipient remains eligible for the waiver based on the
+recipient's disability, illness, or disease. Allows for the Medicaid
+recipient's individualized service plan to be modified during the
+redetermination.
+Effective: July 1, 2027.
+Colteryahn
+January 11, 2027, read first time and referred to Committee on Public Health.
+2027 IN 1084—LS 6810/DI 104
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1084
+A BILL FOR AN ACT to amend the Indiana Code concerning
+Medicaid.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 12-15-1-24.7 IS ADDED TO THE INDIANA
+2 CODE AS A NEW SECTION TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2027]: Sec. 24.7. (a) As used in this section,
+4 "office" includes the following:
+5 (1) The office of the secretary of family and social services.
+6 (2) A managed care organization that has contracted with the
+7 office of Medicaid policy and planning under this article.
+8 (3) A person that has contracted with a managed care
+9 organization described in subdivision (2).
+10 (b) This section applies to a redetermination concerning a
+11 Medicaid recipient receiving services on the aged and disabled
+12 Medicaid waiver.
+13 (c) In conducting a Medicaid eligibility redetermination for a
+14 Medicaid recipient on the aged and disabled Medicaid waiver, the
+15 office shall presume that the recipient remains eligible based on the
+16 recipient's disability, illness, or disease and may not require the
+17 recipient to submit information verifying the recipient's disability,
+2027 IN 1084—LS 6810/DI 104
+
+2
+1 illness, or disease. The office may, for purposes of assessing the
+2 recipient's individualized service plan, determine whether the
+3 recipient's level of services has changed since the last
+4 determination and modify the recipient's individualized service
+5 plan.
+6 (d) The office of the secretary shall apply for any Medicaid
+7 waiver amendment necessary to implement this section.
+2027 IN 1084—LS 6810/DI 104

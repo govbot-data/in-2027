@@ -1,0 +1,62 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1087
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 12-15-1-24.5.
+Synopsis: Eligibility redeterminations. Requires specific information
+concerning eligibility redeterminations for recipients of home and
+community based waiver services to be provided to the recipient.
+Effective: July 1, 2027.
+Colteryahn
+January 11, 2027, read first time and referred to Committee on Public Health.
+2027 IN 1087—LS 6664/DI 147
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1087
+A BILL FOR AN ACT to amend the Indiana Code concerning
+human services.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 12-15-1-24.5 IS ADDED TO THE INDIANA
+2 CODE AS A NEW SECTION TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2027]: Sec. 24.5. (a) As used in this section,
+4 "office" includes the following:
+5 (1) The office of the secretary of family and social services.
+6 (2) A managed care organization that has contracted with the
+7 office of Medicaid policy and planning under this article.
+8 (3) A person that has contracted with a managed care
+9 organization described in subdivision (2).
+10 (b) In conducting an eligibility redetermination for a recipient
+11 of services under a home and community based services waiver (as
+12 defined in IC 12-8-1.6-2), if the office determines that the recipient
+13 is ineligible or the recipient's level of services has changed since the
+14 last determination, the office shall provide the following to the
+15 recipient:
+16 (1) The specific reason for the determination.
+17 (2) Any documentation supporting the office's determination.
+2027 IN 1087—LS 6664/DI 147
+
+2
+1 (3) The procedure and time frame for appealing the
+2 determination.
+3 (c) The notice required under subsection (b) must be in plain
+4 language.
+2027 IN 1087—LS 6664/DI 147

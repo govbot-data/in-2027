@@ -1,0 +1,281 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1090
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 8-1-47.5.
+Synopsis: Oversight of utility emergency response plans. Beginning
+December 31, 2027, requires utilities to prepare emergency response
+plans (plans) to natural or manmade occurrences that necessitate a
+response to protect life or property from service disruptions. Provides
+for oversight of the plans by the Indiana utility regulatory commission
+and utility related committees of the general assembly.
+Effective: July 1, 2027.
+Harris
+January 11, 2027, read first time and referred to Committee on Utilities, Energy and
+Telecommunications.
+2027 IN 1090—LS 6663/DI 51
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1090
+A BILL FOR AN ACT to amend the Indiana Code concerning
+utilities.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 8-1-47.5 IS ADDED TO THE INDIANA CODE
+2 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]:
+4 Chapter 47.5. Review of Emergency Response Plans
+5 Sec. 0.5. This chapter applies beginning December 31, 2027.
+6 Sec. 1. As used in this chapter, "commission" refers to the
+7 Indiana utility regulatory commission.
+8 Sec. 2. As used in this chapter, "committee" refers to the
+9 following:
+10 (1) The utilities, energy and telecommunications committee of
+11 the house of representatives, or a successor standing
+12 committee.
+13 (2) The utilities committee of the senate or a successor
+14 standing committee.
+15 (3) A joint committee composed of the members of the
+16 committees described in subdivisions (1) and (2).
+17 (4) The energy, utilities, and telecommunications interim
+2027 IN 1090—LS 6663/DI 51
+
+2
+1 study committee established by IC 2-5-1.3-4.
+2 Sec. 3. As used in this chapter, "emergency event" means a
+3 natural or manmade occurrence that necessitates a response to
+4 protect life or property from a utility service disruption. The term
+5 is not limited to a disaster of a magnitude that justifies a
+6 recommendation from the commission to the governor to declare
+7 a disaster emergency under IC 10-14-3-12 or proclaim a state of
+8 energy emergency under IC 10-14-3-13, as applicable.
+9 Sec. 4. As used in this chapter, "emergency operations center"
+10 refers to the state emergency operations center operated by the
+11 department of homeland security.
+12 Sec. 5. As used in this chapter, "emergency response plan"
+13 refers to a plan that meets the requirements of this chapter and
+14 relevant rules, if any, adopted by the commission under IC 4-22-2.
+15 Sec. 6. As used in this chapter, "unit" has the meaning set forth
+16 in IC 36-1-2-23.
+17 Sec. 7. As used in this chapter, "utility" means a person,
+18 however organized, that provides utility service to customers in
+19 Indiana that is under the jurisdiction of the commission. The term
+20 includes an agent acting on behalf of the person to accept and
+21 process payments from customers.
+22 Sec. 8. As used in this chapter, "utility service" means:
+23 (1) electric;
+24 (2) natural gas;
+25 (3) water; or
+26 (4) wastewater;
+27 service that is provided at retail in Indiana. The term includes
+28 transmission and distribution service.
+29 Sec. 9. As used in this chapter, "widespread or sustained" refers
+30 to emergency event conditions specified in the guidelines of the
+31 department of homeland security.
+32 Sec. 10. Each utility shall, before May 15, annually submit to:
+33 (1) the commission; and
+34 (2) the executive director of the legislative services agency in
+35 an electronic format under IC 5-14-6 for review by a
+36 committee;
+37 an emergency response plan.
+38 Sec. 11. An emergency response plan must be designed for the
+39 reasonably prompt restoration of utility service in the case of an
+40 emergency event.
+41 Sec. 12. An emergency response plan must include at least the
+42 following:
+2027 IN 1090—LS 6663/DI 51
+
+3
+1 (1) Priorities for emergency response and utility service
+2 restoration, consistent with this chapter and the relevant rules
+3 of the commission, if any.
+4 (2) Procedures for the identification of and outreach plans
+5 regarding customers who have a documented need of
+6 electricity for essential medical equipment, including an
+7 apnea monitor for an infant, a cuirass respirator, a
+8 hemodialysis machine, an intravenous feeding machine, an
+9 intravenous infusion machine, an oxygen concentrator, a
+10 positive-pressure respirator, a respirator or ventilator, a
+11 rocking bed respirator, an aspirator, a tank-type respirator,
+12 or any other medical equipment necessary for an individual
+13 whose medical condition is likely to be significantly affected
+14 or exacerbated by a continued loss of electricity in a way that
+15 will adversely impact the individual's health.
+16 (3) Provisions for communication and coordination with the
+17 United States Department of Defense, department of
+18 homeland security, and other governmental entities during
+19 the emergency event.
+20 (4) The identification of utility management staff responsible
+21 for company operations during an emergency event, the
+22 number of service workers who are available to respond
+23 within twenty-four (24) hours of an emergency event, and an
+24 estimate of the number of service crews that are available to
+25 respond within twenty-four (24) hours of an emergency event.
+26 (5) A communications system with utility customers during an
+27 emergency event that includes:
+28 (A) continuous access to utility staff assistance and, at least
+29 three (3) times daily, updates on the estimated return of
+30 utility service, including via telephone;
+31 (B) a website on which, at least three (3) times daily,
+32 updates shall be prominently displayed for easy public
+33 access; and
+34 (C) one (1) other form of appropriate media outreach.
+35 The updates described in this subdivision must begin upon
+36 completion of a damage assessment or after the first
+37 twenty-four (24) hours of a damage assessment, whichever
+38 occurs first.
+39 (6) A means of providing contact with and procedures for
+40 prioritizing power restoration to customers who have
+41 documented with their respective utility service provider the
+42 need for essential electricity service for medical needs,
+2027 IN 1090—LS 6663/DI 51
+
+4
+1 including elderly customers and customers with physical
+2 challenges.
+3 (7) Designation of utility staff to communicate with designated
+4 local emergency management officials, relevant regulatory
+5 agencies, and designated community officials.
+6 (8) Designation of staff to be posted at the emergency
+7 operations center when the emergency event is widespread or
+8 sustained.
+9 (9) Provisions regarding how a utility will ensure the safety of
+10 its employees and contractors.
+11 (10) Procedures for deploying utility and mutual aid crews to
+12 work assignment areas.
+13 (11) Identification of additional supplies and equipment
+14 needed during an emergency event and the means of obtaining
+15 additional supplies and equipment.
+16 (12) Designation of a call center in Indiana for utility service
+17 assistance for the duration of an emergency event or until full
+18 utility service is restored, whichever occurs first. The call
+19 center must be staffed continuously for the duration of the
+20 emergency event and have enough personnel to ensure
+21 sufficient staffing levels to handle all customer calls.
+22 Sec. 13. An emergency response plan must include a copy of all
+23 written mutual assistance agreements among utilities.
+24 Sec. 14. An emergency response plan must be based on the
+25 United States Department of Homeland Security, Federal
+26 Emergency Management Agency's National Incident Management
+27 System publication, issued on October 17, 2017, or an updated
+28 version published subsequent to that date.
+29 Sec. 15. The commission, the legislative services agency, each
+30 committee, and each unit shall accord protected treatment of
+31 confidential, competitively sensitive, or other proprietary
+32 information under IC 5-14-3-4 or IC 24-2-3 contained in any
+33 emergency response plan.
+34 Sec. 16. (a) The commission may open an investigation of a
+35 utility's emergency response plan. If, after hearings, the
+36 commission finds a material deficiency in the emergency response
+37 plan, the commission may order the utility to make such
+38 modifications that the commission deems reasonably necessary to
+39 remedy the deficiency.
+40 (b) After review of a utility's emergency response plan, the
+41 commission may request that the utility amend the plan.
+42 (c) If after evidentiary hearings or other investigatory
+2027 IN 1090—LS 6663/DI 51
+
+5
+1 proceedings the commission finds that, as a result of the failure of
+2 the utility to implement its emergency response plan, the lengths of
+3 the outages were materially longer than they would have been but
+4 for the company's failure, the commission may deny the recovery
+5 of all, or any part of, the utility service restoration costs through
+6 distribution rates, commensurate with the degree and impact of the
+7 utility service outage.
+8 (d) The commission may impose a civil penalty against a utility
+9 that fails to file its emergency response plan with the commission
+10 or the executive director of the legislative services agency under
+11 this chapter. The civil penalty may not exceed five hundred dollars
+12 ($500) for each day during which the utility service failure
+13 continues. The fines levied by the commission are to be returned to
+14 ratepayers through distribution rates.
+15 Sec. 17. (a) The legislative services agency shall make emergency
+16 response plans filed under this chapter available to a committee
+17 under this section by electronic means or as otherwise directed by
+18 the legislative council.
+19 (b) A committee taking action under this section shall operate
+20 under the policies and rules of the legislative council.
+21 (c) Subject to subsection (b), a committee may review an
+22 emergency response plan. The committee may submit written
+23 questions or take oral testimony from the officers or staff of the
+24 commission or a utility, or both, concerning restoration priorities,
+25 available crews, mutual aid, critical facilities, and communications
+26 or other matters related to the emergency response plan.
+27 (d) If the committee finds:
+28 (1) a material deficiency in a utility's emergency response
+29 plan; or
+30 (2) that, as a result of the failure of the utility to implement
+31 the utility's emergency response plan, the lengths of the
+32 outages were materially longer than they would have been but
+33 for the utility's failure;
+34 the committee may submit its findings to the legislative council or
+35 the commission for further action.
+36 Sec. 18. Each utility, when implementing an emergency response
+37 plan, shall designate an employee or employees to remain stationed
+38 at the emergency operations center for the duration of the
+39 emergency event when the emergency event is widespread or
+40 sustained. The employee or employees shall coordinate
+41 communications efforts with designated local emergency
+42 management officials and state and local emergency management
+2027 IN 1090—LS 6663/DI 51
+
+6
+1 officials.
+2 Sec. 19. Each utility, when implementing an emergency response
+3 plan, shall designate an employee or employees to serve as
+4 community liaisons for each municipality within the area served by
+5 the utility. A utility shall provide each community liaison with the
+6 necessary feeder map or maps outlining municipal substations and
+7 distribution networks and up-to-date customer outage reports at
+8 the time of the employee's designation as a community liaison. A
+9 utility shall provide each community liaison with, at least three (3)
+10 times daily, customer outage report updates for the liaison's
+11 respective municipality. The community liaison shall use the maps
+12 and outage reports to respond to inquiries from state and local
+13 officials and relevant regulatory agencies.
+14 Sec. 20. Each utility shall provide periodic reports to the
+15 commission and, if the emergency event is widespread or sustained,
+16 to the emergency operations center regarding emergency
+17 conditions and restoration performance during an emergency
+18 event.
+19 Sec. 21. Each utility shall file with the emergency management
+20 director of each unit within the area served by the utility a copy of
+21 the emergency response plan and any updates to the emergency
+22 response plan. Failure to file the emergency response plan with
+23 each emergency management director renders the utility subject
+24 to the civil penalty and loss of reimbursement described in section
+25 16 of this chapter. Civil penalties shall be returned to ratepayers
+26 through distribution rates in a manner determined by the
+27 commission.
+28 Sec. 22. On or before October 1 of each year, every unit shall
+29 notify each utility providing utility service in the jurisdiction of the
+30 unit, and the emergency operations center, of the name of the
+31 emergency management official or designee responsible for
+32 coordinating an emergency response during utility service
+33 restoration in the jurisdiction of the unit. If a unit does not have a
+34 designated emergency management official, the chief executive of
+35 the unit shall designate a public safety official to be responsible for
+36 coordinating an emergency response.
+37 Sec. 23. The department of homeland security shall establish
+38 guidelines that specify when an emergency event is widespread or
+39 sustained.
+2027 IN 1090—LS 6663/DI 51

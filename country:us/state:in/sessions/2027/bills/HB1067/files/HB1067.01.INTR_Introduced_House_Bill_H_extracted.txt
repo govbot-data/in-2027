@@ -1,0 +1,122 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1067
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 20-20.5-24.2.
+Synopsis: Integrated student support model fund. Establishes the
+integrated student support model fund (fund) for the purpose of
+providing grants to eligible schools for expenses incurred by the
+school's use of an evidence based integrated student support model
+(model). Requires eligible schools to apply to the department of
+education (department) and provide certain information to the
+department to receive a grant from the fund. Requires the department
+to develop guidelines: (1) identifying the qualifications of a model
+eligible for a grant from the fund; and (2) to award grants from the
+fund. Makes an appropriation.
+Effective: July 1, 2027.
+Mayfield
+January 11, 2027, read first time and referred to Committee on Education.
+2027 IN 1067—LS 6554/DI 152
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1067
+A BILL FOR AN ACT to amend the Indiana Code concerning
+education and to make an appropriation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 20-20.5-24.2 IS ADDED TO THE INDIANA
+2 CODE AS A NEW CHAPTER TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2027]:
+4 Chapter 24.2. Integrated Student Support Model Fund
+5 Sec. 1. As used in this chapter, "eligible school" means a school
+6 maintained by a school corporation or a charter school.
+7 Sec. 2. As used in this chapter, "fund" refers to the integrated
+8 student support model fund established under section 4 of this
+9 chapter.
+10 Sec. 3. As used in this chapter, "grant" refers to a grant
+11 awarded under section 9 of this chapter.
+12 Sec. 4. The integrated student support model fund is established.
+13 The department shall use money in the fund to provide grants to an
+14 eligible school for expenses incurred by the school's use of an
+15 evidence based integrated student support model.
+16 Sec. 5. (a) The fund consists of the following:
+17 (1) Appropriations from the general assembly.
+2027 IN 1067—LS 6554/DI 152
+
+2
+1 (2) Gifts to the fund.
+2 (3) Grants, including grants from private entities.
+3 (4) Other state funds that are transferred to the fund.
+4 (b) The expenses of administering the fund shall be paid from
+5 money in the fund.
+6 (c) The treasurer of state shall invest the money in the fund not
+7 currently needed to meet the obligations of the fund in the same
+8 manner as other public money may be invested. Interest that
+9 accrues from these investments shall be deposited into the fund.
+10 (d) Money in the fund at the end of the state fiscal year does not
+11 revert to the state general fund.
+12 Sec. 6. The department shall administer the fund.
+13 Sec. 7. (a) An eligible school may apply to the department, on a
+14 form and in a manner prescribed by the department, to receive a
+15 grant from the fund.
+16 (b) As part of the application, an eligible school must provide
+17 the following:
+18 (1) Documents:
+19 (A) supporting that the integrated student support model
+20 used by the school is evidence based; and
+21 (B) concerning expenses incurred and paid by the school
+22 for the school's use of an evidence based integrated student
+23 support model.
+24 (2) Information concerning student attendance for the
+25 preceding year, including attendance data for the beginning
+26 of the preceding year and the end of the preceding year.
+27 (3) Any other information the department deems appropriate.
+28 Sec. 8. (a) Upon review of applications received under section 7
+29 of this chapter, the department may award grants to an eligible
+30 school.
+31 (b) The department shall develop guidelines:
+32 (1) identifying the qualifications of an evidence based
+33 integrated student support model eligible to receive a grant
+34 from the fund; and
+35 (2) to award grants to eligible schools for expenses incurred
+36 by a school's use of an evidence based integrated student
+37 support model.
+38 Sec. 9. (a) Subject to subsection (b), the department may grant
+39 up to ten thousand dollars ($10,000) from the fund to each eligible
+40 school per school year.
+41 (b) The department may not award more than one hundred
+42 thousand dollars ($100,000) in grants from the fund within a school
+2027 IN 1067—LS 6554/DI 152
+
+3
+1 corporation in a school year.
+2 Sec. 10. The department may adopt rules under IC 4-22-2 to
+3 implement this chapter.
+4 SECTION 2. [EFFECTIVE JULY 1, 2027] (a) There is
+5 appropriated from the state general fund to the integrated student
+6 support model fund established by IC 20-20.5-24.2-4, as added by
+7 this act, two million dollars ($2,000,000) for the state fiscal year
+8 beginning July 1, 2027, and ending June 30, 2028, and two million
+9 dollars ($2,000,000) for the state fiscal year beginning July 1, 2028,
+10 and ending June 30, 2029, for use by the department of education
+11 in providing grants under IC 20-20.5-24.2, as added by this act.
+12 (b) This SECTION expires December 31, 2029.
+2027 IN 1067—LS 6554/DI 152

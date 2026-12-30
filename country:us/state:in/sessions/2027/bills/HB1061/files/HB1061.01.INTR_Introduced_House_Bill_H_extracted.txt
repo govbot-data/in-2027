@@ -1,0 +1,1217 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1061
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 3-6-4.2-14; IC 3-10-7-32; IC 3-11; IC 3-12-1.
+Synopsis: Elimination of straight ticket voting. Removes a voter's
+option to vote for all candidates of a political party or an independent
+ticket at one time (straight ticket voting) in a general or municipal
+election. Makes conforming changes.
+Effective: July 1, 2027.
+Meehan
+January 11, 2027, read first time and referred to Committee on Elections and
+Apportionment.
+2027 IN 1061—LS 6393/DI 153
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1061
+A BILL FOR AN ACT to amend the Indiana Code concerning
+elections.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 3-6-4.2-14, AS AMENDED BY P.L.186-2025,
+2 SECTION 12, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]: Sec. 14. (a) Each year in which a general or municipal
+4 election is held, the election division shall call a meeting of all the
+5 members of the county election boards, the boards of registration
+6 (subject to IC 3-7-12), and the boards of elections and registration (as
+7 defined in IC 3-5-2.1-12) to instruct them regarding all of the
+8 following:
+9 (1) Their duties under this title and federal law (including HAVA
+10 and NVRA).
+11 (2) Requirements and best practices concerning cybersecurity for
+12 the computerized list, voting systems, and electronic poll books.
+13 (3) Physical security for all aspects of the election process,
+14 including voting systems, electronic poll books, absentee voting,
+15 and polling places.
+16 (4) Requirements and best practices to ensure that voting systems,
+17 precinct polling places, and vote centers are accessible to voters
+2027 IN 1061—LS 6393/DI 153
+
+2
+1 with disabilities.
+2 (5) Best practices in answering voters' questions on how to vote.
+3 including providing instructions to voters on straight ticket voting.
+4 (b) The election division may call a meeting under this section:
+5 (1) during a year in which a general or a municipal election is not
+6 held; and
+7 (2) at other times when the election division determines that doing
+8 so is necessary or desirable.
+9 (c) Each circuit court clerk, each member of a board of registration
+10 established under IC 3-7-12, and each director, assistant director, or
+11 co-director of a board of elections and registration shall attend a
+12 meeting called by the election division under this section. A member
+13 of a county election board may attend a meeting called by the election
+14 division under this section. A circuit court clerk, member of a board of
+15 registration, or member of a board of elections and registration may
+16 require the attendance of the following:
+17 (1) Each of the circuit court clerk's, board of registration
+18 member's, or board of elections and registration member's
+19 appointed and acting chief deputies or chief assistants with
+20 election related responsibilities.
+21 (2) If the number of deputies or assistants:
+22 (A) is not more than three (3), one (1) of the clerk's or
+23 member's appointed and acting deputies or assistants; or
+24 (B) is greater than three (3), two (2) of the clerk's or member's
+25 appointed and acting deputies or assistants.
+26 (d) The election division shall set the time and place of the
+27 instructional meeting. In years in which a primary election is held, the
+28 election division:
+29 (1) may conduct the meeting before the first day of the year; and
+30 (2) shall conduct the meeting before primary election day.
+31 The instructional meeting may not last for more than three (3) days.
+32 (e) Each individual who attends the meeting under subsection (c)
+33 and an individual who has been elected or selected to serve as circuit
+34 court clerk but has not yet begun serving in that office is entitled to
+35 receive all of the following from the county general fund without
+36 appropriation:
+37 (1) A sum for mileage at a rate determined by the fiscal body of
+38 the unit the official represents for each mile necessarily traveled
+39 in going to and returning from the meeting by the most
+40 expeditious route. Regardless of the duration of the conference,
+41 only one (1) mileage reimbursement shall be allowed to the
+42 official furnishing the conveyance even if the official transports
+2027 IN 1061—LS 6393/DI 153
+
+3
+1 more than one (1) person.
+2 (2) An allowance for lodging for each night preceding conference
+3 attendance in an amount equal to the single room rate. However,
+4 lodging expense, in the case of a one (1) day conference, shall
+5 only be allowed for persons who reside fifty (50) miles or farther
+6 from the conference location.
+7 (3) Reimbursement of an official, a deputy, or an assistant in an
+8 amount determined by the fiscal body of the unit the official,
+9 deputy, or assistant represents, for meals purchased while
+10 attending a conference called under this section.
+11 (f) The election division shall certify the number of days of
+12 attendance and the mileage for each conference to each official, deputy,
+13 or assistant attending any conference under this section.
+14 (g) All payments of mileage and lodging shall be made by the
+15 proper disbursing officer in the manner provided by law on a duly
+16 verified claim or voucher to which shall be attached the certificate of
+17 the election division showing the number of days attended and the
+18 number of miles traveled. All payments shall be made from the county
+19 general fund from any money not otherwise appropriated and without
+20 any previous appropriation being made therefore.
+21 (h) A claim for reimbursement under this section may not be denied
+22 by the body responsible for the approval of claims if the claim complies
+23 with IC 5-11-10-1.6 and this section.
+24 SECTION 2. IC 3-10-7-32, AS AMENDED BY P.L.190-2011,
+25 SECTION 3, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+26 JULY 1, 2027]: Sec. 32. (a) A town election board shall determine
+27 what voting method will be used in a municipal election.
+28 (b) The town election board and its precinct election officers shall
+29 perform the duties of the county election board and its precinct election
+30 officers under IC 3-11 for each voting method used.
+31 (c) The town election board shall prepare the ballots in the form
+32 prescribed by IC 3-11 and distribute them to the precincts in the town.
+33 (d) This subsection applies only to paper ballots. Notwithstanding
+34 subsection (c), the town election board, by unanimous consent of the
+35 board's entire membership, may authorize the printing or reproduction
+36 of ballots on equipment under the control of the town clerk-treasurer.
+37 If the town election board acts under this subsection, the ballots are not
+38 required to conform to the precise dimensions concerning the size of
+39 political party devices under IC 3-11-2-9 or the placement of a
+40 candidate's name under IC 3-11-2-10(f). IC 3-11-2-10(d). However,
+41 the ballots must otherwise substantially conform with IC 3-11-2.
+42 SECTION 3. IC 3-11-2-9, AS AMENDED BY P.L.99-2026,
+2027 IN 1061—LS 6393/DI 153
+
+4
+1 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+2 JULY 1, 2027]: Sec. 9. (a) The device of each political party described
+3 in section 6 of this chapter shall be:
+4 (1) enclosed in a circle not less than three-fourths (3/4) of an inch
+5 in diameter; and
+6 (2) placed under the name of the party or independent ticket, as
+7 required by section 10 of this chapter.
+8 (b) A device of a political party must not be printed on a ballot if
+9 (1) there are no candidates of that political party. or
+10 (2) the only candidates:
+11 (A) of the political party; or
+12 (B) that have stated an affiliation with the political party under
+13 IC 3-8-2.5-2.5(a)(5);
+14 are for election to school board offices which will not be credited
+15 with a vote under IC 3-12-1-7.1 if a voter casts a straight party
+16 ticket.
+17 SECTION 4. IC 3-11-2-10, AS AMENDED BY P.L.99-2026,
+18 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+19 JULY 1, 2027]: Sec. 10. (a) Public questions shall be placed on the
+20 general election ballot in the following order after the statement
+21 described in section 7 of this chapter, and the instructions described in
+22 subsections (d) and (e) subsection (c) and section 8 of this chapter, if
+23 instructions are printed on the ballot:
+24 (1) Ratification of a state constitutional amendment.
+25 (2) Local public questions.
+26 Subject to section 10.1 of this chapter, each public question shall be
+27 placed in a separate column on the ballot.
+28 (b) The name or title of the political party shall be placed on the
+29 general election ballot after the public questions described in
+30 subsection (a). The device of the political party shall be placed
+31 immediately under the name of the political party. Notwithstanding
+32 section 8(b) of this chapter, the instructions for voting a straight party
+33 ticket shall be placed to the right of the device on the ballot.
+34 (c) The instructions for voting a straight party ticket must conform
+35 as nearly as possible to the following:
+36 "(1) You are not required to vote a straight party ticket. If you do
+37 not wish to vote a straight party ticket, do not make a mark in this
+38 section, and proceed to voting the ballot by office.
+39 (2) To vote a straight (insert political party name) ticket for all
+40 (insert political party name) candidates on this ballot, except for
+41 candidates described in (3) below, make a voting mark on or in
+42 this circle and do not make any other marks on this ballot.
+2027 IN 1061—LS 6393/DI 153
+
+5
+1 (3) To vote for any candidate for a school board office, you must
+2 make another voting mark for each candidate you wish to vote for.
+3 Your straight party vote will not count as a vote for any candidate
+4 for that office.
+5 (4) If you wish to vote for a candidate seeking a nonpartisan office
+6 or on a public question, you must make another voting mark on
+7 the appropriate place on this ballot.".
+8 (d) Except as permitted under section 8(b) of this chapter, if the
+9 ballot contains an independent ticket described in section 6 of this
+10 chapter and at least one (1) other independent candidate, the ballot
+11 must also contain a statement that reads substantially as follows: "A
+12 vote cast for an independent ticket will only be counted for the
+13 candidates for President and Vice President or governor and lieutenant
+14 governor comprising that independent ticket. This vote will NOT be
+15 counted for any OTHER independent candidate appearing on the
+16 ballot.".
+17 (e) (c) Except as permitted under section 8(b) of this chapter, the
+18 ballot must also contain a statement that reads substantially as follows:
+19 "A write-in vote will NOT be counted unless the vote is for a
+20 DECLARED write-in candidate. To vote for a write-in candidate, you
+21 must make a voting mark on or in the square to the left of the name you
+22 have written in or your vote will not be counted.".
+23 (f) (d) Subject to section 10.1 of this chapter, the list of candidates
+24 of the political party shall be placed immediately under the instructions
+25 for voting a straight party ticket. The names of the candidates shall be
+26 placed three-fourths (3/4) of an inch apart from center to center of the
+27 name. The name of each candidate must have, immediately on its left,
+28 a square three-eighths (3/8) of an inch on each side.
+29 (g) (e) The circuit court clerk may authorize the printing of ballots
+30 containing a ballot variation code to ensure that the proper version of
+31 a ballot is used within a precinct.
+32 SECTION 5. IC 3-11-2-12.9, AS AMENDED BY P.L.99-2026,
+33 SECTION 4, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+34 JULY 1, 2027]: Sec. 12.9. (a) School board offices to be elected at the
+35 general election shall be placed on the general election ballot after the
+36 offices described in section 12 of this chapter.
+37 (b) If the ballot contains a candidate for a school board office, the
+38 ballot must also contain a statement that reads substantially as follows:
+39 (1) "To vote for a candidate for this office, make a voting mark on
+40 or in the square to the left of the candidate's name.". A straight
+41 party vote will not count as a vote for any candidate for this
+42 office.", if only one (1) candidate is to be elected to a school
+2027 IN 1061—LS 6393/DI 153
+
+6
+1 board office.
+2 (2) "To vote for any candidate for this office, you must make a
+3 voting mark for each candidate you wish to vote for. A straight
+4 party vote will not count as a vote for any candidate for this
+5 office.", if more than one (1) candidate is to be elected to a school
+6 board office.
+7 (c) Whenever candidates are to be elected to a school board office
+8 that includes both an at-large member and a member representing a
+9 district, the candidates seeking election as an at-large member shall be
+10 placed on the ballot before candidates seeking to represent a district.
+11 SECTION 6. IC 3-11-7-4, AS AMENDED BY P.L.99-2026,
+12 SECTION 5, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+13 JULY 1, 2027]: Sec. 4. (a) Except as provided in subsection (b), A
+14 ballot card voting system must permit a voter to vote
+15 (1) except at a primary election, a straight party ticket for all of
+16 the candidates of one (1) political party by a single voting mark
+17 on each ballot card;
+18 (2) for one (1) or more candidates of each political party or
+19 independent candidates, or for one (1) or more school board
+20 candidates nominated by petition.
+21 (3) a split ticket for the candidates of different political parties
+22 and for independent candidates; or
+23 (4) a straight party ticket and then split that ticket by casting
+24 individual votes for candidates.
+25 (b) A ballot card voting system must require that a voter who wishes
+26 to cast a ballot for a candidate for election to a school board office
+27 make a voting mark for each individual candidate for whom the voter
+28 wishes to cast a vote. The ballot card voting system may not count any
+29 straight party ticket voting mark as a vote for any candidate for election
+30 to a school board office.
+31 (c) (b) A ballot card voting system must permit a voter to vote:
+32 (1) for all candidates for presidential electors and alternate
+33 presidential electors of a political party or an independent ticket
+34 by making a single voting mark; and
+35 (2) for or against a public question on which the voter may vote.
+36 SECTION 7. IC 3-11-7-6 IS REPEALED [EFFECTIVE JULY 1,
+37 2027]. Sec. 6. Subject to IC 3-12-1-7.1, a ballot card voting system
+38 must count a ballot in accordance with IC 3-12-1-7 when a voter votes
+39 a straight ticket vote and votes for individual candidates as described
+40 by IC 3-12-1-7.
+41 SECTION 8. IC 3-11-7.5-10, AS AMENDED BY P.L.99-2026,
+42 SECTION 6, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+2027 IN 1061—LS 6393/DI 153
+
+7
+1 JULY 1, 2027]: Sec. 10. (a) Except as provided in subsection (b), An
+2 electronic voting system must permit a voter to vote
+3 (1) except at a primary election, a straight party ticket for all the
+4 candidates of one (1) political party by touching the device of that
+5 party;
+6 (2) for one (1) or more candidates of each political party or
+7 independent candidates, or for one (1) or more school board
+8 candidates nominated by petition.
+9 (3) a split ticket for the candidates of different political parties
+10 and for independent candidates; or
+11 (4) a straight party ticket and then split that ticket by casting
+12 individual votes for candidates.
+13 (b) An electronic voting system must require that a voter who
+14 wishes to cast a ballot for a candidate for election to a school board
+15 office make a voting mark for each individual candidate for whom the
+16 voter wishes to cast a vote. The electronic voting system may not count
+17 any straight party ticket voting mark as a vote for any candidate for
+18 election to a school board office.
+19 (c) (b) An electronic voting system must permit a voter to vote:
+20 (1) for as many candidates for an office as the voter may vote for,
+21 but no more;
+22 (2) for or against a public question on which the voter may vote,
+23 but no other; and
+24 (3) for all the candidates for presidential electors and alternate
+25 presidential electors of a political party or an independent ticket
+26 by making a single voting mark.
+27 SECTION 9. IC 3-11-11-10 IS REPEALED [EFFECTIVE JULY 1,
+28 2027]. Sec. 10. If an election is a general or municipal election and a
+29 voter desires to vote for all the candidates of one (1) political party or
+30 group of petitioners, the voter may make a voting mark on or in a large
+31 circle enclosing the device and before the name under which the
+32 candidates of the party are printed. The voter's vote shall then be
+33 counted in accordance with IC 3-12-1.
+34 SECTION 10. IC 3-11-13-7.5, AS ADDED BY P.L.109-2021,
+35 SECTION 44, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+36 JULY 1, 2027]: Sec. 7.5. (a) This section applies to a marking device
+37 used in a voting system that:
+38 (1) contains features of both a ballot card voting system and an
+39 electronic voting system; and
+40 (2) produces a ballot card with the voter's choices as selected by
+41 the voter and marked on the card by the device.
+42 (b) The interface of the marking device used with an optical scan
+2027 IN 1061—LS 6393/DI 153
+
+8
+1 voting system must include all of the following:
+2 (1) The information required by IC 3-11-14-3.5.
+3 (2) The instructions required by IC 3-11-2-8.
+4 (3) The information and instructions required by IC 3-11-2-10.
+5 (c) A marking device must comply with the same disability access
+6 standards as an electronic voting system under IC 3-11-15-13.6.
+7 (d) Notwithstanding any other provision of this title, a ballot card
+8 used with a marking device must have either preprinted or printed by
+9 the marking device the following:
+10 (1) When the marking device is used for absentee voting under
+11 IC 3-11-10-26, the circuit court clerk's signature and seal required
+12 by IC 3-11-10-27.
+13 (2) When the marking device is used by a voter to cast a
+14 provisional ballot, the circuit court clerk's signature and seal
+15 required by IC 3-11.7-1-7.
+16 (3) A line or box for each poll clerk's initial as required by section
+17 19 of this chapter.
+18 (4) When the marking device is used during a primary election,
+19 the name of the political party whose primary the voter is
+20 participating in or the word "nonpartisan" if the voter is voting a
+21 ballot that contains only a public question certified by the county
+22 election board under IC 3-10-9.
+23 (e) If the voting system produces a ballot card, the ballot card must
+24 contain a summary ballot scan of the voter's ballot that includes all of
+25 the following:
+26 (1) The name or designation of each office on the voter's ballot.
+27 (2) The name of the candidate and the candidate's political party
+28 selected by the voter.
+29 (3) If the voter selects a straight party ticket, the name of the
+30 political party ticket the voter selected.
+31 (4) (3) A description of the text of any public question or judicial
+32 retention question on the voter's ballot that the county election
+33 board determines reasonably conveys the content of the public
+34 question or judicial retention question and the response the voter
+35 selected for each question.
+36 The ballot card may contain additional information described in
+37 subsection (b).
+38 (f) Notwithstanding any other provision of this chapter, a ballot card
+39 used with the marking device may be a different dimension or size than
+40 other ballot cards:
+41 (1) approved by the county election board for use in an election;
+42 and
+2027 IN 1061—LS 6393/DI 153
+
+9
+1 (2) that are not designed to be marked by the marking device.
+2 (g) A voter verifiable paper audit trail is not a marking device.
+3 SECTION 11. IC 3-11-13-11, AS AMENDED BY P.L.99-2026,
+4 SECTION 8, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+5 JULY 1, 2027]: Sec. 11. (a) The ballot information, whether placed on
+6 the ballot card or on the marking device, must be in the order of
+7 arrangement provided for ballots under this section.
+8 (b) Each county election board shall have the names of all
+9 candidates for all elected offices, political party offices, and public
+10 questions printed on a ballot card as provided in this chapter. The
+11 county may:
+12 (1) print all offices and questions on a single ballot card; and
+13 (2) include a ballot variation code to ensure that the proper
+14 version of a ballot is used within a precinct.
+15 (c) Each type of ballot card must be of uniform size and of the same
+16 quality and color of paper (except as permitted under IC 3-10-1-17).
+17 (d) The nominees of a political party or an independent candidate
+18 or independent ticket (described in IC 3-11-2-6) nominated by
+19 petitioners shall be listed on the ballot with the name and device set
+20 forth on the certification or petition. The circle containing the device
+21 may be of any size that permits a voter to readily identify the device.
+22 IC 3-11-2-5 applies if the certification or petition does not include a
+23 name or device, or if the same device is selected by two (2) or more
+24 parties or petitioners. In the case of a candidate described in
+25 IC 3-8-2.5-2.5(a)(5)(C), a blank space must be printed after the
+26 candidate's name signifying that the candidate elects not to disclose any
+27 affiliation with a political party or that the candidate:
+28 (1) is not affiliated with a political party; and
+29 (2) does not identify as an independent candidate.
+30 (e) The offices and public questions on the general election ballot
+31 must be placed on the ballot in the order listed in IC 3-11-2-12,
+32 IC 3-11-2-12.5, IC 3-11-2-12.7(b), IC 3-11-2-12.9(a),
+33 IC 3-11-2-12.9(c), IC 3-11-2-13(a) through IC 3-11-2-13(c),
+34 IC 3-11-2-14(a), IC 3-11-2-14(d), and IC 3-11-2-14(e). The offices and
+35 public questions may be listed in a continuous column either vertically
+36 or horizontally and on a number of separate pages.
+37 (f) The name of each office must be printed in a uniform size in bold
+38 type. A statement reading substantially as follows must be placed
+39 immediately below the name of the office and above the name of the
+40 first candidate:
+41 (1) "Vote for one (1) only.", if only one (1) candidate is to be
+42 elected to the office.
+2027 IN 1061—LS 6393/DI 153
+
+10
+1 (2) "Vote for not more than (insert the number of candidates to be
+2 elected) candidate(s) for this office. To vote for any candidate for
+3 this office, you must make a voting mark for each candidate you
+4 wish to vote for.", if more than one (1) candidate is to be elected
+5 to the office.
+6 (3) "Vote for not more than (insert the number of candidates to be
+7 elected) candidate(s) for this office. To vote for any candidate for
+8 this office, you must make a voting mark for each candidate you
+9 wish to vote for. A straight party vote will not count as a vote for
+10 any candidate for this office.", if more than one (1) candidate is to
+11 be elected to a school board office.
+12 (4) "Vote for one (1) only. A straight party vote will not count as
+13 a vote for any candidate for this office.", if only one (1) candidate
+14 is to be elected to a school board office.
+15 (g) Below the name of the office and the statement required by
+16 subsection (f), the names of the candidates for each office must be
+17 grouped together in the following order:
+18 (1) The major political party whose candidate received the highest
+19 number of votes in the county for secretary of state at the last
+20 election is listed first.
+21 (2) The major political party whose candidate received the second
+22 highest number of votes in the county for secretary of state is
+23 listed second.
+24 (3) All other political parties listed in the order that the parties'
+25 candidates for secretary of state finished in the last election are
+26 listed after the party listed in subdivision (2).
+27 (4) If a political party did not have a candidate for secretary of
+28 state in the last election or a nominee is an independent candidate
+29 or independent ticket (described in IC 3-11-2-6), the party or
+30 candidate is listed after the parties described in subdivisions (1),
+31 (2), and (3).
+32 (5) If more than one (1) political party or independent candidate
+33 or ticket described in subdivision (4) qualifies to be on the ballot,
+34 the parties, candidates, or tickets are listed in the order in which
+35 the party filed its petition of nomination under IC 3-8-6-12.
+36 (6) The name of a candidate described in IC 3-8-2.5-2.5(a)(5)(C)
+37 is placed after the candidates listed in subdivisions (1) through
+38 (5), if applicable.
+39 (7) A space for write-in voting is placed after the candidates listed
+40 in subdivisions (1) through (6), if required by law.
+41 (8) The name of a write-in candidate may not be listed on the
+42 ballot.
+2027 IN 1061—LS 6393/DI 153
+
+11
+1 If there is more than one (1) candidate for a grouping described in
+2 subdivisions (1) through (8) for a school board office, the candidates
+3 shall appear in the order established by this subsection and within the
+4 grouping, in alphabetical order according to surname.
+5 (h) The names of the candidates grouped in the order established by
+6 subsection (g) must be printed in type with uniform capital letters and
+7 have a uniform space between each name. The name of the candidate's
+8 political party, or the word "Independent" if the:
+9 (1) candidate; or
+10 (2) ticket of candidates for:
+11 (A) President and Vice President of the United States; or
+12 (B) governor and lieutenant governor;
+13 is independent, must be placed immediately below or beside the name
+14 of the candidate and must be printed in a uniform size and type. In the
+15 case of a candidate described in IC 3-8-2.5-2.5(a)(5)(C), the name of
+16 the candidate must be printed with a blank space after the candidate's
+17 name signifying that the candidate elects not to disclose any affiliation
+18 with a political party or that the candidate is not affiliated with a
+19 political party and does not identify as an independent candidate.
+20 (i) All the candidates of the same political party for election to
+21 at-large seats on the fiscal or legislative body of a political subdivision
+22 must be grouped together:
+23 (1) under the name of the office that the candidates are seeking;
+24 (2) in the order established by subsection (g); and
+25 (3) within the political party, in alphabetical order according to
+26 surname.
+27 A statement reading substantially as follows must be placed
+28 immediately below the name of the office and above the name of the
+29 first candidate: "Vote for not more than (insert the number of
+30 candidates to be elected) candidate(s) of ANY party for this office.".
+31 (j) Candidates for election to at-large seats on the governing body
+32 of a school corporation must be grouped:
+33 (1) under the name of the office that the candidates are seeking;
+34 and
+35 (2) in alphabetical order according to surname.
+36 A statement reading substantially as follows must be placed
+37 immediately below the name of the office and above the name of the
+38 first candidate: "Vote for not more than (insert the number of
+39 candidates to be elected) candidate(s) for this office.". A straight party
+40 vote will not count as a vote for any candidate for this office.".
+41 (k) The following information must be placed at the top of the ballot
+42 before the first public question is listed:
+2027 IN 1061—LS 6393/DI 153
+
+12
+1 (1) The cautionary statement described in IC 3-11-2-7.
+2 (2) The instructions described in IC 3-11-2-8 IC 3-11-2-10(d),
+3 and IC 3-11-2-10(e). IC 3-11-2-10(c).
+4 (l) The ballot must include: a single connectable arrow, circle, oval,
+5 or square, or a voting position for voting a straight party ticket by one
+6 (1) mark as required by section 14 of this chapter, and the single
+7 connectable arrow, circle, oval, or square, or the voting position for
+8 casting a straight party ticket ballot must be identified by:
+9 (1) the name of the political party; and
+10 (2) immediately below or beside the political party's name, the
+11 device of that party (described in IC 3-11-2-5).
+12 The name and device of each political party must be of uniform size
+13 and type and arranged in the order established by subsection (g) for
+14 listing candidates under each office. The instructions described in
+15 IC 3-11-2-10(c) for voting a straight party ticket and the statement
+16 concerning presidential electors required under IC 3-10-4-3 must be
+17 placed on the ballot label. The instructions for voting a straight party
+18 ticket must include the statement: "If you do not wish to vote a straight
+19 party ticket, do not make a mark in this section and proceed to voting
+20 the ballot by office.".
+21 (m) A public question must be in the form described in
+22 IC 3-11-2-15(a) and IC 3-11-2-15(b), except that a single connectable
+23 arrow, a circle, or an oval may be used instead of a square. Except as
+24 expressly authorized or required by statute, a county election board
+25 may not print a ballot card that contains language concerning the public
+26 question other than the language authorized by a statute.
+27 (n) The requirements in this section:
+28 (1) do not replace; and
+29 (2) are in addition to;
+30 any other requirements in this title that apply to optical scan ballots.
+31 (o) The procedure described in IC 3-11-2-16 must be used when a
+32 ballot does not comply with the requirements imposed by this title or
+33 contains another error or omission that might result in confusion or
+34 mistakes by voters.
+35 (p) This subsection applies to an optical scan ballot that does not
+36 list:
+37 (1) the names of political parties or candidates; or
+38 (2) the text of public questions;
+39 on the face of the ballot. The ballot must be prepared in accordance
+40 with this section, except that the ballot must include a numbered circle
+41 or oval to refer to each political party, candidate, or public question.
+42 SECTION 12. IC 3-11-13-14 IS REPEALED [EFFECTIVE JULY
+2027 IN 1061—LS 6393/DI 153
+
+13
+1 1, 2027]. Sec. 14. (a) In partisan elections, the ballot labels must
+2 include a voting square or position where a voter may by one (1) voting
+3 mark on each card record a straight party ticket vote for all the
+4 candidates of one (1) political party, except for offices for which the
+5 voter:
+6 (1) is required to cast an individual vote for a candidate under
+7 IC 3-11-7-4(b); or
+8 (2) has voted individually for a candidate for any other office.
+9 (b) A ballot label must not include a voting square or position to
+10 permit a voter to cast a straight party ticket for a political party if:
+11 (1) there are no candidates of that political party; or
+12 (2) the only candidates:
+13 (A) of the political party; or
+14 (B) that have stated an affiliation with the political party under
+15 IC 3-8-2.5-2.5(a)(5);
+16 are for election to school board offices which will not be credited
+17 with a vote under IC 3-12-1-7.1 if a voter casts a straight party
+18 ticket.
+19 SECTION 13. IC 3-11-13-22, AS AMENDED BY P.L.157-2026,
+20 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+21 JULY 1, 2027]: Sec. 22. (a) This section applies to:
+22 (1) a ballot card voting system; and
+23 (2) a voting system that includes features of a ballot card voting
+24 system and a direct record electronic voting system.
+25 (b) Not later than seventy-four (74) days before election day, for
+26 each county planning to use automatic tabulating machines at the next
+27 election, VSTOP shall provide each county election board with a
+28 randomly sorted list of unique identification numbers for the inventory
+29 of machines in the county maintained under IC 3-11-16-4. Starting at
+30 the top of the list, the county election board shall select machines in the
+31 list in the order listed so that:
+32 (1) if a machine to be selected in the list is not scheduled to be
+33 used in the upcoming election, the selection process will move to
+34 the next machine in the order listed;
+35 (2) each selected machine is scheduled to be used in the
+36 upcoming election; and
+37 (3) the number of machines selected is not less than five percent
+38 (5%) of the machines in the county scheduled by the county
+39 election board to be used in the upcoming election.
+40 (c) The county election board shall test the machines as described
+41 in subsection (b) to ascertain that the machines will correctly do the
+42 following:
+2027 IN 1061—LS 6393/DI 153
+
+14
+1 (1) Count the votes cast for straight party tickets, for all
+2 candidates (including write-in candidates), and on all public
+3 questions.
+4 (2) retract an absentee ballot card of a voter who is later found
+5 disqualified or whose ballot may not be counted, in accordance
+6 with IC 3-11.5-4-6, before the voter's ballot is tabulated.
+7 If an individual attending the public test requests that additional
+8 automatic tabulating machines be tested, then the county election board
+9 shall select and test additional machines from the list in the manner
+10 described in subsection (b).
+11 (d) If VSTOP does not provide the lists under subsection (b) not
+12 later than sixty (60) days before the election, the county election board
+13 shall establish and implement a procedure for random selection of not
+14 less than five percent (5%) of the machines in the county to be used in
+15 the upcoming election. The county election board shall then test the
+16 machines selected as described in subsection (c).
+17 (e) Not later than seven (7) days after conducting the test under
+18 subsection (c), the county election board shall certify to the election
+19 division that the test has been conducted in conformity with subsection
+20 (c). The testing under subsection (c) must begin before absentee voting
+21 begins in the office of the circuit court clerk under IC 3-11-10-26.
+22 (f) Public notice of the time and place shall be given at least
+23 forty-eight (48) hours before the test. The notice shall be published
+24 once in accordance with IC 5-3-1-1.5.
+25 (g) If a county election board determines that:
+26 (1) a ballot:
+27 (A) must be reprinted or corrected as provided by
+28 IC 3-11-2-16 because of the omission of a candidate, political
+29 party, or public question from the ballot; or
+30 (B) is an absentee ballot that a voter is entitled to recast under
+31 IC 3-11.5-4-2 because the absentee ballot includes a candidate
+32 for election to office who:
+33 (i) ceased to be a candidate; and
+34 (ii) has been succeeded by a candidate selected under
+35 IC 3-13-1 or IC 3-13-2; and
+36 (2) ballots used in the test conducted under this section were not
+37 reprinted or corrected to remove the omission of a candidate,
+38 political party, or public question, or indicate the name of the
+39 successor candidate;
+40 the county election board shall conduct an additional public test
+41 described in subsection (c) using the reprinted or corrected ballots.
+42 Notice of the time and place of the additional test shall be given in
+2027 IN 1061—LS 6393/DI 153
+
+15
+1 accordance with IC 5-14-1.5, but publication of the notice in
+2 accordance with IC 5-3-1-1.5 is not required.
+3 (h) Notwithstanding IC 3-5-4-1.7, a county election board may send
+4 a signed form from a public test to the election division by electronic
+5 mail or fax.
+6 SECTION 14. IC 3-11-13-31.7, AS AMENDED BY P.L.227-2023,
+7 SECTION 99, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+8 JULY 1, 2027]: Sec. 31.7. (a) This section is enacted to comply with
+9 52 U.S.C. 21081 by establishing uniform and nondiscriminatory
+10 standards to define what constitutes a vote on an optical scan voting
+11 system.
+12 (b) After receiving ballot cards, a voter shall, without leaving the
+13 room, go alone into one (1) of the booths or compartments that is
+14 unoccupied and indicate:
+15 (1) the candidates for whom the voter desires to vote by marking
+16 the connectable arrows, circles, ovals, or squares immediately
+17 beside:
+18 (A) the candidates' names; or
+19 (B) the numbers referring to the candidates; and
+20 (2) the voter's preference on each public question by marking the
+21 connectable arrow, oval, or square beside:
+22 (A) the word "yes" or "no" under the question; or
+23 (B) the number referring to the word "yes" or "no" on the
+24 ballot.
+25 (c) If an election is a general or municipal election and a voter
+26 desires to vote for all the candidates of one (1) political party, the voter
+27 may mark:
+28 (1) the circle enclosing the device; or
+29 (2) the connectable arrow, circle, oval, or square described in
+30 section 11 of this chapter;
+31 that designates the candidates of that political party. Except as provided
+32 by IC 3-11-7-4(b), the voter's vote shall then be counted for all the
+33 candidates of that political party. However, if the voter marks the
+34 circle, arrow, oval, or square of an independent ticket (described in
+35 IC 3-11-2-6), the vote shall not be counted for any other independent
+36 candidate on the ballot.
+37 (d) (c) This subsection applies to a voter casting a ballot on a voting
+38 system that includes features of both an optical scan ballot card voting
+39 system and a direct record electronic voting system. After entering into
+40 a booth used with the voting system, the voter shall indicate the
+41 candidates for whom the voter desires to vote and the voter's preference
+42 on each public question by:
+2027 IN 1061—LS 6393/DI 153
+
+16
+1 (1) inserting a paper ballot or an optical scan ballot into the voting
+2 system; or
+3 (2) using headphones to listen to a recorded list of political
+4 parties, candidates, and public questions.
+5 (e) (d) A voter using a voting system described in subsection (d) (c)
+6 may indicate the voter's selections by:
+7 (1) touching a device on or in the squares immediately adjacent
+8 to the name of a political party, candidate, or response to a public
+9 question; or
+10 (2) indicating the voter's choices by using a sip puff device that
+11 enables the voter to indicate a choice by inhaling or exhaling.
+12 SECTION 15. IC 3-11-14-2, AS AMENDED BY P.L.115-2022,
+13 SECTION 9, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+14 JULY 1, 2027]: Sec. 2. (a) Except as provided in subsections (c) and
+15 (f), a county election board may use an approved electronic voting
+16 system:
+17 (1) in any election;
+18 (2) in all or in some of the precincts within a political subdivision
+19 holding an election; and
+20 (3) instead of or in combination with any other voting method.
+21 (b) A county election board may use an electronic voting system
+22 which includes a voter verifiable paper audit trail if the voting system:
+23 (1) otherwise complies with this chapter and IC 3-11-15; and
+24 (2) is certified by the Indiana election commission.
+25 (c) A county election board may not use an approved electronic
+26 voting system purchased, leased, or otherwise acquired by the county
+27 after December 31, 2019, unless the system:
+28 (1) is certified by the Indiana election commission; and
+29 (2) includes a voter verifiable paper audit trail.
+30 This subsection does not prohibit a county election board from having
+31 maintenance performed on an electronic voting system purchased,
+32 leased, or otherwise acquired by the county before January 1, 2020.
+33 (d) The voter verifiable paper audit trail must contain all of the
+34 following:
+35 (1) The name or code of the election as provided by the voting
+36 system.
+37 (2) The date of the election.
+38 (3) The date the voter verifiable paper audit trail was printed.
+39 (4) A security code and record number specific to each paper
+40 receipt assigned by the voting system.
+41 (5) The name or designation of the voter's precinct.
+42 (6) The name or designation of each office on the voter's ballot.
+2027 IN 1061—LS 6393/DI 153
+
+17
+1 (7) The name of the candidate and the designation of the
+2 candidate's political party selected by the voter.
+3 (8) If the voter selects a straight party ticket, the name of the
+4 political party ticket the voter selected.
+5 (9) (8) The following information:
+6 (A) A description of the text of any public question or judicial
+7 retention question on the voter's ballot that:
+8 (i) contains not more than thirty (30) characters; and
+9 (ii) the county election board determines reasonably conveys
+10 the content of the public question or judicial retention
+11 question.
+12 (B) The response the voter selected for each question.
+13 (e) The voter verifiable paper audit trail may contain additional
+14 information and instructions determined to be useful to the voter by the
+15 county election board subject to the design capabilities of the voter
+16 verifiable paper audit trail.
+17 (f) This subsection applies to a county in which any direct record
+18 electronic voting system that does not include a voter verifiable paper
+19 audit trail is used for an election. A county election board shall not use
+20 a direct record electronic voting system in an election after July 1,
+21 2022, unless the county election board:
+22 (1) uses a number of direct record electronic voting systems
+23 including a voter verifiable paper audit trail in the election that is
+24 equal to or greater than ten percent (10%) of the total number of
+25 direct record electronic voting systems owned, leased, or
+26 otherwise available to the county as of January 1, 2022, and as of
+27 January 1 in each year thereafter;
+28 (2) determines, not later than July 1, 2022, and January 1 of each
+29 year thereafter, the minimum number of direct record electronic
+30 voting systems including a voter verifiable paper audit trail
+31 necessary to comply with the requirement of this subsection; and
+32 (3) files a certification of this determination to the secretary of
+33 state not later than August 11, 2022, and February 11 of each year
+34 thereafter.
+35 SECTION 16. IC 3-11-14-3.5, AS AMENDED BY P.L.99-2026,
+36 SECTION 10, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+37 JULY 1, 2027]: Sec. 3.5. (a) Each county election board shall have the
+38 names of all candidates for all elected offices, political party offices,
+39 and public questions printed on ballot labels for use in an electronic
+40 voting system as provided in this chapter.
+41 (b) The county may:
+42 (1) print all offices and public questions on a single ballot label;
+2027 IN 1061—LS 6393/DI 153
+
+18
+1 and
+2 (2) include a ballot variation code to ensure that the proper
+3 version of a ballot label is used within a precinct.
+4 (c) Each type of ballot label must be of uniform size and of the same
+5 quality and color of paper (except as permitted under IC 3-10-1-17).
+6 (d) The nominees of a political party or an independent candidate
+7 or independent ticket (described in IC 3-11-2-6) nominated by
+8 petitioners must be listed on the ballot label with the name and device
+9 set forth on the certification or petition. The circle containing the
+10 device may be of any size that permits a voter to readily identify the
+11 device. IC 3-11-2-5 applies if the certification or petition does not
+12 include a name or device, or if the same device is selected by two (2)
+13 or more parties or petitioners. In the case of a candidate described in
+14 IC 3-8-2.5-2.5(a)(5)(C), a blank space must be printed after the
+15 candidate's name signifying that the candidate elects not to disclose any
+16 affiliation with a political party or that the candidate:
+17 (1) is not affiliated with a political party; and
+18 (2) does not identify as an independent candidate.
+19 (e) The ballot labels must list the offices and public questions on the
+20 general election ballot in the order listed in IC 3-11-2-12,
+21 IC 3-11-2-12.5, IC 3-11-2-12.7(b), IC 3-11-2-12.9(a),
+22 IC 3-11-2-12.9(c), IC 3-11-2-13(a) through IC 3-11-2-13(c),
+23 IC 3-11-2-14(a), IC 3-11-2-14(d), and IC 3-11-2-14(e). Each office and
+24 public question may have a separate screen, or the offices and public
+25 questions may be listed in a continuous column either vertically or
+26 horizontally.
+27 (f) The name of each office must be printed in a uniform size in bold
+28 type. A statement reading substantially as follows must be placed
+29 immediately below the name of the office and above the name of the
+30 first candidate:
+31 (1) "Vote for one (1) only.", if only one (1) candidate is to be
+32 elected to the office.
+33 (2) "Vote for not more than (insert the number of candidates to be
+34 elected) candidate(s) for this office. To vote for any candidate for
+35 this office, you must make a voting mark for each candidate you
+36 wish to vote for.", if more than one (1) candidate is to be elected
+37 to the office.
+38 (3) "Vote for not more than (insert the number of candidates to be
+39 elected) candidate(s) for this office. To vote for any candidate for
+40 this office, you must make a voting mark for each candidate you
+41 wish to vote for. A straight party vote will not count as a vote for
+42 any candidate for this office.", if more than one (1) candidate is to
+2027 IN 1061—LS 6393/DI 153
+
+19
+1 be elected to a school board office.
+2 (4) "Vote for one (1) only. A straight party vote will not count as
+3 a vote for any candidate for this office.", if only one (1) candidate
+4 is to be elected to a school board office.
+5 (g) Below the name of the office and the statement required by
+6 subsection (f), the names of the candidates for each office must be
+7 grouped together in the following order:
+8 (1) The major political party whose candidate received the highest
+9 number of votes in the county for secretary of state at the last
+10 election is listed first.
+11 (2) The major political party whose candidate received the second
+12 highest number of votes in the county for secretary of state is
+13 listed second.
+14 (3) All other political parties listed in the order that the parties'
+15 candidates for secretary of state finished in the last election are
+16 listed after the party listed in subdivision (2).
+17 (4) If a political party did not have a candidate for secretary of
+18 state in the last election or a nominee is an independent candidate
+19 or independent ticket (described in IC 3-11-2-6), the party or
+20 candidate is listed after the parties described in subdivisions (1),
+21 (2), and (3).
+22 (5) If more than one (1) political party or independent candidate
+23 or ticket described in subdivision (4) qualifies to be on the ballot,
+24 the parties, candidates, or tickets are listed in the order in which
+25 the party filed its petition of nomination under IC 3-8-6-12.
+26 (6) The name of a candidate described in IC 3-8-2.5-2.5(a)(5)(C)
+27 is placed after the candidates listed in subdivisions (1) through
+28 (5), if applicable.
+29 (7) A space for write-in voting is placed after the candidates listed
+30 in subdivisions (1) through (6), if required by law. A space for
+31 write-in voting for an office is not required if there are no
+32 declared write-in candidates for that office. However, procedures
+33 must be implemented to permit write-in voting for candidates for
+34 federal offices.
+35 (8) The name of a write-in candidate may not be listed on the
+36 ballot.
+37 If there is more than one (1) candidate for a grouping described in
+38 subdivisions (1) through (8) for a school board office, the candidates
+39 shall appear in the order established by this subsection and within the
+40 grouping, in alphabetical order according to surname.
+41 (h) The names of the candidates grouped in the order established by
+42 subsection (g) must be printed in type with uniform capital letters and
+2027 IN 1061—LS 6393/DI 153
+
+20
+1 have a uniform space between each name. The name of the candidate's
+2 political party, or the word "Independent", if the:
+3 (1) candidate; or
+4 (2) ticket of candidates for:
+5 (A) President and Vice President of the United States; or
+6 (B) governor and lieutenant governor;
+7 is independent, must be placed immediately below or beside the name
+8 of the candidate and must be printed in uniform size and type. In the
+9 case of a candidate described in IC 3-8-2.5-2.5(a)(5)(C), the name of
+10 the candidate must be printed with a blank space after the candidate's
+11 name signifying that the candidate elects not to disclose any affiliation
+12 with a political party or that the candidate is not affiliated with a
+13 political party and does not identify as an independent candidate.
+14 (i) All the candidates of the same political party for election to
+15 at-large seats on the fiscal or legislative body of a political subdivision
+16 must be grouped together:
+17 (1) under the name of the office that the candidates are seeking;
+18 (2) in the party order established by subsection (g); and
+19 (3) within the political party, in alphabetical order according to
+20 surname.
+21 A statement reading substantially as follows must be placed
+22 immediately below the name of the office and above the name of the
+23 first candidate: "Vote for not more than (insert the number of
+24 candidates to be elected) candidate(s) of ANY party for this office.".
+25 (j) Candidates for election to at-large seats on the governing body
+26 of a school corporation must be grouped:
+27 (1) under the name of the office that the candidates are seeking;
+28 and
+29 (2) in alphabetical order according to surname.
+30 A statement reading substantially as follows must be placed
+31 immediately below the name of the office and above the name of the
+32 first candidate: "Vote for not more than (insert the number of
+33 candidates to be elected) candidate(s) for this office.". A straight party
+34 vote will not count as a vote for any candidate for this office.".
+35 (k) The cautionary statement described in IC 3-11-2-7 must be
+36 placed at the top or beginning of the ballot label before the first public
+37 question is listed.
+38 (l) The instructions described in IC 3-11-2-8 IC 3-11-2-10(d), and
+39 IC 3-11-2-10(e) IC 3-11-2-10(c) may be:
+40 (1) placed on the ballot label; or
+41 (2) posted in a location within the voting booth that permits the
+42 voter to easily read the instructions.
+2027 IN 1061—LS 6393/DI 153
+
+21
+1 (m) Except as provided in section 14.5 of this chapter, The ballot
+2 label must include: a touch sensitive point or button for voting a
+3 straight political party ticket by one (1) touch, and the touch sensitive
+4 point or button must be identified by:
+5 (1) the name of the political party; and
+6 (2) immediately below or beside the political party's name, the
+7 device of that party (described in IC 3-11-2-5).
+8 The name and device of each party must be of uniform size and type,
+9 and arranged in the order established by subsection (g) for listing
+10 candidates under each office. The instructions described in
+11 IC 3-11-2-10(c) for voting a straight party ticket and the statement
+12 concerning presidential electors required under IC 3-10-4-3 must be
+13 placed on the ballot label. The instructions for voting a straight party
+14 ticket must include the statement: "If you do not wish to vote a straight
+15 party ticket, press "NEXT" (or replace "NEXT" with the term used by
+16 that voting system to permit a voter to skip a ballot screen) to continue
+17 voting.".
+18 (n) A public question must be in the form described in
+19 IC 3-11-2-15(a) and IC 3-11-2-15(b), except that a touch sensitive
+20 point or button must be used instead of a square. Except as expressly
+21 authorized or required by statute, a county election board may not print
+22 a ballot label that contains language concerning the public question
+23 other than the language authorized by a statute.
+24 (o) The requirements in this section:
+25 (1) do not replace; and
+26 (2) are in addition to;
+27 any other requirements in this title that apply to ballots for electronic
+28 voting systems.
+29 (p) The procedure described in IC 3-11-2-16 must be used when a
+30 ballot label does not comply with the requirements imposed by this title
+31 or contains another error or omission that might result in confusion or
+32 mistakes by voters.
+33 SECTION 17. IC 3-11-14-14.5 IS REPEALED [EFFECTIVE JULY
+34 1, 2027]. Sec. 14.5. A ballot label must not include a touch sensitive
+35 point or button to permit a voter to cast a straight party ticket for a
+36 political party if:
+37 (1) there are no candidates of that political party; or
+38 (2) the only candidates:
+39 (A) of the political party; or
+40 (B) that have stated an affiliation with the political party under
+41 IC 3-8-2.5-2.5(a)(5);
+42 are for election to school board offices which will not be credited
+2027 IN 1061—LS 6393/DI 153
+
+22
+1 with a vote under IC 3-12-1-7.1 if a voter casts a straight party
+2 ticket.
+3 SECTION 18. IC 3-11-14-23, AS AMENDED BY P.L.21-2016,
+4 SECTION 20, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+5 JULY 1, 2027]: Sec. 23. (a) This section is enacted to comply with 52
+6 U.S.C. 21081 by establishing uniform and nondiscriminatory standards
+7 to define what constitutes a vote on an electronic voting system.
+8 (b) If a voter is not challenged by a member of the precinct election
+9 board, the voter may pass the railing to the side where an electronic
+10 voting system is and into the voting booth. There the voter shall
+11 register the voter's vote in secret by indicating:
+12 (1) the candidates for whom the voter desires to vote by touching
+13 a device on or in the squares immediately above the candidates'
+14 names;
+15 (2) if the voter intends to cast a write-in vote, a write-in vote by
+16 touching a device on or in the square immediately below the
+17 candidates' names and printing the name of the candidate in the
+18 window provided for write-in voting; and
+19 (3) the voter's preference on each public question by touching a
+20 device above the word "yes" or "no" under the question.
+21 (c) If an election is a general or municipal election and a voter
+22 desires to vote for all the candidates of one (1) political party or group
+23 of petitioners, the voter may cast a straight party ticket by touching that
+24 party's device. Except as provided in IC 3-11-7.5-10(b), the voter's vote
+25 shall then be counted for all the candidates under that name. However,
+26 if the voter casts a vote by touching the circle of an independent ticket
+27 comprised of two (2) candidates, the vote shall not be counted for any
+28 other independent candidate on the ballot.
+29 (d) (c) As provided by 52 U.S.C. 21081, a voter casting a ballot on
+30 an electronic voting system must be:
+31 (1) permitted to verify in a private and independent manner the
+32 votes selected by the voter before the ballot is cast and counted;
+33 (2) provided the opportunity to change the ballot or correct any
+34 error in a private and independent manner before the ballot is cast
+35 and counted, including the opportunity to receive a replacement
+36 ballot if the voter is otherwise unable to change or correct the
+37 ballot; and
+38 (3) notified before the ballot is cast regarding the effect of casting
+39 multiple votes for the office and provided an opportunity to
+40 correct the ballot before the ballot is cast and counted.
+41 SECTION 19. IC 3-11-14.5-1, AS AMENDED BY P.L.135-2020,
+42 SECTION 5, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+2027 IN 1061—LS 6393/DI 153
+
+23
+1 JULY 1, 2027]: Sec. 1. (a) Not later than seventy-four (74) days before
+2 election day, for each county planning to use an electronic voting
+3 system at the next election, VSTOP shall provide each county election
+4 board with a randomly sorted list of unique identification numbers for
+5 the inventory of machines in the county maintained under
+6 IC 3-11-16-4. Starting at the top of the list, the county election board
+7 shall select machines in the list in the order listed so that:
+8 (1) if a machine to be selected in the list is not scheduled to be
+9 used in the upcoming election, the selection process will move to
+10 the next machine in the order listed;
+11 (2) each selected machine is scheduled to be used in the
+12 upcoming election; and
+13 (3) the number of machines selected is not less than five percent
+14 (5%) of the machines in the county scheduled by the county
+15 election board to be used in the upcoming election.
+16 (b) The county election board shall test the machines as described
+17 in subsection (a) to ascertain that the machines will correctly count the
+18 votes cast for straight party tickets, for all candidates (including
+19 write-in candidates) and on all public questions. If an individual
+20 attending the public test requests that additional electronic voting
+21 systems be tested, then the county election board shall select and test
+22 additional machines from the list in the manner described in subsection
+23 (a).
+24 (c) If VSTOP does not provide the lists under subsection (a) not
+25 later than sixty (60) days before the election, the county election board
+26 shall establish and implement a procedure for random selection of not
+27 less than five percent (5%) of the machines in the county. The county
+28 election board shall then test the machines selected to be used in the
+29 upcoming election as described in subsection (b).
+30 (d) The testing under subsection (b) must begin before absentee
+31 voting starts in the office of the circuit court clerk under IC 3-11-10-26.
+32 (e) If a county election board determines that:
+33 (1) a ballot provided by an electronic voting system:
+34 (A) must be corrected as provided by IC 3-11-2-16 because of
+35 the omission of a candidate, political party, or public question
+36 from the ballot; or
+37 (B) is an absentee ballot that a voter is entitled to recast under
+38 IC 3-11.5-4-2 because the absentee ballot includes a candidate
+39 for election to office who:
+40 (i) ceased to be a candidate; and
+41 (ii) has been succeeded by a candidate selected under
+42 IC 3-13-1 or IC 3-13-2; and
+2027 IN 1061—LS 6393/DI 153
+
+24
+1 (2) machines used in the test conducted under this section did not
+2 contain a ballot that was reprinted or corrected to remove the
+3 omission of a candidate, political party, or public question, or
+4 indicate the name of the successor candidate;
+5 the county election board shall conduct an additional public test
+6 described in subsection (b) using the machines previously tested and
+7 containing the reprinted or corrected ballots.
+8 SECTION 20. IC 3-12-1-1, AS AMENDED BY P.L.64-2014,
+9 SECTION 68, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+10 JULY 1, 2027]: Sec. 1. Subject to sections 5, 6, 7, 8, 9, 9.5, and 13 of
+11 this chapter, the primary factor to be considered in determining a
+12 voter's choice on a ballot is the intent of the voter. If the voter's intent
+13 can be determined on the ballot or on part of the ballot, the vote shall
+14 be counted for the affected candidate or candidates or on the public
+15 question. However, if it is impossible to determine a voter's choice of
+16 candidates on a part of a ballot or vote on a public question, then the
+17 voter's vote concerning those candidates or public questions may not
+18 be counted.
+19 SECTION 21. IC 3-12-1-5, AS AMENDED BY P.L.99-2026,
+20 SECTION 12, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+21 JULY 1, 2027]: Sec. 5. (a) This subsection does not apply to a ballot
+22 card voting system or an electronic voting system. Except as provided
+23 in subsection (d), A voting mark made by a voter on or in a voting
+24 square at the left of a candidate's name or political party's name shall
+25 be counted as a vote for the candidate. or candidates of the political
+26 party.
+27 (b) This subsection applies to a ballot card voting system. A voting
+28 mark made by a voter:
+29 (1) on or in a circle, oval, or square; or
+30 (2) to connect a connectable arrow;
+31 immediately below or beside a candidate's name or political party's
+32 name shall be counted as a vote for the candidate. or candidates of the
+33 political party, except as provided in subsection (d).
+34 (c) This subsection applies to a direct record electronic voting
+35 system. A voting mark made by a voter touching a touch sensitive point
+36 or button below or beside a candidate's name or political party's name
+37 shall be counted as a vote for the candidate. or candidates of the
+38 political party, except as provided in subsection (d).
+39 (d) A voter who wishes to cast a ballot for a candidate for election
+40 to a school board office must make a voting mark for each individual
+41 candidate for whom the voter wishes to cast a vote. A straight ticket
+42 voting mark on a paper ballot, ballot card voting system, or electronic
+2027 IN 1061—LS 6393/DI 153
+
+25
+1 voting system shall not be counted as a straight party ticket voting mark
+2 as a vote for any candidate for a school board office.
+3 SECTION 22. IC 3-12-1-7, AS AMENDED BY P.L.99-2026,
+4 SECTION 13, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+5 JULY 1, 2027]: Sec. 7. (a) This subsection applies whenever a voter:
+6 (1) votes a straight party ticket; and
+7 (2) votes only for one (1) or more individual candidates who are
+8 all of the same political party as the straight ticket vote.
+9 Except as provided in subsection (d), the straight ticket vote shall be
+10 counted and the individual candidate votes may not be counted.
+11 (b) This subsection applies whenever:
+12 (1) a voter has voted a straight party ticket for the candidates of
+13 one (1) political party;
+14 (2) only one (1) person may be elected to an office; and
+15 (3) the voter has voted for one (1) individual candidate for the
+16 office described in subdivision (2) who is:
+17 (A) a candidate of a political party other than the party for
+18 which the voter voted a straight ticket; or
+19 (B) an independent candidate or declared write-in candidate
+20 for the office.
+21 If the voter has voted for one (1) individual candidate for the office
+22 described in subdivision (2), the individual candidate vote for that
+23 office shall be counted, the straight party ticket vote for that office may
+24 not be counted, and the straight party ticket votes for other offices on
+25 the ballot shall be counted.
+26 (c) This subsection applies whenever:
+27 (1) a voter has voted a straight party ticket for the candidates of
+28 one (1) political party; and
+29 (2) the voter has voted for more individual candidates for the
+30 office than the number of persons to be elected to that office.
+31 The individual candidate votes for that office may not be counted, the
+32 straight party ticket vote for that office may not be counted, and the
+33 straight party ticket votes for other offices on the ballot shall be
+34 counted.
+35 (d) This subsection applies whenever:
+36 (1) a voter has voted a straight party ticket for the candidates of
+37 one (1) political party;
+38 (2) more than one (1) person may be elected to an office; and
+39 (3) the voter has voted for one (1) or more individual candidates
+40 for the office described in subdivision (2) who are:
+41 (A) independent candidates or declared write-in candidates;
+42 (B) candidates of a political party other than the political party
+2027 IN 1061—LS 6393/DI 153
+
+26
+1 for which the voter cast a straight party ticket under
+2 subdivision (1);
+3 (C) candidates of the same political party for which the voter
+4 cast a straight party ticket under subdivision (1); or
+5 (D) a combination of candidates described in clauses (A), (B),
+6 and (C).
+7 The individual votes cast by the voter for the office shall be counted
+8 unless the total number of these individual votes is greater than the
+9 number of persons to be elected to the office. The straight party ticket
+10 votes for the office shall not be counted. The straight party ticket votes
+11 for other offices on the voter's ballot shall be counted.
+12 (e) If a voter votes a straight party ticket for more than one (1)
+13 political party, the whole ballot is void with regard to all candidates
+14 nominated by a political party, declared write-in candidates, or
+15 candidates designated as independent candidates on the ballot.
+16 However, the voter's vote for a school board candidate or on a public
+17 question shall be counted if otherwise valid under this chapter.
+18 (f) (a) If a voter does not vote a straight party ticket and the number
+19 of votes cast by that a voter for the candidates for an office are less
+20 than or equal to the number of openings for that office, the individual
+21 candidates votes shall be counted.
+22 (g) (b) If a voter does not vote a straight party ticket and the number
+23 of votes cast by that a voter for an office exceeds the number of
+24 openings for that office, none of the votes concerning that office may
+25 be counted.
+26 SECTION 23. IC 3-12-1-7.1 IS REPEALED [EFFECTIVE JULY
+27 1, 2027]. Sec. 7.1. Notwithstanding section 7 of this chapter, a straight
+28 party vote does not count for any candidate for a school board office.
+29 SECTION 24. IC 3-12-1-7.5, AS AMENDED BY P.L.21-2016,
+30 SECTION 24, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+31 JULY 1, 2027]: Sec. 7.5. (a) If a voter votes for one (1) individual
+32 candidate for an office for which only one (1) person may be elected
+33 and also writes in the name of another candidate for the same office,
+34 neither vote may be counted.
+35 (b) If a voter votes for at least one (1) individual candidate for an
+36 office for which at least two (2) people may be elected and also writes
+37 in the name of at least one (1) candidate, the vote for that office may
+38 not be counted unless the number of individual votes cast for the office,
+39 when added to the number of write-in votes cast for that office, is less
+40 than or equal to the number of seats available for that office.
+41 (c) If a voter votes an individual or a straight party vote for a
+42 candidate for an office and also writes in the name of the same
+2027 IN 1061—LS 6393/DI 153
+
+27
+1 candidate for the same office, only one (1) vote for that candidate may
+2 be counted.
+3 SECTION 25. IC 3-12-1-8 IS REPEALED [EFFECTIVE JULY 1,
+4 2027]. Sec. 8. (a) Except as provided in subsection (b), a voting mark
+5 made by a voter on or in a circle containing a political party device
+6 shall be counted as a vote for each candidate of that political party on
+7 that ballot.
+8 (b) A voter who wishes to cast a ballot for a candidate for election
+9 to a school board office must make a voting mark for each individual
+10 candidate for whom the voter wishes to cast a vote. A voting mark on
+11 or in a circle containing a political party device shall not be counted as
+12 a straight party ticket voting mark as a vote for any candidate for a
+13 school board office.
+14 SECTION 26. IC 3-12-1-14 IS AMENDED TO READ AS
+15 FOLLOWS [EFFECTIVE JULY 1, 2027]: Sec. 14. (a) This section
+16 does not apply to a vote
+17 (1) cast for President or Vice President of the United States under
+18 IC 3-10-4-6. or
+19 (2) described by section 15 of this chapter.
+20 (b) A vote cast for a candidate who ceases to be a candidate may not
+21 be counted as a vote for a successor candidate selected under IC 3-13-1
+22 or IC 3-13-2.
+23 SECTION 27. IC 3-12-1-15 IS REPEALED [EFFECTIVE JULY 1,
+24 2027]. Sec. 15. (a) This section does not apply to a candidate for a
+25 school board office, if a school board office appears on a ballot.
+26 (b) This section applies to a vote cast for one (1) straight party ticket
+27 that includes a candidate for election to office who:
+28 (1) ceases to be a candidate; and
+29 (2) is succeeded by a candidate selected under IC 3-13-1 or
+30 IC 3-13-2.
+31 (c) A vote cast in the election for the original nominee is considered
+32 a vote cast for the successor.
+2027 IN 1061—LS 6393/DI 153

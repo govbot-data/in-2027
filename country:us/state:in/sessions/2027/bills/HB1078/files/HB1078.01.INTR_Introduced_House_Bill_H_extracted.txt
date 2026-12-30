@@ -1,0 +1,179 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1078
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 31-9-2.1; IC 31-26-6.5.
+Synopsis: Kinship caregiver assistance. Establishes the kinship
+caregiver assistance fund. Makes: (1) conforming changes; and (2) an
+appropriation.
+Effective: July 1, 2027.
+Bauer M
+January 11, 2027, read first time and referred to Committee on Ways and Means.
+2027 IN 1078—LS 6502/DI 148
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1078
+A BILL FOR AN ACT to amend the Indiana Code concerning
+family law and juvenile law and to make an appropriation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 31-9-2.1-111, AS ADDED BY P.L.145-2026,
+2 SECTION 161, IS AMENDED TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2027]: Sec. 111. (a) "Fund", for purposes of
+4 IC 31-26-4, has the meaning set forth in IC 31-26-4-3.
+5 (b) "Fund", for purposes of IC 31-26-6.5, has the meaning set
+6 forth in IC 31-26-6.5-1.
+7 SECTION 2. IC 31-9-2.1-207, AS ADDED BY P.L.145-2026,
+8 SECTION 161, IS AMENDED TO READ AS FOLLOWS
+9 [EFFECTIVE JULY 1, 2027]: Sec. 207. (a) "Relative", for purposes of
+10 IC 31-19-18 and IC 31-19-25, means:
+11 (1) an adoptive or whole blood related parent;
+12 (2) a sibling; or
+13 (3) a child.
+14 (b) "Relative", for purposes of IC 31-34-3, means:
+15 (1) a maternal or paternal grandparent;
+16 (2) an adult aunt or uncle;
+17 (3) a parent of a child's sibling if the parent has legal custody of
+2027 IN 1078—LS 6502/DI 148
+
+2
+1 the sibling; or
+2 (4) any other adult relative suggested by either parent of a child.
+3 (c) "Relative", for purposes of sections 40, 152, and 251 of this
+4 chapter, IC 31-26-6.5, IC 31-27, IC 31-28-5.8, IC 31-34-4,
+5 IC 31-34-19, IC 31-34-23-6, and IC 31-37, means any of the following
+6 in relation to a child:
+7 (1) A parent.
+8 (2) A grandparent.
+9 (3) A brother.
+10 (4) A sister.
+11 (5) A stepparent.
+12 (6) A stepgrandparent.
+13 (7) A stepbrother.
+14 (8) A stepsister.
+15 (9) A first cousin.
+16 (10) An uncle.
+17 (11) An aunt.
+18 (12) Any other individual with whom a child has an established
+19 and significant relationship.
+20 SECTION 3. IC 31-26-6.5 IS ADDED TO THE INDIANA CODE
+21 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+22 JULY 1, 2027]:
+23 Chapter 6.5. Kinship Caregiver Assistance Fund
+24 Sec. 0.5. This chapter does not apply to an informal kinship
+25 caregiver placement.
+26 Sec. 1. As used in this chapter, "fund" means the kinship
+27 caregiver assistance fund established by section 2 of this chapter.
+28 Sec. 2. (a) The kinship caregiver assistance fund is established
+29 to provide temporary financial assistance to kinship caregivers.
+30 The department shall administer the fund.
+31 (b) The fund consists of the following:
+32 (1) Appropriations.
+33 (2) Contributions.
+34 (3) Grants.
+35 (4) Donations.
+36 (c) Money in the fund at the end of the state fiscal year does not
+37 revert to the state general fund.
+38 (d) There is annually appropriated to the fund from the state
+39 general fund an amount necessary for the department's use in
+40 carrying out the purpose of the fund.
+41 Sec. 3. (a) Beginning January 1, 2028, and subject to subsections
+42 (c) and (e), the department shall provide a monthly kinship
+2027 IN 1078—LS 6502/DI 148
+
+3
+1 caregiver assistance stipend each month to:
+2 (1) a licensed kinship caregiver; or
+3 (2) an unlicensed kinship caregiver;
+4 for each child who the department has placed with the kinship
+5 caregiver. To qualify for the monthly stipend under this section,
+6 the child must have been placed with the kinship caregiver for at
+7 least fourteen (14) days. The first stipend under this section is for
+8 the entire monthly stipend amount. However, the department may
+9 only provide a kinship caregiver assistance stipend for the first
+10 four (4) months that a child is placed with a kinship caregiver.
+11 (b) If an unlicensed kinship caregiver is receiving a monthly
+12 stipend for being an unlicensed kinship caregiver under a different
+13 program, the department shall reduce the stipend provided under
+14 this section by the amount that the unlicensed kinship caregiver is
+15 already receiving to prevent duplicate payments.
+16 (c) If a licensed kinship caregiver is receiving a foster care
+17 maintenance payment, the licensed kinship caregiver is not eligible
+18 for a stipend under this section.
+19 (d) The department shall apply for federal reimbursement
+20 under the Title IV-E assistance program (42 U.S.C. 670 et seq.)
+21 whenever applicable.
+22 (e) A kinship caregiver assistance stipend under this section
+23 must:
+24 (1) be equivalent to the current amount that the department
+25 provides for a foster care maintenance payment, but not less
+26 than five hundred fifty-five dollars ($555) for each child per
+27 month; and
+28 (2) be provided in addition to other types of benefits that the
+29 department provides, including any:
+30 (A) initial clothing allowance;
+31 (B) travel expense;
+32 (C) child care allowance for relatives who work or attend
+33 school; or
+34 (D) bedding allowance.
+35 Sec. 4. (a) The department shall establish an expedited process
+36 to comply with this section.
+37 (b) The expedited process described in subsection (a) must be
+38 consistent with federal health and safety requirements.
+39 (c) The department shall:
+40 (1) initiate the expedited application process with the kinship
+41 caregiver immediately upon placing the child with the kinship
+42 caregiver; and
+2027 IN 1078—LS 6502/DI 148
+
+4
+1 (2) approve, not later than sixty (60) days after the first
+2 monthly kinship caregiver assistance stipend is issued under
+3 section 3 of this chapter, a kinship caregiver to receive foster
+4 care maintenance payments.
+5 The approval under this subsection must occur before the last
+6 stipend is received under section 3 of this chapter to prevent any
+7 interruption in assistance.
+8 (d) A kinship caregiver must receive the first foster care
+9 maintenance payment in the month immediately following the
+10 month in which the last stipend under section 3 of this chapter is
+11 received.
+12 Sec. 5. (a) The department shall submit a report to the general
+13 assembly in an electronic format under IC 5-14-6 not later than
+14 June 30, 2028, and every June 30 thereafter.
+15 (b) A report submitted under this section must include the
+16 following information:
+17 (1) The department's expenditures.
+18 (2) The total number of approvals processed through the
+19 expedited process.
+20 (3) The number of kinship caregivers whose approvals were
+21 not completed within the sixty (60) day deadline, the reasons
+22 for any missed deadlines, and whether an interruption in
+23 financial assistance occurred because of a missed deadline.
+24 (4) Any federal reimbursement.
+25 (5) Placement outcomes.
+26 Sec. 6. The department shall take the necessary action to
+27 administer this chapter, including:
+28 (1) seeking to amend the state plan if necessary; and
+29 (2) establishing a separate licensure pathway and approval
+30 process for kinship caregivers to maximize eligibility for
+31 federal Title IV-E reimbursement.
+2027 IN 1078—LS 6502/DI 148

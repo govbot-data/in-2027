@@ -1,0 +1,448 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1062
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 3-11.
+Synopsis: Mail-in voting. Provides for universal mail-in absentee
+voting, subject to an exception for certain voters with disabilities.
+Makes conforming changes.
+Effective: July 1, 2027.
+Meehan
+January 11, 2027, read first time and referred to Committee on Elections and
+Apportionment.
+2027 IN 1062—LS 6392/DI 153
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1062
+A BILL FOR AN ACT to amend the Indiana Code concerning
+elections.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 3-11-4-1, AS AMENDED BY P.L.193-2021,
+2 SECTION 36, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2027]: Sec. 1. (a) A voter who is otherwise qualified to vote
+4 in person is entitled to vote by absentee ballot: Except
+5 (1) by mail;
+6 (2) before an absentee voter board, as otherwise provided in if
+7 the voter meets the requirements to vote before an absentee
+8 voter board under this article; a voter voting by absentee ballot
+9 must vote
+10 (3) in the office of the circuit court clerk (or board of elections
+11 and registration in a county subject to IC 3-6-5.2 or IC 3-6-5.6);
+12 or
+13 (4) at a satellite office established under IC 3-11-10-26.3.
+14 (b) A county election board, by unanimous vote of its entire
+15 membership, may authorize a person who is otherwise qualified to vote
+16 in person to vote by absentee ballot if the board determines that the
+17 person has been hospitalized or suffered an injury following the final
+2027 IN 1062—LS 6392/DI 153
+
+2
+1 date and hour for applying for an absentee ballot that would prevent the
+2 person from voting in person at the polls.
+3 (c) A county election board or board of elections and registration,
+4 by unanimous vote of its entire membership, may authorize an
+5 individual who is otherwise qualified to vote in person and wishes to
+6 vote by absentee ballot to file an application for an absentee ballot if
+7 the board determines that:
+8 (1) during the last eleven (11) days before the election:
+9 (A) the governor has declared a disaster emergency under
+10 IC 10-14-3-12; or
+11 (B) the county has declared a local disaster emergency under
+12 IC 10-14-3-29;
+13 (2) the disaster emergency prevents the individual from voting in
+14 person at a polling place; and
+15 (3) an absentee voter board can receive the voter's absentee ballot
+16 not later than 6 p.m. on election day.
+17 (d) The absentee ballots used in subsection (b) or (c) must be the
+18 same official absentee ballots as described in section 15 of this chapter.
+19 Taking into consideration the amount of time remaining before the
+20 election, the commission, the county election board, or the board of
+21 elections and registration shall determine whether the absentee ballots
+22 are transmitted to and from the voter by any of the following:
+23 (1) Mail.
+24 (2) Personal delivery.
+25 An absentee ballot that is personally delivered shall comply with the
+26 requirements in sections 19, 20, and 21 of this chapter.
+27 SECTION 2. IC 3-11-4-2, AS AMENDED BY P.L.186-2025,
+28 SECTION 20, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+29 JULY 1, 2027]: Sec. 2. (a) A voter who wants to vote by absentee
+30 ballot must apply to the county election board for an absentee ballot.
+31 Except as provided in subsection (b), the voter must sign the absentee
+32 ballot application.
+33 (b) If a voter with disabilities is unable to sign the absentee ballot
+34 application and the voter has not designated an individual to serve as
+35 attorney in fact for the voter, the voter may designate an individual
+36 eligible to assist the voter under IC 3-11-9-2(a) to sign the application
+37 on behalf of the voter and add the individual's name to the application.
+38 If an individual applies for an absentee ballot as the properly
+39 authorized attorney in fact for a voter, the attorney in fact must attach
+40 a copy of the power of attorney to the application and comply with
+41 subsection (d).
+42 (c) A person may provide an individual with an application for an
+2027 IN 1062—LS 6392/DI 153
+
+3
+1 absentee ballot with the following information already printed or
+2 otherwise set forth on the application when provided to the individual:
+3 (1) The name of the individual.
+4 (2) The voter registration address of the individual.
+5 (3) The mailing address of the individual.
+6 (4) The date of birth of the individual.
+7 (d) A person may not provide an individual with an application for
+8 an absentee ballot with the following information already printed or
+9 otherwise set forth on the application when provided to the individual:
+10 (1) The address to which the absentee ballot would be mailed, if
+11 different from the voter registration address of the individual.
+12 (2) In a primary election, the major political party ballot requested
+13 by the individual.
+14 (3) In a primary or general election, the types of absentee ballots
+15 requested by the individual.
+16 (4) The reason why the individual is entitled to vote an absentee
+17 ballot
+18 (A) by mail; or
+19 (B) before an absentee voter board (other than an absentee
+20 voter board located in the office of the circuit court clerk or a
+21 satellite office)
+22 in accordance with section 18 of this chapter, IC 3-11-10-24 or
+23 IC 3-11-10-25, if applicable.
+24 (5) The voter identification number of the individual.
+25 (e) If the county election board determines that an absentee ballot
+26 application does not comply with subsection (d), the board shall
+27 implement the procedures prescribed by section 17.6 of this chapter.
+28 (f) The following statement must be printed in at least 16 point font
+29 size, underlined, and clearly legible print on the envelope of an
+30 absentee ballot application that a person sends to an individual:
+31 "(Name of person sending the absentee ballot application) has
+32 sent you the enclosed application. This is unsolicited and is not
+33 sent by a state or local election official.".
+34 (g) This subsection:
+35 (1) applies only to an application to be mailed to an individual;
+36 and
+37 (2) does not apply to an application provided to an individual
+38 online.
+39 An agency of the state or a political subdivision may not provide an
+40 individual with an absentee ballot application unless requested by the
+41 individual or a member of the individual's family listed in
+42 IC 3-6-6-7(a)(4).
+2027 IN 1062—LS 6392/DI 153
+
+4
+1 (h) An absentee ballot application must request that the individual
+2 include:
+3 (1) on the individual's ballot application:
+4 (A) either:
+5 (i) the individual's ten (10) digit Indiana driver's license
+6 number issued under IC 9-24-11;
+7 (ii) the individual's ten (10) digit Indiana identification card
+8 number for nondrivers issued under IC 9-24-16; or
+9 (iii) the unique identifying number assigned to the voter's
+10 registration record in the computerized list; and
+11 (B) the last four (4) digits of the voter's Social Security
+12 number; or
+13 (2) with the individual's ballot application, a photocopy of:
+14 (A) the individual's:
+15 (i) driver's license issued under IC 9-24; or
+16 (ii) Indiana identification card for nondrivers issued under
+17 IC 9-24-16; or
+18 (B) other proof of identification for the individual under
+19 IC 3-5-2.1-84.
+20 Information and documentation described by this subsection that is
+21 included on or with an individual's ballot application is confidential. A
+22 county voter registration office is only required to redact the
+23 confidential information in responding to a public records request
+24 under IC 5-14-3. The application form must state that an applicant may
+25 include only one (1) of the numbers under subdivision (1) or one (1) of
+26 the documents under subdivision (2), but the application may be
+27 delayed if the county election board cannot match at least one (1) of the
+28 numbers described in this subsection with the voter's registration
+29 record.
+30 (i) This subsection applies only to an absentee ballot application
+31 submitted in an electronic format using a module of the computerized
+32 list under IC 3-7-26.3. In order for an individual to access the absentee
+33 ballot application, the individual shall provide one (1) of the following:
+34 (1) The individual's ten (10) digit Indiana driver's license number
+35 issued under IC 9-24-11.
+36 (2) The individual's ten (10) digit Indiana identification card
+37 number for nondrivers issued under IC 9-24-16.
+38 (3) The unique identifying number assigned to the voter's
+39 registration record in the computerized list.
+40 (4) The last four (4) digits of the individual's Social Security
+41 number.
+42 Information described by subdivisions (1) through (4) that is provided
+2027 IN 1062—LS 6392/DI 153
+
+5
+1 by an individual under this subsection is confidential. A county voter
+2 registration office is only required to redact the confidential
+3 information in responding to a public records request under IC 5-14-3.
+4 (j) The county election board shall implement the procedures
+5 prescribed by section 17.6 of this chapter if the county election board
+6 cannot match at least one (1) of the numbers described in subsection
+7 (h) or (i) with the voter's registration record.
+8 (k) A person who assists an individual in completing any
+9 information described in subsection (d) on an absentee ballot
+10 application shall state under the penalties for perjury the following
+11 information on the application:
+12 (1) The full name, residence and mailing address, and daytime
+13 and evening telephone numbers (if any) of the person providing
+14 the assistance.
+15 (2) The date this assistance was provided.
+16 (3) That the person providing the assistance has complied with
+17 Indiana laws governing the submission of absentee ballot
+18 applications.
+19 (4) That the person has no knowledge or reason to believe that the
+20 individual submitting the application:
+21 (A) is ineligible to vote or to cast an absentee ballot; or
+22 (B) did not properly complete and sign the application.
+23 When providing assistance to an individual, the person must, in the
+24 individual's presence and with the individual's consent, provide the
+25 information listed in subsection (d) if the individual is unable to do so.
+26 (l) This subsection does not apply to an employee of the United
+27 States Postal Service or a bonded courier company acting in the
+28 individual's capacity as an employee of the United States Postal Service
+29 or a bonded courier company. A person who receives a completed
+30 absentee ballot application from the individual who has applied for the
+31 absentee ballot shall indicate on the application the date the person
+32 received the application, and file the application with the appropriate
+33 county election board or election division not later than:
+34 (1) noon ten (10) days after the person receives the application;
+35 or
+36 (2) the deadline set by Indiana law for filing the application with
+37 the board;
+38 whichever occurs first. The election division, a county election board,
+39 or a board of elections and registration shall forward an absentee ballot
+40 application to the county election board or board of elections and
+41 registration of the county where the individual resides.
+42 (m) This subsection does not apply to an employee of the United
+2027 IN 1062—LS 6392/DI 153
+
+6
+1 States Postal Service or a bonded courier company acting in the
+2 individual's capacity as an employee of the United States Postal Service
+3 or a bonded courier company, or to the election division, a county
+4 election board, or a board of elections and registration. A person filing
+5 an absentee ballot application, other than the person's own absentee
+6 ballot application, must include an affidavit with the application. The
+7 affidavit must be signed by the individual who received the completed
+8 application from the applicant. The affidavit must be in a form
+9 prescribed by the election division. The form must include the
+10 following:
+11 (1) A statement of the full name, residence and mailing address,
+12 and daytime and evening telephone numbers (if any) of the person
+13 submitting the application.
+14 (2) A statement that the person filing the affidavit has complied
+15 with Indiana laws governing the submission of absentee ballot
+16 applications.
+17 (3) The date (or dates) that the absentee ballot applications
+18 attached to the affidavit were received.
+19 (4) A statement that the person has no knowledge or reason to
+20 believe that the individual whose application is to be filed:
+21 (A) is ineligible to vote or to cast an absentee ballot; or
+22 (B) did not properly complete and sign the application.
+23 (5) A statement that the person is executing the affidavit under the
+24 penalties of perjury.
+25 (6) A statement setting forth the penalties for perjury.
+26 (n) The county election board shall record the date and time of the
+27 filing of the affidavit.
+28 SECTION 3. IC 3-11-4-18, AS AMENDED BY P.L.65-2024,
+29 SECTION 22, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+30 JULY 1, 2027]: Sec. 18. (a) If a voter satisfies any of the qualifications
+31 described in IC 3-11-10-24 that entitle a voter to cast an absentee ballot
+32 by mail, The county election board shall, at the request of the voter,
+33 mail the official ballot, postage fully prepaid, to the voter at the address
+34 stated in the application. Each ballot may be assigned a unique tracking
+35 number as prescribed by the election division using IMb Tracing or a
+36 similar automated tracking method to provide real-time tracking
+37 information for the envelope containing the ballot. As used in this
+38 subsection, "IMb Tracing" refers to a real-time mail tracking service
+39 offered through the United States Postal Service.
+40 (b) If the county election board mails an absentee ballot to a voter
+41 required to file additional documentation with the county voter
+42 registration office before voting by absentee ballot under this chapter,
+2027 IN 1062—LS 6392/DI 153
+
+7
+1 the board shall include a notice to the voter in the envelope mailed to
+2 the voter under section 20 of this chapter. The notice must inform the
+3 voter that the voter must file the additional documentation required
+4 under IC 3-7-33-4.5 or IC 3-7-33-4.7 with the county voter registration
+5 office before 6 p.m. on election day.
+6 (c) Except as provided in this subsection, section 18.5 of this
+7 chapter, or IC 3-11-10-26.5, the ballot shall be transmitted:
+8 (1) on the day of the receipt of the voter's application; or
+9 (2) not more than five (5) days after the date of delivery of the
+10 ballots under section 15 of this chapter;
+11 whichever is later. If the election board determines that the county
+12 voter registration office has received an application from the applicant
+13 for registration at an address within the precinct indicated on the
+14 application, and the election board determines that this application is
+15 pending under IC 3-7-33, the ballot shall be mailed on the date the
+16 county voter registration office indicates under IC 3-7-33-5(g) that the
+17 applicant is a registered voter.
+18 (d) As required by 52 U.S.C. 21081, an election board shall
+19 establish a voter education program (specific to a paper ballot or
+20 optical scan ballot card provided as an absentee ballot under this
+21 chapter) to notify a voter of the effect of casting multiple votes for a
+22 single office.
+23 (e) As provided by 52 U.S.C. 21081, when an absentee ballot is
+24 transmitted under this section, the mailing must include:
+25 (1) information concerning the effect of casting multiple votes for
+26 an office; and
+27 (2) instructions on how to correct the ballot before the ballot is
+28 cast and counted, including the issuance of replacement ballots.
+29 SECTION 4. IC 3-11-10-24, AS AMENDED BY P.L.227-2023,
+30 SECTION 83, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+31 JULY 1, 2027]: Sec. 24. (a) Except as provided in subsection (b), (d),
+32 a voter who satisfies any of the following is entitled to vote by mail.
+33 (1) The voter has a specific, reasonable expectation of being
+34 absent from the county on election day during the entire twelve
+35 (12) hours that the polls are open.
+36 (2) The voter will be absent from the precinct of the voter's
+37 residence on election day because of service as:
+38 (A) a precinct election officer under IC 3-6-6;
+39 (B) a watcher under IC 3-6-8, IC 3-6-9, or IC 3-6-10;
+40 (C) a challenger or pollbook holder under IC 3-6-7; or
+41 (D) a person employed by an election board to administer the
+42 election for which the absentee ballot is requested.
+2027 IN 1062—LS 6392/DI 153
+
+8
+1 (3) The voter will be confined on election day to the voter's
+2 residence, to a health care facility, or to a hospital because of an
+3 illness or injury during the entire twelve (12) hours that the polls
+4 are open.
+5 (4) The voter is a voter with disabilities.
+6 (5) The voter is an elderly voter.
+7 (6) The voter is prevented from voting due to the voter's care of
+8 an individual confined to a private residence because of illness or
+9 injury during the entire twelve (12) hours that the polls are open.
+10 (7) The voter is scheduled to work at the person's regular place of
+11 employment during the entire twelve (12) hours that the polls are
+12 open.
+13 (8) The voter is eligible to vote under IC 3-10-11 or IC 3-10-12.
+14 (9) The voter is prevented from voting due to observance of a
+15 religious discipline or religious holiday during the entire twelve
+16 (12) hours that the polls are open.
+17 (10) The voter is an address confidentiality program participant
+18 (as defined in IC 5-26.5-1-6).
+19 (11) The voter is a member of the Indiana National Guard
+20 deployed or on assignment inside Indiana or a public safety
+21 officer.
+22 (12) The voter is a serious sex offender (as defined in
+23 IC 35-42-4-14(a)).
+24 (13) The voter is prevented from voting due to the unavailability
+25 of transportation to the polls.
+26 (b) An absent uniformed services voter or overseas voter is entitled
+27 to vote by mail using the combined absentee registration form and
+28 absentee ballot request approved under 52 U.S.C. 20301(b)(2).
+29 (c) A county shall mail an absentee ballot to a voter under this
+30 section by nonforwardable United States Postal Service mail.
+31 (d) Except as provided in subsection (l), a voter with disabilities
+32 who:
+33 (1) is unable to make a voting mark on the ballot or sign the
+34 absentee ballot secrecy envelope; and
+35 (2) requests that the absentee ballot be delivered to an address
+36 within Indiana;
+37 must vote before an absentee voter board under section 25(b) of this
+38 chapter.
+39 (e) If a voter receives an absentee ballot by mail, the voter shall
+40 personally mark the ballot in secret and seal the marked ballot inside
+41 the envelope provided by the county election board for that purpose.
+42 The voter shall do one (1) of the following:
+2027 IN 1062—LS 6392/DI 153
+
+9
+1 (1) Deliver the envelope to the county election board in person.
+2 (2) Deliver the sealed envelope to the county election board with
+3 not more than one (1) ballot per envelope, by United States mail
+4 or by a bonded courier company.
+5 (3) Authorize a member of the voter's household, family listed in
+6 IC 3-6-6-7(a)(4), or the individual designated as the voter's
+7 attorney in fact to do one (1) of the following:
+8 (A) Deposit the sealed envelope in the United States mail.
+9 (B) Deliver the sealed envelope in person to the county
+10 election board at:
+11 (i) the office of the circuit court clerk or the office of the
+12 board of elections and registration under section 26 of this
+13 chapter;
+14 (ii) a satellite office of the circuit court clerk designated
+15 under section 26.3 of this chapter; or
+16 (iii) a satellite office of a vote center under IC 3-11-18.1-11.
+17 A voter who delivers the sealed envelope under this clause
+18 may request a replacement absentee ballot under IC 3-11.5-4-2
+19 and cast a replacement absentee ballot at an office or vote
+20 center described in items (i) through (iii).
+21 (f) A county election board shall reject an absentee ballot deposited
+22 in a drop box or other container or location that is not under the
+23 physical control and supervision of the county election board when the
+24 ballot is deposited.
+25 (g) If a drop box or other container is located in a building under the
+26 control of a political subdivision in which a document may be
+27 deposited for other purposes related to the office of the circuit court
+28 clerk or an office of any other political subdivision, the political
+29 subdivision in control of the drop box or container shall post a notice
+30 on or in a prominent location adjacent to the drop box or container
+31 saying substantially as follows: "Do not deposit a voted absentee ballot
+32 into this box or container. The absentee ballot will not be counted.".
+33 (h) If an absentee ballot is deposited into a box or container in
+34 violation of subsection (f) or (g), the county election board shall mark
+35 the absentee ballot security envelope as rejected and, if possible,
+36 promptly notify the individual whose name appears on the security
+37 envelope containing the absentee ballot.
+38 (i) If a member of the voter's household, family listed in
+39 IC 3-6-6-7(a)(4), or the voter's attorney in fact delivers the sealed
+40 envelope containing a voter's absentee ballot to the county election
+41 board, the individual delivering the ballot shall complete an affidavit
+42 in a form prescribed by the election division. The affidavit must
+2027 IN 1062—LS 6392/DI 153
+
+10
+1 contain the following information:
+2 (1) The name and residence address of the voter whose absentee
+3 ballot is being delivered.
+4 (2) A statement of the full name, residence and mailing address,
+5 and daytime and evening telephone numbers (if any) of the
+6 individual delivering the absentee ballot.
+7 (3) A statement indicating whether the individual delivering the
+8 absentee ballot is a member of the voter's household, family listed
+9 in IC 3-6-6-7(a)(4), or is the attorney in fact for the voter. If the
+10 individual is the attorney in fact for the voter, the individual must
+11 attach a copy of the power of attorney for the voter, unless a copy
+12 of this document has already been filed with the county election
+13 board.
+14 (4) The date and location at which the absentee ballot was
+15 delivered by the voter to the individual delivering the ballot to the
+16 county election board.
+17 (5) A statement that the individual delivering the absentee ballot
+18 has complied with Indiana laws governing absentee ballots.
+19 (6) A statement that the individual delivering the absentee ballot
+20 is executing the affidavit under the penalties of perjury.
+21 (7) A statement setting forth the penalties for perjury.
+22 (j) The county election board shall record the date and time that the
+23 affidavit under subsection (i) was filed with the board.
+24 (k) After a voter has mailed or delivered an absentee ballot to the
+25 office of the county election board, the voter may not recast a ballot,
+26 except as provided in IC 3-11-4-17.7, IC 3-11.5-4-2, and
+27 IC 3-11.5-4-21.
+28 (l) A voter with print disabilities may vote by using the system
+29 developed by the secretary of state under IC 3-11-4-6(k).
+2027 IN 1062—LS 6392/DI 153

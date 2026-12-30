@@ -1,0 +1,172 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1069
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 35-47.
+Synopsis: Firearms matters. Repeals statutes that: (1) make it a
+criminal offense to sell a handgun without a retail handgun dealer's
+license; (2) provide a process for issuing a retail handgun dealer's
+license; and (3) impose certain restrictions on the sale of handguns and
+the recognition of retail handgun dealers' licenses issued by other states
+or foreign countries. Provides that an individual who is the subject of
+certain seizure of firearms statutes is entitled to be represented by
+counsel. Provides that a court shall appoint counsel if the individual
+cannot afford counsel.
+Effective: July 1, 2027.
+Commons, Bascom, Lawson
+January 11, 2027, read first time and referred to Committee on Courts and Criminal Code.
+2027 IN 1069—LS 6279/DI 144
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1069
+A BILL FOR AN ACT to amend the Indiana Code concerning
+criminal law and procedure.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 35-47-2-14 IS REPEALED [EFFECTIVE JULY 1,
+2 2027]. Sec. 14. A retail dealer who knowingly or intentionally:
+3 (1) sells;
+4 (2) trades;
+5 (3) transfers;
+6 (4) exposes for sale, trade, or transfer; or
+7 (5) possesses with intent to sell, trade, or transfer;
+8 any handgun without being licensed under sections 15 and 16 of this
+9 chapter and without displaying the retail dealer's license at all times
+10 commits a Class B misdemeanor.
+11 SECTION 2. IC 35-47-2-15 IS REPEALED [EFFECTIVE JULY 1,
+12 2027]. Sec. 15. (a) A person desiring a retail handgun dealer's license
+13 shall apply to the sheriff of the county in which the person resides, or
+14 if the person is a resident of another state and has a regular place of
+15 business in Indiana, then to the sheriff of the county in which the
+16 person has a regular place of business. The applicant shall state the
+17 applicant's name, full address, occupation, sex, race, age, place of birth,
+2027 IN 1069—LS 6279/DI 144
+
+2
+1 date of birth, nationality, height, weight, build, color of eyes, color of
+2 hair, complexion, scars and marks, and any criminal record (minor
+3 traffic offenses excepted). The officer to whom the application is made
+4 shall verify the application and search the officer's records concerning
+5 the applicant's character and reputation.
+6 (b) The officer to whom the application is made shall send to the
+7 superintendent:
+8 (1) the verified application;
+9 (2) the results of the officer's investigation; and
+10 (3) the officer's recommendation for approval or disapproval of
+11 the application;
+12 in as many copies as the superintendent shall designate, and one (1) set
+13 of legible and classifiable fingerprints of the applicant. The
+14 superintendent may make whatever further investigation the
+15 superintendent deems necessary. Whenever disapproval is
+16 recommended by the officer to whom the application was made, the
+17 officer shall provide the superintendent and the applicant with the
+18 officer's complete reasons for the disapproval in writing. If the officer
+19 to whom the application is made recommends approval, the officer
+20 shall instruct the applicant in the proper method of taking legible and
+21 classifiable fingerprints.
+22 (c) If an applicant applies for a license under this section before July
+23 1, 2011, and it appears to the superintendent that the applicant is of
+24 good character and reputation and a proper person to be licensed, the
+25 superintendent shall issue to the applicant a retail handgun dealer's
+26 license which shall be valid for a period of two (2) years from the date
+27 of issue. The fee for the license shall be twenty dollars ($20), which
+28 shall be deposited with the officer to whom the application is made,
+29 who shall in turn forward it to the superintendent for deposit with the
+30 treasurer of state when the application is approved by the
+31 superintendent.
+32 (d) If an applicant applies for a license under this section after June
+33 30, 2011:
+34 (1) the applicant shall deposit with the officer to whom the
+35 application is made a fee for the license of sixty dollars ($60);
+36 (2) if it appears to the superintendent that the applicant is:
+37 (A) of good character and reputation; and
+38 (B) a proper person to be licensed;
+39 the superintendent shall issue to the applicant a retail handgun
+40 dealer's license, which is valid for six (6) years after the date the
+41 license is issued; and
+42 (3) the officer to whom the application was made shall forward
+2027 IN 1069—LS 6279/DI 144
+
+3
+1 the fee for the license to the superintendent for deposit with the
+2 treasurer of state when the application is approved by the
+3 superintendent.
+4 (e) In the event that an application is disapproved by the
+5 superintendent, the fee deposited by the applicant under subsection (c)
+6 or (d) shall be returned to the applicant along with the complete
+7 reasons, in writing, for the disapproval.
+8 (f) No retail dealer's license shall be issued to any person who has
+9 been:
+10 (1) convicted of a felony; or
+11 (2) adjudicated a delinquent child for an act that would be a
+12 felony if committed by an adult, if the person applying for the
+13 retail dealer's license is less than twenty-three (23) years of age;
+14 in Indiana or any other state or country.
+15 (g) A retail dealer's license shall permit the licensee to sell handguns
+16 at retail within this state subject to the conditions specified in this
+17 chapter. The license may be suspended or revoked in accordance with
+18 applicable law, and the licensee may be subject to punishment as
+19 provided in this chapter.
+20 (h) A person who knowingly or intentionally violates this section
+21 commits a Class B misdemeanor.
+22 SECTION 3. IC 35-47-2-16 IS REPEALED [EFFECTIVE JULY 1,
+23 2027]. Sec. 16. (a) A retail dealer's business shall be carried on only in
+24 the site designated in the license. A separate license shall be required
+25 for each separate retail outlet. Whenever a licensed dealer moves the
+26 dealer's place of business, the dealer shall promptly notify the
+27 superintendent, who shall at once issue an amended license certificate
+28 valid for the balance of the license period. This subsection does not
+29 apply to sales at wholesale.
+30 (b) The license, certified by the issuing authority, shall be displayed
+31 on the business premises in a prominent place where it can be seen
+32 easily by prospective customers.
+33 (c) No handgun shall be sold:
+34 (1) in violation of any provision of this chapter; or
+35 (2) under any circumstances unless the purchaser is personally
+36 known to the seller or presents clear evidence of the purchaser's
+37 identity.
+38 (d) Notwithstanding subsection (a), a retail dealer may display, sell,
+39 or transfer handguns at a gun show in accordance with this chapter and
+40 federal law.
+41 (e) A person who knowingly or intentionally violates this section
+42 commits a Class B misdemeanor.
+2027 IN 1069—LS 6279/DI 144
+
+4
+1 SECTION 4. IC 35-47-2-21 IS AMENDED TO READ AS
+2 FOLLOWS [EFFECTIVE JULY 1, 2027]: Sec. 21. (a) Retail dealers'
+3 licenses issued by other states or foreign countries will not be
+4 recognized in Indiana except for sales at wholesale.
+5 (b) Licenses to carry handguns, issued by other states or foreign
+6 countries, will be recognized according to the terms thereof but only
+7 while the holders are not residents of Indiana.
+8 SECTION 5. IC 35-47-14-14 IS ADDED TO THE INDIANA
+9 CODE AS A NEW SECTION TO READ AS FOLLOWS
+10 [EFFECTIVE JULY 1, 2027]: Sec. 14. (a) An individual who:
+11 (1) has been subjected to a warrant issued under this chapter;
+12 (2) has had a firearm seized under this chapter;
+13 (3) is the subject of a hearing under section 5 of this chapter;
+14 or
+15 (4) filed a petition under this chapter;
+16 is entitled to be represented by counsel.
+17 (b) If an individual described in subsection (a) cannot afford
+18 counsel, the court shall appoint counsel to represent the individual.
+2027 IN 1069—LS 6279/DI 144

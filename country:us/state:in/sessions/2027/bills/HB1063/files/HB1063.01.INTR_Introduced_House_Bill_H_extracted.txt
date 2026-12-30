@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1063
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 12-8-1.5-22.5.
+Synopsis: Participation in summer EBT program. Requires the office
+of the secretary of family and social services to: (1) enroll Indiana in
+the federal summer electronic benefits transfer program (SUN Bucks
+program) for 2028 and each year thereafter; and (2) administer, and pay
+the expenses of administering, Indiana's implementation of the SUN
+Bucks program.
+Effective: July 1, 2027.
+Meehan
+January 11, 2027, read first time and referred to Committee on Family, Children and
+Human Affairs.
+2027 IN 1063—LS 6430/DI 119
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1063
+A BILL FOR AN ACT to amend the Indiana Code concerning
+human services.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 12-8-1.5-22.5 IS ADDED TO THE INDIANA
+2 CODE AS A NEW SECTION TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2027]: Sec. 22.5. (a) As used in this section,
+4 "SUN Bucks program" means the summer electronic benefits
+5 transfer program established under 42 U.S.C. 1762.
+6 (b) The office of the secretary shall:
+7 (1) apply to; and
+8 (2) enter into an agreement under 7 CFR 292.3 with;
+9 the United States Department of Agriculture as required to enroll
+10 Indiana in the SUN Bucks program, or any successor federal
+11 program, for 2028 and each year thereafter.
+12 (c) The office of the secretary is designated as the sole state
+13 agency responsible for administering Indiana's participation in the
+14 SUN Bucks program for purposes of 7 CFR 292.3. The office of the
+15 secretary shall:
+16 (1) administer Indiana's implementation of the SUN Bucks
+17 program; and
+2027 IN 1063—LS 6430/DI 119
+
+2
+1 (2) pay the expenses of administering Indiana's
+2 implementation of the SUN Bucks program from funds
+3 appropriated to the office of the secretary by the general
+4 assembly.
+2027 IN 1063—LS 6430/DI 119

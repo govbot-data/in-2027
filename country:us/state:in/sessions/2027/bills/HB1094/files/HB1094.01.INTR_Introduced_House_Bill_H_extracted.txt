@@ -1,0 +1,83 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1094
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 12-15-5-7.6.
+Synopsis: Medicaid coverage of birthing center services. Requires
+Medicaid pregnancy services to include reimbursement for delivery
+services provided in a birthing center. Specifies the reimbursement
+method. Sets forth reimbursement limitations for birthing center
+services.
+Effective: July 1, 2027.
+Bauer M
+January 11, 2027, read first time and referred to Committee on Public Health.
+2027 IN 1094—LS 6775/DI 147
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+HOUSE BILL No. 1094
+A BILL FOR AN ACT to amend the Indiana Code concerning
+human services.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 12-15-5-7.6 IS ADDED TO THE INDIANA CODE
+2 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+3 1, 2027]: Sec. 7.6. (a) Subject to subsections (b) and (c), pregnancy
+4 services provided under this article must include reimbursement
+5 for services provided in a birthing center (as defined in
+6 IC 16-18-2-36.5) as follows:
+7 (1) For pregnancy services, including prenatal labor and
+8 delivery services, that would otherwise be performed in a
+9 hospital, a flat reimbursement rate determined by the office
+10 of the secretary.
+11 (2) For the transfer of a recipient from a birthing center to
+12 hospital before the delivery is completed, a labor management
+13 fee at a flat reimbursement rate determined by the office of
+14 the secretary.
+15 (3) For the services of physicians and certified nurse
+16 midwives, reimbursement in accordance with 405 IAC 1-11.5.
+17 (4) For services that ordinarily could have been provided in
+2027 IN 1094—LS 6775/DI 147
+
+2
+1 a physician's office, reimbursement at the fee or rate for the
+2 same service provided in a physician's office.
+3 (b) Services provided in a birthing center (as defined in
+4 IC 16-18-2-36.5) are limited in the following manner:
+5 (1) A recipient must be considered as having a normal,
+6 uncomplicated, or low risk pregnancy.
+7 (2) A delivery must be performed by a:
+8 (A) certified nurse midwife; or
+9 (B) physician.
+10 (3) Surgical services are limited to episiotomy and episiotomy
+11 repair and may not include operative obstetrics or cesarean
+12 sections.
+13 (4) Labor may not be inhibited, stimulated, or augmented
+14 with chemical agents during the first or second stage of labor.
+15 (5) Systemic analgesia may be administered. Local anesthesia
+16 may be administered for pudendal block and episiotomy
+17 repair.
+18 (6) General and conductive anesthesia may not be
+19 administered at a birthing center.
+20 (7) A birthing center may not routinely keep a recipient in the
+21 birthing center for more than twenty-four (24) hours.
+22 (c) The office of the secretary may not provide reimbursement
+23 for birthing center services provided in a recipient's home.
+2027 IN 1094—LS 6775/DI 147
