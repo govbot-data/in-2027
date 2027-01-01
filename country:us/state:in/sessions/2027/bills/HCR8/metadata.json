@@ -74,6 +74,7 @@
   "_processing": {
     "text_extraction_latest_update": "2026-12-31T12:17:25.039719Z",
     "text_extraction_from_logs_update": "",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "substance_rebuild": "in/2027:2027-01-01-in-map-text"
   }
 }
